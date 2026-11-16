@@ -591,8 +591,9 @@ def repair_boundary_contract(raw, schema, facts, *, ask, audit):
     """One bounded model repair of malformed pair records, preserving all content.
 
     A missing pair identity must not be guessed from its facts. This repair is
-    available only when the remaining response satisfies the wire schema; the
-    ordinary semantic compiler still decides whether any chapter may publish.
+    available when the textual structure is valid. A bad hero can be deferred:
+    it cannot affect the requested pair identity and remains a hard rejection
+    at full compilation. No image or content is replaced by this repair.
     """
     from jsonschema import Draft202012Validator
     if not isinstance(raw, dict) or not isinstance(raw.get('chapters'), list):
@@ -605,7 +606,16 @@ def repair_boundary_contract(raw, schema, facts, *, ask, audit):
     relaxed['required'].remove('chapter_boundaries')
     relaxed.pop('allOf', None)
     rest = {k: v for k, v in raw.items() if k != 'chapter_boundaries'}
-    if next(Draft202012Validator(relaxed).iter_errors(rest), None):
+    deferred_hero_issues = []
+    for error in Draft202012Validator(relaxed).iter_errors(rest):
+        path = list(error.absolute_path)
+        if (len(path) == 3 and path[0] == 'chapters' and isinstance(path[1], int)
+                and path[2] == 'hero_candidate_id' and error.validator == 'enum'
+                and (error.instance is None or isinstance(error.instance, str))):
+            deferred_hero_issues.append({'path': path, 'message': error.message})
+        else:
+            return raw
+    if len({c['id'] for c in chapters}) != len(chapters):
         return raw
     if not chapter_boundary_issues(raw, chapters):
         return raw
@@ -613,7 +623,8 @@ def repair_boundary_contract(raw, schema, facts, *, ask, audit):
     count = len(chapters) * (len(chapters) - 1) // 2
     small['properties']['chapter_boundaries'].update(minItems=count, maxItems=count)
     record = {'stage': 'S09D_PRODUCT_BOUNDARY_REPAIR', 'status': 'REQUESTED',
-              'raw_boundaries': deepcopy(raw.get('chapter_boundaries'))}
+              'raw_boundaries': deepcopy(raw.get('chapter_boundaries')),
+              'deferred_hero_issues': deferred_hero_issues}
     audit.append(record)
     patch = ask(record['stage'],
         '只修复chapter_boundaries。对给定章节每一对提供一次有事实支持的独立经历边界，'

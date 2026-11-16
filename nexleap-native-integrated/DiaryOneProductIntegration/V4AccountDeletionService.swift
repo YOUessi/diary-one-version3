@@ -159,11 +159,12 @@ actor V4AccountDeletionService {
         PinnedResearchSchema.digest(Data((value.scope + ":" + value.token).utf8))
     }
     private func validateTargets() throws {
+        // Normalize the parents directly. Foundation can rewrite /private/var differently for missing and existing children.
         guard UUID(uuidString: scope) != nil,
               accountRoot.isFileURL, stateRoot.isFileURL,
               accountRoot.standardizedFileURL.lastPathComponent == "DiaryOneNative-" + scope,
               stateRoot.standardizedFileURL.lastPathComponent == "DiaryOneNativeDeletionReceipts",
-              accountRoot.standardizedFileURL.deletingLastPathComponent() == stateRoot.standardizedFileURL.deletingLastPathComponent(),
+              accountRoot.deletingLastPathComponent().standardizedFileURL == stateRoot.deletingLastPathComponent().standardizedFileURL,
               accountRoot.standardizedFileURL.path != stateRoot.standardizedFileURL.path else {
             throw V4IntegrationError.configuration
         }
@@ -218,7 +219,8 @@ actor V4AccountDeletionService {
         try persist(saved)
     }
     private func directory(_ url: URL) throws {
-        let info = try url.resourceValues(forKeys: [.isDirectoryKey, .isSymbolicLinkKey])
-        guard info.isDirectory == true, info.isSymbolicLink != true else { throw V4IntegrationError.invalidResponse }
+        // The same URL can name a different directory entry when cleanup resumes.
+        let type = try FileManager.default.attributesOfItem(atPath: url.path)[.type] as? FileAttributeType
+        guard type == .typeDirectory else { throw V4IntegrationError.invalidResponse }
     }
 }

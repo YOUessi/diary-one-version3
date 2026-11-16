@@ -8,9 +8,10 @@ struct APP117PresentationTests {
         #expect(ProductTab.diary.rawValue == "Diary")
         #expect(ProductTab.diary.displayTitle == "Life")
         #expect(D1AccessibilityID.tab(.diary) == "tab.diary")
-        #expect(ProductTab.diary.systemSymbol == "house")
-        #expect(ProductTab.memory.systemSymbol == "photo.on.rectangle")
-        #expect(ProductTab.device.systemSymbol == "headphones")
+        // The native tab symbols mirror the B glyphs in design standard S10.
+        #expect(ProductTab.diary.systemSymbol == "square.grid.2x2")
+        #expect(ProductTab.memory.systemSymbol == "square.stack")
+        #expect(ProductTab.device.systemSymbol == "link")
         #expect(ProductTab.account.systemSymbol == nil)
     }
 

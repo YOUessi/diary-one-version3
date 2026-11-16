@@ -40,6 +40,8 @@
 
 /* Begin PBXFileReference section */
 		D1A118013010230000000001 /* NexleapLaunch.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configurations/NexleapLaunch.xcconfig; sourceTree = "<group>"; };
+		D1A118013010230000000003 /* NativeIntegratedRelease.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configurations/NativeIntegratedRelease.xcconfig; sourceTree = "<group>"; };
+		D1A118013010230000000002 /* NativeIntegratedDebug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configurations/NativeIntegratedDebug.xcconfig; sourceTree = "<group>"; };
 		189DF2B630456D1200C46FAD /* DiaryOne.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiaryOne.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		189DF2C630456D1400C46FAD /* DiaryOneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiaryOneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		189DF2D030456D1400C46FAD /* DiaryOneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiaryOneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -144,6 +146,8 @@
 			isa = PBXGroup;
 			children = (
 				D1A118013010230000000001 /* NexleapLaunch.xcconfig */,
+				D1A118013010230000000003 /* NativeIntegratedRelease.xcconfig */,
+				D1A118013010230000000002 /* NativeIntegratedDebug.xcconfig */,
 				189DF2B830456D1200C46FAD /* DiaryOne */,
 				D10B000130458A0000C46FAD /* DiaryOneProductUI */,
 				D10C00013046A0000C46FAD /* DiaryOneProductIntegration */,
@@ -668,7 +672,7 @@
 		};
 		D10A000830456D1200C46FAD /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D1A118013010230000000001 /* NexleapLaunch.xcconfig */;
+			baseConfigurationReference = D1A118013010230000000002 /* NativeIntegratedDebug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -685,7 +689,8 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.diaryone.internal;
+				DIARY_ONE_NATIVE_BUNDLE_ID = com.nexleap.diaryone.internal;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DIARY_ONE_NATIVE_BUNDLE_ID)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DIARY_ONE_INTERNAL $(inherited)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -696,7 +701,7 @@
 		};
 		D10A000930456D1200C46FAD /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D1A118013010230000000001 /* NexleapLaunch.xcconfig */;
+			baseConfigurationReference = D1A118013010230000000003 /* NativeIntegratedRelease.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -713,7 +718,8 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.diaryone.internal;
+				DIARY_ONE_NATIVE_BUNDLE_ID = com.nexleap.diaryone.internal;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DIARY_ONE_NATIVE_BUNDLE_ID)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DIARY_ONE_INTERNAL $(inherited)";
 				SWIFT_EMIT_LOC_STRINGS = YES;

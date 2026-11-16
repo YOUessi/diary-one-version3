@@ -51,7 +51,9 @@ struct APP118ImportPresentationTests {
     }
 
     @Test func splashTimingMatchesTheAcceptedShortColdStart() {
-        #expect(Double(NexleapLaunchTiming.holdMilliseconds) / 1_000 + NexleapLaunchTiming.fadeSeconds == 1.5)
+        // Design standard S47 specifies both phases of the 2.5-second launch.
+        #expect(NexleapLaunchTiming.holdMilliseconds == 2_300)
+        #expect(NexleapLaunchTiming.fadeSeconds == 0.2)
     }
 
     @Test func nonActionableFailureAndCancellationDoNotInviteATap() {

@@ -4,8 +4,8 @@ import Foundation
 
 /// Opens each relative component without following links. Never enumerates a photo library.
 enum ResearchEvidenceIO {
-    /// Each absolute directory component is opened relative to its already-open
-    /// parent. O_NOFOLLOW on only the last component would miss linked parents.
+    /// Check the entire path for links in one kernel lookup. The iOS sandbox
+    /// allows traversal to the app container without read access to its ancestors.
     static func openDirectoryIfPresent(_ url: URL) throws -> Int32? {
         guard url.isFileURL, url.path.hasPrefix("/"), url.path == url.standardizedFileURL.path else {
             throw ResearchAdmissionError.invalid("unsafe directory root")
@@ -14,17 +14,29 @@ enum ResearchEvidenceIO {
         guard !parts.contains(where: { $0 == "." || $0 == ".." || $0.contains("\0") }) else {
             throw ResearchAdmissionError.invalid("unsafe directory component")
         }
-        var descriptor = open("/", O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC)
-        guard descriptor >= 0 else { throw ResearchAdmissionError.inaccessible }
-        for part in parts {
-            let next = openat(descriptor, part, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC)
-            if next < 0 {
-                let missing = errno == ENOENT
-                close(descriptor)
-                if missing { return nil }
-                throw ResearchAdmissionError.inaccessible
-            }
-            close(descriptor); descriptor = next
+        let flags = O_RDONLY | O_DIRECTORY | O_NOFOLLOW_ANY | O_CLOEXEC
+        #if os(iOS)
+        // Foundation can spell the process's own container through the system
+        // /var alias. Open only the OS-issued container as the trusted anchor.
+        // The kernel still rejects every link in the caller-supplied suffix.
+        let home = NSHomeDirectory()
+        let homePath = URL(fileURLWithPath: home, isDirectory: true).resolvingSymlinksInPath().path
+        if url.path.hasPrefix("/var/"), url.path == homePath || url.path.hasPrefix(homePath + "/") {
+            let homeFD = open(home, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC)
+            guard homeFD >= 0 else { throw ResearchAdmissionError.inaccessible }
+            if url.path == homePath { return homeFD }
+            defer { close(homeFD) }
+            let relativePath = String(url.path.dropFirst(homePath.count + 1))
+            return try directoryIfPresent(openat(homeFD, relativePath, flags))
+        }
+        #endif
+        return try directoryIfPresent(open(url.path, flags))
+    }
+
+    private static func directoryIfPresent(_ descriptor: Int32) throws -> Int32? {
+        guard descriptor >= 0 else {
+            if errno == ENOENT { return nil }
+            throw ResearchAdmissionError.inaccessible
         }
         return descriptor
     }

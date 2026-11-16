@@ -14,7 +14,6 @@ if ! grep -Fq 'GoogleSignIn (8.0.0)' Podfile.lock; then
 fi
 destination=${DIARY_ONE_TEST_DESTINATION:-'platform=iOS Simulator,name=iPhone 16'}
 xcodebuild -workspace DiaryOne.xcworkspace -scheme DiaryOneNativeIntegrated \
-  -xcconfig Configurations/NativeIntegratedDebug.xcconfig \
   -destination "$destination" -derivedDataPath /tmp/DiaryOneNativeIntegrated \
   -resultBundlePath "/tmp/DiaryOneNativeIntegrated-$(date +%Y%m%d%H%M%S).xcresult" \
-  test CODE_SIGNING_ALLOWED=NO
+  test "$@"

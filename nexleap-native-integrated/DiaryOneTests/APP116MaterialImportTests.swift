@@ -106,7 +106,11 @@ struct APP116MaterialImportTests {
                 kCGImagePropertyExifOffsetTimeDigitized: "+08:00"
             ]]),
             ("modified", [
-                kCGImagePropertyTIFFDictionary: [kCGImagePropertyTIFFDateTime: "2026:09:02 14:30:00"],
+                // ImageIO omits the TIFF dictionary on readback when DateTime is its only tag.
+                kCGImagePropertyTIFFDictionary: [
+                    kCGImagePropertyTIFFOrientation: 1,
+                    kCGImagePropertyTIFFDateTime: "2026:09:02 14:30:00"
+                ],
                 kCGImagePropertyExifDictionary: [kCGImagePropertyExifOffsetTime: "+05:45"]
             ])
         ]
@@ -119,12 +123,15 @@ struct APP116MaterialImportTests {
             #expect(exif?[kCGImagePropertyExifDateTimeOriginal] == nil)
             if name == "digitized" {
                 #expect(exif?[kCGImagePropertyExifDateTimeDigitized] as? String == "2026:09:01 12:30:00")
+                #expect(exif?[kCGImagePropertyExifOffsetTimeDigitized] as? String == "+08:00")
             } else {
                 let tiff = try #require(properties[kCGImagePropertyTIFFDictionary] as? [CFString: Any])
                 #expect(tiff[kCGImagePropertyTIFFDateTime] as? String == "2026:09:02 14:30:00")
+                #expect(exif?[kCGImagePropertyExifOffsetTime] as? String == "+05:45")
             }
             let receipt = try await PhotoLibraryImportService().importFiles([source], into: store)
             let asset = try #require(receipt.importedAssets.first)
+            #expect(asset.capturedAt == asset.importedAt)
             #expect(asset.captureTimeTrust == .importFallback)
             #expect(asset.captureTimeZoneSource == .importDeviceFallback)
             let preview = ImportMetadataPreview(asset: asset)

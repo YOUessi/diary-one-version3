@@ -11,8 +11,10 @@ final class V4MobileCLIPPixelTests: XCTestCase {
             (16, 16, "d5d0f84e51f1e7ed0425803994ed9bee8cd21279a83918e3b00aa51fa1bf728b")
         ]
         for (width, height, expected) in cases {
-            let pixels = (0..<(width * height * 4)).map { i -> UInt8 in
-                i % 4 == 3 ? 255 : UInt8((i * 37 + (i / 4) * 13) % 256)
+            var pixels = [UInt8]()
+            for i in 0..<(width * height * 4) {
+                let sample = i * 37 + (i / 4) * 13
+                pixels.append(i % 4 == 3 ? 255 : UInt8(sample % 256))
             }
             let tensor = try V4MobileCLIPPixels.preprocess(rgba: pixels, width: width, height: height)
             let bytes = tensor.withUnsafeBytes { Data($0) }

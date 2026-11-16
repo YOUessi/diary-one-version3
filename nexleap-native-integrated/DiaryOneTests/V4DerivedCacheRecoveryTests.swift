@@ -3,7 +3,7 @@ import XCTest
 @testable import DiaryOneInternal
 
 final class V4DerivedCacheRecoveryTests: XCTestCase {
-    private let hash = String(repeating: "a", count: 64)
+    private let sourceHash = String(repeating: "a", count: 64)
     private let range = V4ClipRange(startMS: 1000, durationMS: 2000)
     private func fixture(_ body: (URL, URL, URL) throws -> Void) throws {
         let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
@@ -15,12 +15,12 @@ final class V4DerivedCacheRecoveryTests: XCTestCase {
         // Receipt-integrity fixture, not a playable AVFoundation export.
         let bytes = Data("derivative-fixture".utf8)
         try bytes.write(to: media)
-        let record = V4DerivedCacheEntry(version: 2, sourceHash: hash, role: "hero", range: range,
+        let record = V4DerivedCacheEntry(version: 2, sourceHash: sourceHash, role: "hero", range: range,
             mediaHash: PinnedResearchSchema.digest(bytes))
         try JSONEncoder().encode(record).write(to: receipt)
     }
     private func cached(_ media: URL, _ receipt: URL) throws -> URL? {
-        try V4DerivedCacheEntry.cached(media: media, receipt: receipt, sourceHash: hash, role: "hero", range: range)
+        try V4DerivedCacheEntry.cached(media: media, receipt: receipt, sourceHash: sourceHash, role: "hero", range: range)
     }
     func testMissingPairRequiresGeneration() throws {
         try fixture { _, media, receipt in
@@ -55,9 +55,9 @@ final class V4DerivedCacheRecoveryTests: XCTestCase {
             XCTAssertNil(try V4DerivedCacheEntry.cached(media: media, receipt: receipt,
                 sourceHash: String(repeating: "b", count: 64), role: "hero", range: range))
             XCTAssertNil(try V4DerivedCacheEntry.cached(media: media, receipt: receipt,
-                sourceHash: hash, role: "live", range: range))
+                sourceHash: sourceHash, role: "live", range: range))
             XCTAssertNil(try V4DerivedCacheEntry.cached(media: media, receipt: receipt,
-                sourceHash: hash, role: "hero", range: .init(startMS: 0, durationMS: 2000)))
+                sourceHash: sourceHash, role: "hero", range: .init(startMS: 0, durationMS: 2000)))
         }
     }
     func testInterruptedPairIsNotPublished() throws {
@@ -98,7 +98,7 @@ final class V4DerivedCacheRecoveryTests: XCTestCase {
         let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
         let cache = V4DerivedMediaCache(root: root.appendingPathComponent("Cache"))
         do {
-            _ = try await cache.hero(source: root.appendingPathComponent("missing.mp4"), sourceHash: hash, focusMS: 0)
+            _ = try await cache.hero(source: root.appendingPathComponent("missing.mp4"), sourceHash: sourceHash, focusMS: 0)
             XCTFail("Missing original")
         } catch V4IntegrationError.invalidLocalMedia {}
         XCTAssertFalse(FileManager.default.fileExists(atPath: root.path))
@@ -111,7 +111,7 @@ final class V4DerivedCacheRecoveryTests: XCTestCase {
         try Data("changed-source".utf8).write(to: source)
         let cache = V4DerivedMediaCache(root: cacheRoot)
         do {
-            _ = try await cache.hero(source: source, sourceHash: hash, focusMS: 0)
+            _ = try await cache.hero(source: source, sourceHash: sourceHash, focusMS: 0)
             XCTFail("Changed original")
         } catch V4IntegrationError.invalidLocalMedia {}
         XCTAssertFalse(FileManager.default.fileExists(atPath: cacheRoot.path))

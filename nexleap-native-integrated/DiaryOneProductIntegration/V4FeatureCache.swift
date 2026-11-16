@@ -84,15 +84,20 @@ actor V4FeatureCache {
         let files = try FileManager.default.contentsOfDirectory(at: root,
             includingPropertiesForKeys: [.fileSizeKey, .contentModificationDateKey])
             .filter { $0.pathExtension == "json" }
-        let rows = try files.map { file -> (URL, Int, Date) in
+        var rows: [(url: URL, bytes: Int, modified: Date)] = []
+        for file in files {
             let info = try file.resourceValues(forKeys: [.fileSizeKey, .contentModificationDateKey])
-            return (file, info.fileSize ?? 0, info.contentModificationDate ?? .distantPast)
-        }.sorted { $0.2 == $1.2 ? $0.0.lastPathComponent < $1.0.lastPathComponent : $0.2 < $1.2 }
-        var count = rows.count, bytes = rows.reduce(0) { $0 + $1.1 }
+            rows.append((file, info.fileSize ?? 0, info.contentModificationDate ?? .distantPast))
+        }
+        rows.sort { left, right in
+            if left.modified == right.modified { return left.url.lastPathComponent < right.url.lastPathComponent }
+            return left.modified < right.modified
+        }
+        var count = rows.count, bytes = rows.reduce(0) { $0 + $1.bytes }
         for row in rows {
             guard count > maximumEntries || bytes > maximumBytes else { break }
-            try FileManager.default.removeItem(at: row.0)
-            count -= 1; bytes -= row.1
+            try FileManager.default.removeItem(at: row.url)
+            count -= 1; bytes -= row.bytes
         }
     }
 }

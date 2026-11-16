@@ -24,9 +24,8 @@ mkdir -p "$(dirname "$archive_path")"
 # distribution certificate, profile, export IPA, or upload to TestFlight.
 xcodebuild -workspace DiaryOne.xcworkspace -scheme DiaryOneNativeIntegrated \
   -configuration Release -destination 'generic/platform=iOS' \
-  -xcconfig Configurations/NativeIntegratedRelease.xcconfig \
   -archivePath "$archive_path" CURRENT_PROJECT_VERSION="$build_number" \
-  PRODUCT_BUNDLE_IDENTIFIER="$bundle_id" archive "$@"
+  DIARY_ONE_NATIVE_BUNDLE_ID="$bundle_id" archive "$@"
 python3 scripts/native_package_preflight.py --require-pods --archive "$archive_path" \
   --bundle-id "$bundle_id" --build-number "$build_number" \
   --output "${archive_path}.content-check.json"
