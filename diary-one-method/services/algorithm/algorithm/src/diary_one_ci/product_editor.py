@@ -224,6 +224,13 @@ WRITER_PROMPT += '''\n不要把不同视频当作连续拍摄，素材导入顺�
 每句话描述同一视频内成立的关系，跨视频可以并置画面，但不能虚构它们之间的动作、时间、空间联系。
 小记忆/高光每句仍只引用一个视频内的事实；Chapter先写自然段，无须输出引用字段。
 ''' + CHAPTER_VOICE
+VISUAL_PLACE_COPY_SCOPE = '\nvisual_places按主地标、其他已核准地标的顺序列出。标题可用代表主体的名称；正文在叙述已确认的各实物时可自然使用各自的专名，包括同帧出现的背景实物。每一项仅由它列出的frame_ids支持，只有共同支持帧才可叙述共现，不能据此宣称拍摄者曾到访或身处该地。'
+WRITER_PROMPT += VISUAL_PLACE_COPY_SCOPE
+WRITER_PROMPT += '''
+attached_gallery_frame_ids列出随附的真实选图，按每项visual_places的frame_ids辨认对应画面。对照原图和事实来写，画面难以看准的材质、工程构造、色调只写看得清的外形或动作。
+同一地标有不同经历时，把各自值得回忆的内容分句写进同一段。每个视角用该素材看得清的一处动作或景物支撑。相似取景不用反复描写。不能从不同取景推断行走路线、进入建筑或时间先后。
+'''
+SOURCE_SCOPE_PROMPT += VISUAL_PLACE_COPY_SCOPE
 REVIEW_PROMPT += SOURCE_SCOPE_PROMPT
 REVIEW_PROMPT += '''\n有narrative_details时，检查的是返回文稿是否真正围绕MAIN细节展开：
 不能把优先事实里的普通背景都抄入正文，也不能让BACKGROUND或无关路人细节占据叙述中心。
@@ -1390,6 +1397,17 @@ def compile_copy(output, memories, review=False, *, pending_transition_review=Fa
     return accepted, ledger
 
 
+def scoped_visual_places(fact, frame_ids):
+    from .product_evidence import place_fields, place_rows
+
+    scoped = []
+    for place in place_rows(fact):
+        approved = [frame for frame in place['frame_ids'] if frame in frame_ids]
+        if approved:
+            scoped.append({**place, 'frame_ids': approved})
+    return place_fields(scoped)
+
+
 def memory_specs(chapters, moments, facts, *, frame_claim_supports=()):
     memories = [{'id': c['id'], 'kind': 'CHAPTER', 'theme': c['theme'], 'fact_ids': c['fact_ids'],
                  **({'selected_title_fact_ids': list(dict.fromkeys(
@@ -1409,6 +1427,11 @@ def memory_specs(chapters, moments, facts, *, frame_claim_supports=()):
         chapter = memory['kind'] == 'CHAPTER'
         if chapter:
             source_chapter = next(c for c in chapters if c['id'] == memory['id'])
+            selections = source_chapter.get('media_choices', [])
+            for fact in memory['facts']:
+                displayed = [c['frame_id'] for c in selections
+                             if c['asset_id'] == fact['asset_id'] and fact['id'] in c['fact_ids']]
+                fact.update(scoped_visual_places(facts[fact['id']], displayed))
             selected_fact_ids = []
             for choice in source_chapter.get('media_choices', []):
                 for fid in choice.get('fact_ids', []):
@@ -1452,6 +1475,10 @@ def memory_specs(chapters, moments, facts, *, frame_claim_supports=()):
                     fact['frame_observations'] = observations
         if not chapter:
             moment = next(m for m in moments if m['id'] == memory['id'])
+            fact = memory['facts'][0]
+            focus_frames = (moment['focus_frame_ids'] if moment.get('anchor_reviewed_with_images')
+                            else fact.get('evidence_frame_ids', []))
+            fact.update(scoped_visual_places(facts[fact['id']], focus_frames))
             if moment.get('anchor_reviewed_with_images'):
                 fact = memory['facts'][0]
                 points = dict(zip(fact['evidence_frame_ids'], fact['frame_pts_ms']))
@@ -1919,14 +1946,14 @@ def sentence_verification_items(items, repaired_output):
             scopes.append({'source_index': sentence['source_index'], 'draft_text': sentence['text'],
                 'asset_id': next(iter(aids)), 'facts': [
                     {k: f[k] for k in ('id', 'asset_id', 'text', 'temporal_support', 'frame_pts_ms',
-                                       'visual_reviewed', 'evidence_frame_ids') if k in f}
+                                       'visual_reviewed', 'evidence_frame_ids', 'visual_places', 'visual_place') if k in f}
                     for f in facts.values() if f['asset_id'] in aids]})
         memory['verification_sentence_scopes'] = scopes
         memory['verification_title_fact_ids'] = row['title_fact_ids']
         compiled_items.append(memory)
         context_items.append({'id': memory['id'], 'kind': 'CHAPTER',
             'title': row['title'], 'title_fact_ids': row['title_fact_ids'],
-            'title_evidence': [{k: facts[fid][k] for k in ('id', 'asset_id', 'text')} for fid in row['title_fact_ids']],
+            'title_evidence': [{k: facts[fid][k] for k in ('id', 'asset_id', 'text', 'visual_places', 'visual_place') if k in facts[fid]} for fid in row['title_fact_ids']],
             'source_sentences': [{'source_index': g['source_index'], 'text': g['draft_text']} for g in scopes],
             'sentence_checks': scopes,
             **({'review_mode': 'LOCAL_COPY_VERDICTS',
@@ -2822,6 +2849,7 @@ def normalize_explicit_empty_copy_removals(output, repair_items, *, stage):
 def write_and_review(items, stages, *, ask, time_basis, stage_runs, final_evidence=(), final_evidence_scope=None, editorial_examples=None):
     """Shared by the live pipeline and fixed-structure copy comparisons."""
     from . import x02
+    from .product_evidence import place_rows
     packet = {'draft_output': {}, 'review_output': {}, 'repair_output': {}, 'drafts': {}, 'reviewed': {},
               'writer_ledger': [], 'review_ledger': [], 'repair_ledger': [], 'copy_response_normalizations': []}
     if not items:
@@ -2854,7 +2882,17 @@ def write_and_review(items, stages, *, ask, time_basis, stage_runs, final_eviden
             for m in items]}
         packet['writer_material_scope'] = {m['id']: m.get('writing_scope') for m in prose_input['items']
                                             if m['kind'] == 'CHAPTER'}
-        packet['draft_output'] = ask(stages[0], WRITER_PROMPT, writer_schema(items), prose_input)
+        named_frames = {
+            fid for memory in chapters for fact in memory.get('chapter_anchor', {}).get('facts', [])
+            for place in place_rows(fact) for fid in place['frame_ids']
+        }
+        # The anchor contains only fact/identity bindings from selected gallery frames.
+        # Preserve the same bounded source-image ordering as final review.
+        writer_images = [entry for entry in final_evidence if entry[1]['frame_id'] in named_frames]
+        if writer_images:
+            prose_input['attached_gallery_frame_ids'] = [frame['frame_id'] for _, frame, _ in writer_images]
+        packet['draft_output'] = ask(stages[0], WRITER_PROMPT, writer_schema(items), prose_input,
+                                     **({'evidence': writer_images} if writer_images else {}))
         packet['drafts'], packet['writer_ledger'] = compile_copy(
             packet['draft_output'], [m for m in items if m['kind'] != 'CHAPTER'])
         raw_items = packet['draft_output'].get('items', [])
@@ -3414,6 +3452,7 @@ def run(*, bundle, observations, observation_ledger, evidence_ledger, unresolved
             'copy_review_flags': copy['style_flags'],
             'theme_groups': [{**g, 'asset_ids': [x02._app_asset_uuid(asset_map[a]['asset_id']) for a in g['asset_ids']]} for g in c.get('theme_groups', [])],
             'organization_basis': c.get('organization_basis'), 'region_id': c.get('region_id'),
+            'recognized_places': c.get('recognized_places', []), 'location_basis': c.get('location_basis', 'UNKNOWN'),
             'highlights': nested, 'publication_status': 'STAGED_PREVIEW_VALIDATED'})
     for m in moments:
         if m['parent_chapter_id'] is not None:

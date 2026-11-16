@@ -162,13 +162,13 @@ class Gateway(ScriptedGateway):
                         not_visible_quote='') for f in c['facts']]))
         elif stage.startswith(('S09A_PRODUCT_VISUAL', 'S14A_PRODUCT_VISUAL')):
             if stage.endswith('_SCENE'):
-                output = {'assets': [dict(asset_id=aid, observations=[dict(text='街边有人散步。',
+                output = {'assets': [dict(asset_id=aid, landmarks=[], observations=[dict(text='街边有人散步。',
                     evidence_frame_ids=[x['id'] for x in frames], temporal_support='STATE')], uncertainties=[])
                     for aid, frames in context['shown_frames'].items()]}
                 return dataclasses.replace(result, output=output)
             output = {'items': [dict(fact_id=f['fact_id'], decision='KEEP', text=f['text'],
                 evidence_frame_ids=[x['id'] for x in context['shown_frames'][f['asset_id']]],
-                temporal_support='STATE', reason='Fixture visual check', corrections=[]) for f in context['facts']]}
+                temporal_support='STATE', reason='Fixture visual check', corrections=[], visual_places=[]) for f in context['facts']]}
         elif stage == 'S10_PRODUCT_REGION_THEME_ORGANIZATION':
             output = {'assets': [dict(asset_id=r['asset_id'], environment='UNKNOWN',
                 activity_key=r['source_chapter_id'], theme_key='fixture-scene',

@@ -3,6 +3,7 @@
 This assembles input, not a visual verdict. A valid reference or a supplied
 image does not establish that its source fact is true.
 """
+from .product_evidence import place_fields, place_rows
 from collections import Counter
 from pathlib import Path
 
@@ -164,6 +165,9 @@ def build_final_claim_batches(context_items, evidence, evidence_scope):
                     claim['frame_refs'].append({'fact_id': fid, 'asset_id': aid, 'source_asset_id': source,
                         'frame_id': frame_id, 'media_kind': asset['media_kind'],
                         'source_timestamp_ms': frame.get('source_timestamp_ms')})
+                    names = [{'id': place['id'], 'name': place['name']} for place in place_rows(fact)
+                             if frame_id in place['frame_ids']]
+                    claim['frame_refs'][-1].update(place_fields(names))
                     if key not in keys:
                         keys.append(key)
             # Canonical temporal order within each source; source IDs do not

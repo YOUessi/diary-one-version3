@@ -10,6 +10,7 @@ evidence_quote必须逐字摘自对应fact.text的一个连续片段，不拼接
 role为MAIN（本次经历最值得留下的动作或具体画面）、SUPPORT（帮助理解或呼应主线的细节）、BACKGROUND（普通伴随背景，无需逐一交代）。
 先理解这是什么经历，再选具体细节。活动主线与有辨识度的细节优先；普通路况、车把手臂、无关路人衣着不因被识别就成为重点。
 selection_focus是已选章节的叙述方向提示，必须仍由facts支持，不是额外事实。让MAIN体现经历的具体特点，不把背景按识别顺序全升为MAIN。
+同一已辨认地标在不同素材中呈现不同经历或视角时，各自具体的看点可作MAIN或SUPPORT；不因一张是封面就把另一种经历归为普通背景，也不推断素材间的移动或先后。
 园林可重有特色的园景构造，动物园可重动物可见姿态，博物馆可重展品细节；按本次证据判断，不硬套场景模板。
 颜色、背景、人物并非一律删除：若它们让主体更具体或帮助回忆，仍可为MAIN或SUPPORT。
 至少有一个MAIN；不规定细节数、字数、句数，也不要求所有fact或所有视频都有detail。
@@ -85,10 +86,17 @@ def writing_context(memory, brief=None):
         base['chapter_anchor'] = deepcopy(memory['chapter_anchor'])
     if brief and brief.get('narrative_details'):
         facts = {f['id']: f for f in memory['facts']}
-        material = [{**deepcopy(d), 'asset_id': facts[d['fact_id']]['asset_id']}
-                    for d in brief['narrative_details'] if d['role'] in ('MAIN', 'SUPPORT')]
+        material = []
+        for detail in brief['narrative_details']:
+            if detail['role'] in ('MAIN', 'SUPPORT'):
+                fact = facts[detail['fact_id']]
+                row = {**deepcopy(detail), 'asset_id': fact['asset_id']}
+                for key in ('visual_places', 'visual_place'):
+                    if key in fact:
+                        row[key] = deepcopy(fact[key])
+                material.append(row)
         return {**base, 'writing_scope': 'SELECTED_EXCERPTS_FULL_FACTS_RESERVED_FOR_INDEPENDENT_REVIEW',
                 'writing_material': material}
     return {**base, 'writing_scope': 'FULL_FACTS_FALLBACK_WITHOUT_VALID_BRIEF',
-            'facts': [{k: f[k] for k in ('id', 'asset_id', 'text', 'frame_observations') if k in f}
+            'facts': [{k: f[k] for k in ('id', 'asset_id', 'text', 'frame_observations', 'visual_places', 'visual_place') if k in f}
                       for f in memory['facts']]}

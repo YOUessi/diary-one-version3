@@ -35,6 +35,43 @@ final class V4ChapterRepositoryTests: XCTestCase {
         XCTAssertEqual(detail?.media.count, 1)
         XCTAssertEqual(detail?.media.first?.presentationKind, .photo)
     }
+    func testRecognizedPlacesSurvivePersistenceAndAppearOnceWithoutCameraLocation() async throws {
+        let (repository, saved, response) = fixture()
+        let result = try XCTUnwrap(response.result)
+        let data = try JSONEncoder().encode(result)
+        var wire = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
+        var chapters = try XCTUnwrap(wire["chapters"] as? [[String: Any]])
+        chapters[0]["recognized_places"] = [
+            ["id": "sydney-opera-house", "name": "悉尼歌剧院"],
+            ["id": "lake", "name": "湖边"]
+        ]
+        chapters[0]["location_basis"] = "VISUAL_ID"
+        chapters[0]["region_id"] = "sydney-opera-house"
+        wire["chapters"] = chapters
+        let decoded = try JSONDecoder().decode(V4ChapterResult.self, from: JSONSerialization.data(withJSONObject: wire))
+        let accepted = V4JobResponse(job_id: response.job_id, day_revision_id: response.day_revision_id,
+            status: response.status, result: decoded, publish: response.publish)
+        try await repository.accept(accepted, expected: saved)
+        let revisions = try await repository.revisions()
+        let persisted = try XCTUnwrap(revisions.first?.result?.chapters.first)
+        XCTAssertEqual(persisted.region_id, "sydney-opera-house")
+        XCTAssertEqual(persisted.location_basis, .visualID)
+        XCTAssertEqual(persisted.recognized_places, [
+            .init(id: "sydney-opera-house", name: "悉尼歌剧院"), .init(id: "lake", name: "湖边")
+        ])
+        let day = try await repository.day(id: saved.day)
+        guard let item = day?.items.first, case let .chapter(chapter) = item,
+              let ref = chapter.reference else { return XCTFail("Missing accepted chapter") }
+        XCTAssertEqual(chapter.tags, ["悉尼歌剧院"])
+        XCTAssertNil(chapter.locationLabel)
+        let detail = try await repository.detail(for: ref)
+        XCTAssertEqual(detail?.tags, ["悉尼歌剧院"])
+        let legacy = try JSONDecoder().decode(V4ChapterResult.self, from: data)
+        XCTAssertNil(legacy.chapters.first?.recognized_places)
+        XCTAssertNil(legacy.chapters.first?.location_basis)
+        XCTAssertNil(legacy.chapters.first?.region_id)
+    }
+
     func testUnadmittedResultDoesNotReplacePreviouslyAcceptedResult() async throws {
         let (repository, saved, response) = fixture()
         try await repository.accept(response, expected: saved)

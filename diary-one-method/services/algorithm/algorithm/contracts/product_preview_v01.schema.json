@@ -285,6 +285,21 @@
             "null"
           ]
         },
+        "recognized_places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "name"],
+            "properties": {
+              "id": { "$ref": "#/$defs/text" },
+              "name": { "$ref": "#/$defs/text" }
+            }
+          }
+        },
+        "location_basis": {
+          "enum": ["VISUAL_ID", "GPS_AND_VISUAL_ID", "GPS", "UNKNOWN"]
+        },
         "theme_groups": {
           "type": "array",
           "items": {

@@ -25,6 +25,20 @@ struct V4ChapterResult: Codable, Sendable {
         let theme_groups: [Group]
         var tags: [String]? = nil
         var selection_focus: SelectionFocus? = nil
+        var region_id: String? = nil
+        var recognized_places: [RecognizedPlace]? = nil
+        var location_basis: LocationBasis? = nil
+
+        struct RecognizedPlace: Codable, Equatable, Sendable {
+            let id: String
+            let name: String
+        }
+        enum LocationBasis: String, Codable, Sendable {
+            case visualID = "VISUAL_ID"
+            case gpsAndVisualID = "GPS_AND_VISUAL_ID"
+            case gps = "GPS"
+            case unknown = "UNKNOWN"
+        }
         struct SelectionFocus: Codable, Sendable {
             let experience_kind: String
             let fact_ids: [String]
@@ -310,8 +324,17 @@ actor V4ChapterRepository: DiaryRepository, MemoryDetailRepository, ChapterSearc
         .init(dayID: saved.day, resultID: saved.jobID, revisionID: saved.revisionID, chapterID: chapter.id)
     }
     private func displayTags(_ chapter: V4ChapterResult.Chapter) -> [String] {
-        (chapter.tags ?? []).map { ($0.split(separator: ".").last.map(String.init) ?? $0)
+        var tags = (chapter.tags ?? []).map { ($0.split(separator: ".").last.map(String.init) ?? $0)
             .replacingOccurrences(of: "_", with: " ").lowercased().capitalized }
+        guard let places = chapter.recognized_places, !places.isEmpty else { return tags }
+        let copy = [chapter.title, chapter.preview_story ?? "", V4ChapterContent.narrative(chapter)]
+        for place in places {
+            let name = place.name.trimmingCharacters(in: .whitespacesAndNewlines)
+            guard !name.isEmpty, !copy.contains(where: { $0.localizedCaseInsensitiveContains(name) }),
+                  !tags.contains(where: { $0.caseInsensitiveCompare(name) == .orderedSame }) else { continue }
+            tags.append(name)
+        }
+        return tags
     }
     private func hero(_ chapter: V4ChapterResult.Chapter, _ saved: V4SavedRevision) -> DiaryMediaVM? {
         guard let asset = saved.assets.first(where: { $0.id.uuidString.lowercased() == chapter.hero_asset_id.lowercased() }),

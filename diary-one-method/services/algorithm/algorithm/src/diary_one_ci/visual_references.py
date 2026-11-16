@@ -277,6 +277,7 @@ def enrich_facts(facts, assets, bundle, ask):
                         text = '可见%s%s%s。' % (label, refs[0]['name'], depiction)
                     # Keep existing fact/evidence IDs; no new cross-asset or temporal claim.
                     annotation = {k: v for k, v in record.items() if k != 'judgment'}
+                    annotation['depiction'] = result['depiction']
                     updated[fid] = {**updated[fid], 'text': updated[fid]['text'] + text}
                     if scene:
                         updated[fid]['reference_scenes'] = [*updated[fid].get('reference_scenes', []), annotation]
