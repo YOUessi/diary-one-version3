@@ -228,7 +228,7 @@ VISUAL_PLACE_COPY_SCOPE = '\nvisual_places按主地标、其他已核准地标�
 WRITER_PROMPT += VISUAL_PLACE_COPY_SCOPE
 WRITER_PROMPT += '''
 attached_gallery_frame_ids列出随附的真实选图，按每项visual_places的frame_ids辨认对应画面。对照原图和事实来写，画面难以看准的材质、工程构造、色调只写看得清的外形或动作。
-同一地标有不同经历时，把各自值得回忆的内容分句写进同一段。每个视角用该素材看得清的一处动作或景物支撑。相似取景不用反复描写。不能从不同取景推断行走路线、进入建筑或时间先后。
+同一地标有不同经历时，把各自值得回忆的内容分句写进同一段。每个视角用该素材看得清的一处动作或景物支撑。当具名地标构成本章主体时，在标题或正文中自然写出已核准的专名；与章节无关的陪衬可以略去。相似取景不用反复描写。不能从不同取景推断行走路线、进入建筑或时间先后。
 '''
 SOURCE_SCOPE_PROMPT += VISUAL_PLACE_COPY_SCOPE
 REVIEW_PROMPT += SOURCE_SCOPE_PROMPT

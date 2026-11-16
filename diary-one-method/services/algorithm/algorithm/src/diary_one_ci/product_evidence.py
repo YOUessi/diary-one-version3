@@ -4,6 +4,7 @@ Model judgments remain fallible. Missing/invalid judgments never count as a pass
 """
 from collections import Counter
 from copy import deepcopy
+import hashlib
 import re
 import unicodedata
 from . import chapter_organization, scene_selection
@@ -164,6 +165,24 @@ _LANDMARK_NAMES = {
 }
 _LANDMARK_IDS = {name: identity for identity, name in _LANDMARK_NAMES.items()}
 
+# Exact, curated aliases are used only after the model has confirmed the
+# object in the selected frame. They are never suggestions sent to the VLM.
+_VERIFIED_NAME_IDS = {
+    **_LANDMARK_IDS,
+    '东京塔': 'tokyo-tower', '東京タワー': 'tokyo-tower',
+    '阿奇博尔德喷泉': 'archibald-fountain', '海德公园阿奇博尔德喷泉': 'archibald-fountain',
+    '阿奇博尔德纪念喷泉': 'archibald-fountain',
+    'archibald fountain': 'archibald-fountain', 'archibald memorial fountain': 'archibald-fountain',
+}
+
+
+def verified_name_id(name):
+    key = ' '.join(unicodedata.normalize('NFKC', name).casefold().split())
+    if key in _VERIFIED_NAME_IDS:
+        return _VERIFIED_NAME_IDS[key]
+    # Open-set IDs identify the reviewed name, not an unverified translation.
+    return 'place-' + hashlib.sha256(key.encode('utf-8')).hexdigest()[:24]
+
 
 def place_slug(value):
     if not isinstance(value, str) or len(value) > 120:
@@ -222,7 +241,8 @@ def verified_place(review, proposals, fact_frames):
     names = {p['name'] for p in matches}
     if len(names) != 1 or set(frames) != {p['frame_id'] for p in matches}:
         return None
-    return {'id': slug, 'name': names.pop(), 'frame_ids': list(frames)}
+    name = names.pop()
+    return {'id': verified_name_id(name), 'name': name, 'frame_ids': list(frames)}
 
 
 def validate_corrections(row, original):

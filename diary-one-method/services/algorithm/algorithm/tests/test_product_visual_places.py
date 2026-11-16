@@ -73,7 +73,7 @@ def test_unconfirmed_depicted_and_unrelated_identity_do_not_label_facts(tmp_path
 def test_open_set_identity_combines_only_the_reviewed_frames(tmp_path):
     places = [landmark(frame, 'La Sagrada Família', '圣家堂') for frame in ['roof', 'harbour']]
     facts, _ = review(tmp_path, places, {'id': 'la-sagrada-familia', 'frame_ids': ['roof', 'harbour']})
-    assert facts['F001']['visual_place'] == {'id': 'la-sagrada-familia', 'name': '圣家堂',
+    assert facts['F001']['visual_place'] == {'id': product_evidence.verified_name_id('圣家堂'), 'name': '圣家堂',
                                             'frame_ids': ['roof', 'harbour']}
 
 
@@ -165,7 +165,7 @@ def test_normal_v08_route_publishes_the_independent_selected_frame_identity(tmp_
     assert selected['claims'][0]['visual_place'] == fact['visual_place']
     writer = next(c['context']['items'][0] for c in gateway.calls if c['stage'] == 'S11_PRODUCT_WRITER')
     assert writer['chapter_anchor']['facts'][0]['visual_place'] == fact['visual_place']
-    assert [p['id'] for p in fact['visual_places']] == ['sydney-opera-house', 'sydney-harbour-bridge']
+    assert [p['id'] for p in fact['visual_places']] == ['sydney-opera-house', product_evidence.verified_name_id('悉尼海港大桥')]
     assert writer['chapter_anchor']['facts'][0]['visual_places'] == fact['visual_places']
     assert {m['id'] for m in selected['recognized_places']} == {p['id'] for p in fact['visual_places']}
     schema = Path(__file__).parents[1] / 'contracts/product_preview_v01.schema.json'
@@ -200,7 +200,7 @@ def test_composite_fact_names_each_approved_landmark_and_scopes_writer_and_final
               {'id': 'tower-of-london', 'frame_ids': ['roof']}]
     facts, _ = review(tmp_path, places, answer, fact_text='前方是双塔桥，背景是城堡。')
     fact = facts['F001']
-    assert [p['id'] for p in fact['visual_places']] == ['tower-bridge', 'tower-of-london']
+    assert [p['id'] for p in fact['visual_places']] == ['tower-bridge', product_evidence.verified_name_id('伦敦塔')]
     assert fact['visual_place'] == fact['visual_places'][0]
     assert 'visual_places' not in facts['F002']
     chapter = {'id': 'C01', 'theme': '水边', 'fact_ids': ['F001'], 'hero_asset_id': 'V001', 'hero_frame_id': 'roof',
@@ -237,3 +237,16 @@ def test_explicit_empty_array_does_not_resurrect_old_primary_or_reason():
     facts, _ = product_evidence.compile_visual(request, {'F001': source}, {'V001': {'roof': {'source_timestamp_ms': 0}}},
         landmarks={'V001': [{'id': 'tower-bridge', 'name': '伦敦塔桥', 'frame_id': 'roof'}]})
     assert 'visual_place' not in facts['F001'] and 'visual_places' not in facts['F001']
+
+
+def test_model_alias_is_not_a_durable_identity_for_an_open_set_place():
+    def resolved(alias, name):
+        row = {'id': alias, 'frame_ids': ['roof']}
+        proposals = [{'id': alias, 'name': name, 'frame_id': 'roof'}]
+        return product_evidence.verified_place(row, proposals, ['roof'])['id']
+    assert resolved('bishops-palace', '海德公园阿奇博尔德喷泉') == 'archibald-fountain'
+    assert resolved('archibald-memorial-fountain', '阿奇博尔德喷泉') == 'archibald-fountain'
+    open_id = resolved('some-other-castle', 'Northmere Observatory')
+    assert open_id.startswith('place-')
+    assert open_id == resolved('observatory-of-northmere', 'NORTHMERE  Observatory')
+    assert open_id != resolved('some-other-castle', 'Southmere Observatory')
