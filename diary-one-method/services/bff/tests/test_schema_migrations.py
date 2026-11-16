@@ -78,3 +78,20 @@ def test_new_service_admission_tables_have_global_gate_and_expiring_leases():
     assert "lease_id VARCHAR(36) NOT NULL" in leases
     assert "resource VARCHAR(64) NOT NULL" in leases
     assert "expires_at TIMESTAMP WITH TIME ZONE NOT NULL" in leases
+
+
+def test_legacy_migration_preserves_unverified_history_and_prevents_new_duplicates():
+    import sqlite3
+    from contextlib import closing
+    import pytest
+
+    index_ddl = next(sql for sql in STATEMENTS if sql.startswith("CREATE UNIQUE INDEX")
+                     and "uq_cloud_jobs_day_revision_id" in sql)
+    with closing(sqlite3.connect(":memory:")) as db:
+        db.execute("CREATE TABLE cloud_jobs (day_revision_id TEXT NOT NULL, input_fingerprint TEXT)")
+        db.executemany("INSERT INTO cloud_jobs VALUES (?, NULL)", [("old",), ("old",)])
+        db.execute(index_ddl)
+        db.execute("INSERT INTO cloud_jobs VALUES ('new', 'first')")
+        with pytest.raises(sqlite3.IntegrityError):
+            db.execute("INSERT INTO cloud_jobs VALUES ('new', 'retry')")
+        assert db.execute("SELECT count(*) FROM cloud_jobs").fetchone() == (3,)

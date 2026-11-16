@@ -7,7 +7,7 @@ STATEMENTS = (
     "ALTER TABLE cloud_jobs ADD COLUMN IF NOT EXISTS owner_email VARCHAR(320)",
     "ALTER TABLE cloud_jobs ADD COLUMN IF NOT EXISTS input_fingerprint VARCHAR(64)",
     "CREATE INDEX IF NOT EXISTS ix_cloud_jobs_owner_email ON cloud_jobs (owner_email)",
-    "CREATE UNIQUE INDEX IF NOT EXISTS uq_cloud_jobs_day_revision_id ON cloud_jobs (day_revision_id)",
+    "CREATE UNIQUE INDEX IF NOT EXISTS uq_cloud_jobs_day_revision_id ON cloud_jobs (day_revision_id) WHERE input_fingerprint IS NOT NULL",
     "CREATE INDEX IF NOT EXISTS ix_account_deletion_receipts_expires_at ON account_deletion_receipts (expires_at)",
     "CREATE TABLE IF NOT EXISTS daily_quota_usage (quota_day DATE NOT NULL, caller_key VARCHAR(400) NOT NULL, used INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (quota_day, caller_key), CONSTRAINT ck_daily_quota_usage_nonnegative CHECK (used >= 0))",
     "CREATE INDEX IF NOT EXISTS ix_daily_quota_usage_caller_key ON daily_quota_usage (caller_key)",
