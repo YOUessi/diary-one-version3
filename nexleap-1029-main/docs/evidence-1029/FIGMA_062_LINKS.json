@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"mutatedNodeIds\":[\"10034:4\",\"10034:70\",\"10034:592\",\"10039:205\",\"I10061:413;8403:330\",\"I10061:413;8403:331\",\"I10061:779;8403:662\",\"I10061:779;8403:663\",\"I10061:1145;8403:330\",\"I10061:1145;8403:331\",\"I10061:1511;8403:662\",\"I10061:1511;8403:663\"],\"before\":[{\"id\":\"10034:4\",\"text\":\"First-person scene references: hiking, cycling and lively city streets. Each demo has 2 silent Live clips, 2 photos and 1 ten-second video, plus a separate Hero. These are demo fixtures, not product limits. Camera mounting is unverified.\\nEditable image posters are shown here; the local preview plays the actual files. Gardening uses the user-selected herb-picking video; its local clip package is still pending.\"},{\"id\":\"10034:70\",\"reactions\":[]},{\"id\":\"10034:592\",\"reactions\":[]},{\"id\":\"10039:205\",\"reactions\":[]}]}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}

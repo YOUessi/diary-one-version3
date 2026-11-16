@@ -1,0 +1,9 @@
+{
+  "verifiedAt": "2026-10-30",
+  "remote": "https://github.com/Nexleap-Tech/nexleap-1029",
+  "mainAtVerification": "64cc2699aedff1c17030914a8c406b8ba2991cff",
+  "tag": "nexleap-1029-media063-20261030",
+  "peeledTagCommit": "64cc2699aedff1c17030914a8c406b8ba2991cff",
+  "method": "git ls-remote after atomic push",
+  "note": "063B text refinement follows this verified checkpoint. No history rewritten."
+}

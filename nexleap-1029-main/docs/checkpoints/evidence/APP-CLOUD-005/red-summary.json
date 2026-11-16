@@ -1,0 +1,64 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "modelName" : "iPhone 16 Pro",
+        "osVersion" : "18.3.1",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 4,
+      "passedTests" : 2,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "DiaryOneInternal · Built with macOS 15.7.2",
+  "expectedFailures" : 0,
+  "failedTests" : 4,
+  "finishTime" : 1789041271.083,
+  "passedTests" : 1,
+  "result" : "Failed",
+  "skippedTests" : 0,
+  "startTime" : 1789041220.102,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Expectation failed: expected error \"conflict\" of type ResearchAdmissionError, but \"invalidWire\" of type JobServiceError was thrown instead: try await pipeline.reconcile(manifestSHA256: hash) → .invalidWire",
+      "targetName" : "DiaryOneTests",
+      "testIdentifier" : 5,
+      "testName" : "newDefaultNeverMigratesOrReplaysAnOldPersistedAttempt()"
+    },
+    {
+      "failureText" : "Expectation failed: expected error \"notAccepting\" of type JobServiceError, but \"identityMismatch\" of type JobServiceError was thrown instead: try await client(wire).preflight() → .identityMismatch",
+      "targetName" : "DiaryOneTests",
+      "testIdentifier" : 4,
+      "testName" : "occupied005DoesNotAuthorizeAnotherSubmission()"
+    },
+    {
+      "failureText" : "Expectation failed: (cloud[\"PROCESSING_PROFILE_ID\"] as? String → \"r2_v163_qwen3_vl_flash_20260122_prompt_json_v2\") == (app.processingProfileID → \"r2_v163_qwen3_vl_flash_20260122_v1\")",
+      "targetName" : "DiaryOneTests",
+      "testIdentifier" : 1,
+      "testName" : "shippingIdentityMatchesIndependentCloudConstants()"
+    },
+    {
+      "failureText" : "Caught error: .identityMismatch",
+      "targetName" : "DiaryOneTests",
+      "testIdentifier" : 2,
+      "testName" : "shippingPreflightConsumesOriginalCloudServiceResponse()"
+    }
+  ],
+  "title" : "Test - DiaryOneInternal",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 5
+}

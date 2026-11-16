@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": [
+    "portrait cover fills its existing 3:4 card",
+    "home really wraps through the two-second loop",
+    "offscreen sea cover pauses",
+    "at most one cover plays after scrolling",
+    "calendar freezes every home loop",
+    "Reduce Motion stops home without a reload",
+    "detail keeps full garden narrative",
+    "home uses half-length Chinese paragraphs",
+    "all teasers preserve a paragraph at about half original length",
+    "failed preview leaves a clickable poster",
+    "failed preview adds no nested retry control",
+    "failed preview does not block detail navigation"
+  ],
+  "manifest": "b2da472582337acf1ef546fa41414e6f550cc911234ae1ea2d337003e87af315"
+}

@@ -1,0 +1,96 @@
+{
+  "checkpoint": "APP108",
+  "date": "2026-09-05",
+  "status": "OFFLINE_ORIGINAL_EVIDENCE_RECOVERY_PASS",
+  "input_app_commit": "2225032bb343de519030cbbcd2a8234f1e78e9de",
+  "input_project_commit": "4dc00283f4e709a0d013dc147a08e68208d27e06",
+  "review_clarification_project_commit": "bf10ec8b827acaf10600cb6f45db31fc588817d0",
+  "backend_sealed_commit": "4cb36e713a3caec476c8ced15e88a0794099abd1",
+  "evidence_directory": "/private/tmp/DiaryOneJobRecovery-Gate.0o2V68",
+  "test_gate": {
+    "expanded_cases": 816,
+    "test_methods": 349,
+    "added_expanded_cases": 65,
+    "added_test_methods": 17,
+    "receipt_added_cases": 30,
+    "persisted_coordinator_added_cases": 35,
+    "failures": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "consumer_release": "PASS",
+    "project_guard": "PASS",
+    "first_complete_build_test_run_passed": true,
+    "simulator_id": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+    "simulator_os": "18.3.1"
+  },
+  "evidence_sha256": {
+    "unit_summary.json": "9aa0595ec8a7bc9301407e2f11b792dea86d1433f448e6237668b4eee39099c3",
+    "be004_provenance.log": "0e10b143411ad9d9ffd7611896f15e27b431fab6f52974f68b1160caba711262",
+    "be005_provenance.log": "352e6b45bc2505b76fed7ab18ef6fce83f2d4ca4b20f1f3107935802004002f5",
+    "unit.log": "252b3f77dca04fef4ab8277949124bf13f4fa7ca8030d654647958f385085608",
+    "release.log": "1d575244822c2d73c6883f099d72494b9bd0fd31753104f37c71e3c59eff7932",
+    "project_guard.txt": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+    "FileJobRecoveryStore.swift": "f76c4cd27dcffe3dc5b1ac4e56d1e64cc26a8e37306a3f11a7823f8b084ce000",
+    "JobRecoveryCoordinator.swift": "eb2f70888e848a62f2e3888b888f8d8eecc46a80be4f7e818a66dd59c9a2e2f8",
+    "ResearchEvidenceIO.swift": "e6ca1e270702a49eeff3f87e74fe0766b0a78b2db836e648ce837922822aaab3",
+    "ResearchEvidencePackageBuilder.swift": "6edefc9a0d73c58f8db15c4ff617db8e813ffac8c1bace279b57afe4e7bb461a",
+    "FileResearchEvidenceReceiptStore.swift": "44645925cadeda960918ed0a765890066d16d1a778905189ebbd60e2154716fb",
+    "JobRecoveryCoordinatorTests.swift": "77e14d9ded153bf3e3eb52df88560af181519682ec91268280715fe6806ded2b",
+    "ResearchEvidenceReceiptTests.swift": "79df3ff33c05ebba9595fdfd350dadf3fc3d3573c36cffabcc46d4bd659412ee"
+  },
+  "xcode_project_changed": false,
+  "xcode_project_sha256": "1368c052d19bc3342b895368154975f7bfbbc6ff9e752f8dceadd49c2eb3933e",
+  "review": {
+    "independent_static_review": "READY_BEFORE_GATE",
+    "tests_frozen_before_build": true,
+    "shared_source_edits_overlapped": false,
+    "test_agent_connection_failed_during_last_supplement": true,
+    "root_completed_supplement_and_independent_reviewer_rechecked": true
+  },
+  "receipt": {
+    "schema_version": 1,
+    "directory": "ResearchEvidenceReceiptsV1",
+    "maximum_bytes": 2097152,
+    "immutable_conflicts_rejected": true,
+    "source_metadata_upload_part": false,
+    "media_bytes_in_receipt": false,
+    "absolute_paths_in_receipt": false,
+    "readback_and_fsync": true
+  },
+  "journal_discovery": {
+    "maximum_records": 4096,
+    "one_level_interruptible": true,
+    "recursive_media_scan": false,
+    "unknown_or_linked_entries_fail_closed": true,
+    "corrupt_record_contents_remain_discoverable": true
+  },
+  "result_receiving": {
+    "original_journal_authority_required": true,
+    "all_original_context_parts_checked": true,
+    "current_ledger_checked_before_and_after_GET_and_after_staging": true,
+    "staging_is_diary_publication": false,
+    "cross_store_atomic_publication_proven": false,
+    "request_only_compatibility_entry_remains": true,
+    "formal_wiring_requires_ledger_aware_persisted_entry": true
+  },
+  "raw_gate_logs": {
+    "unit.log": "Writing result bundle at path:\n\t/private/tmp/DiaryOneJobRecovery-Gate.0o2V68/Unit.xcresult\n\n--- xcodebuild: WARNING: Using the first of multiple matching destinations:\n{ platform:iOS Simulator, id:5533BC47-F129-4D4B-9187-8301DF2AEC4D, OS:18.3.1, name:iPhone 16 Pro }\n{ platform:iOS Simulator, id:5533BC47-F129-4D4B-9187-8301DF2AEC4D, OS:18.3.1, name:iPhone 16 Pro }\n2026-09-05 02:19:03.642 xcodebuild[52425:1528296] [MT] IDETestOperationsObserverDebug: 21.752 elapsed -- Testing started completed.\n2026-09-05 02:19:03.643 xcodebuild[52425:1528296] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start\n2026-09-05 02:19:03.643 xcodebuild[52425:1528296] [MT] IDETestOperationsObserverDebug: 21.752 sec, +21.752 sec -- end\nTesting started\n",
+    "release.log": "--- xcodebuild: WARNING: Using the first of multiple matching destinations:\n{ platform:iOS Simulator, id:5533BC47-F129-4D4B-9187-8301DF2AEC4D, OS:18.3.1, name:iPhone 16 Pro }\n{ platform:iOS Simulator, id:5533BC47-F129-4D4B-9187-8301DF2AEC4D, OS:18.3.1, name:iPhone 16 Pro }\n",
+    "project_guard.txt": "PROJECT_GUARD_PASS: accepted Xcode project structure is intact.\nprotected_file=DiaryOne.xcodeproj/project.pbxproj\nsha256=1368c052d19bc3342b895368154975f7bfbbc6ff9e752f8dceadd49c2eb3933e\n"
+  },
+  "previous_app_tag": "app-v02-shared-limits-20260905",
+  "planned_app_tag": "app-original-evidence-recovery-20260905",
+  "project_remote_status": "LOCAL_CHECKPOINT_ONLY_NOT_PUSHED_BY_04",
+  "explicit_exclusions": [
+    "APP_BUILT_POST_CONSUMED_BY_ACTUAL_BACKEND_PARSER",
+    "HTTP_TLS_OR_LISTENER_ACCEPTANCE",
+    "AUTOMATIC_STARTUP_UI_WIRING",
+    "DATE_MAPPING_AND_DIARY_PUBLICATION",
+    "TRUE_POWER_LOSS_OR_PHONE_PROCESS_TEST",
+    "UI_FIGMA_OR_PHONE_INSTALL",
+    "PHONE_ALBUM_CONTAINER_DESKTOP_REAL_MEDIA",
+    "REAL_CLOUD_CREDENTIALS_OR_MODEL_CALLS",
+    "SDK_05_07_IMPLEMENTATION",
+    "COMPLETE_BETA_OR_PRODUCTION_READINESS"
+  ]
+}

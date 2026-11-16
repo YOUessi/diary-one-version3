@@ -1,0 +1,9 @@
+{
+  "stagedFileCount": 163,
+  "largestStagedFileBytes": 19931900,
+  "largestStagedFile": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/video-01.mp4",
+  "excludedDataOrOversizeHits": [],
+  "highConfidenceSecretPatternFileHits": [],
+  "productionFilesChangedAfterPackageSeal": [],
+  "scope": "Final staged changes; earlier report separately checks complete reachable history. Pattern scan is bounded, not proof against every unknown secret format."
+}

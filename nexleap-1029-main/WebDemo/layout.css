@@ -1,0 +1,113 @@
+/* UI-DEV-032 candidates. Only home cards/rows change. All non-Diary styling
+   remains in the byte-preserved 031 style.css. No global icon rescaling. */
+.embedded{padding:0;display:block;background:var(--base)}
+.embedded .demo-guide,.embedded .mobile-demo-note{display:none}
+.embedded .device-shell{width:100%;margin:0}
+.embedded .phone{height:100dvh;max-height:none;min-height:0;border:0;border-radius:0;box-shadow:none}
+.timeline{gap:16px}
+.timeline-single{width:100%;max-width:none;margin:0}
+.timeline-pair{gap:12px;align-items:stretch}
+.timeline-pair>.chapter-card .chapter-open{height:100%}
+.timeline-pair>.aha-caption .aha-open{height:100%}
+.timeline-pair>.aha-caption .aha-art{flex-shrink:0}
+.timeline-pair>.aha-caption .card-copy{flex:1}
+.timeline-pair>.aha-caption .aha-time{margin-top:auto}
+.chapter-card .chapter-open{aspect-ratio:1;min-height:0}
+.chapter-card .card-copy{bottom:16px;left:14px;right:14px;gap:7px}
+.chapter-card .card-title{font-size:24px;line-height:29px;-webkit-line-clamp:2;overflow-wrap:normal}
+.chapter-card .card-shade{height:67%;background:linear-gradient(0deg,#000d 0%,#0008 38%,transparent 100%)}
+.chapter-card .card-tags{max-width:calc(100% - 12px)}
+.chapter-card .card-next{right:12px;bottom:18px}
+.chapter-card.is-narrow .chapter-open{aspect-ratio:3/4;min-height:238px}
+.chapter-card.is-narrow .card-copy{left:12px;right:12px;bottom:12px;gap:6px}
+.chapter-card.is-narrow .card-title{font-size:18px;line-height:23px}
+.chapter-card.is-narrow .card-tag{font-size:12px;line-height:16px;padding:3px 6px}
+.chapter-card.is-narrow .period{font-size:13px;height:22px;gap:4px}
+.chapter-card.is-narrow .period img{width:16px;height:16px}
+.chapter-card.is-narrow .card-next{bottom:13px;right:10px;width:16px;height:16px}
+.aha-card{height:auto;background:#eeece7}
+.aha-card .aha-open{display:flex;flex-direction:column;height:auto;color:var(--ink)}
+.aha-art{position:relative;display:block;width:100%;aspect-ratio:1;overflow:hidden;border-radius:12px}
+.aha-art .card-image{position:absolute;width:100%;height:100%;object-fit:cover}
+/* Fixture-specific focal crop keeps the dog above the overlay. The enlarged
+   original remains contain; this is not automatic subject detection. */
+.aha-card[data-thumbnail-focus="bottom"] .aha-art .card-image{object-position:50% 100%}
+.aha-card .aha-badge{left:12px;top:12px;font-size:11px;letter-spacing:.1px;background:#171717e6}
+.aha-card .card-copy{position:static;display:flex;gap:8px;padding:14px 14px 16px;min-width:0}
+.aha-card .aha-text{font-size:16px;line-height:22px;-webkit-line-clamp:3;overflow-wrap:normal}
+.aha-card .aha-time{font-size:12px;line-height:16px;color:var(--secondary)}
+.aha-card .card-shade{display:none}
+/* A: a 1:1 image and naturally sized copy, never a tall empty text panel. */
+.aha-compact .aha-open{display:grid;grid-template-columns:min(41%,144px) minmax(0,1fr);align-items:center}
+.aha-compact .aha-art{border-radius:12px 0 0 12px}
+.aha-compact .card-copy{padding:12px 14px;gap:8px;align-self:center}
+.aha-compact .aha-text{-webkit-line-clamp:4;font-size:16px;line-height:21px}
+.aha-compact>.card-star{left:calc(min(41%,144px) - 50px);right:auto}
+.aha-compact .aha-badge{top:10px;left:10px;font-size:10px;padding:3px 5px}
+/* B: a large square photo with a short, calm caption layered at the bottom.
+   In paired cards, the square remains a true square and text moves below it. */
+.aha-square .aha-open{position:relative}
+.aha-square .card-copy{position:absolute;bottom:0;left:0;right:0;padding:18px;color:white;gap:8px}
+.aha-square .card-shade{display:block;height:68%;background:linear-gradient(0deg,#000d,#0006 55%,transparent)}
+.aha-square .aha-text{font-size:22px;line-height:28px;-webkit-line-clamp:3;max-width:280px}
+.aha-square .aha-time{color:#fff;font-size:13px}
+.aha-caption .aha-art{border-radius:12px 12px 0 0}
+.aha-caption .card-copy{padding:11px 12px 13px;gap:7px}
+.aha-caption .aha-text{font-size:15px;line-height:21px;-webkit-line-clamp:3}
+.scheme-photo>.timeline-single>.chapter-card .chapter-open{aspect-ratio:4/5}
+/* C: one chronological editorial cluster. Its left height is derived from
+   the right square + real small-Chapter height; Aha never stretches. */
+.scheme-editorial>.timeline-single>.chapter-card .chapter-open{aspect-ratio:1}
+.scheme-editorial[data-count="1"]>.timeline-single>.chapter-card .chapter-open{aspect-ratio:4/5}
+.timeline-single.is-tail-banner>.chapter-card .chapter-open{aspect-ratio:8/5;min-height:210px}
+.aha-editorial .aha-open{display:grid;grid-template-columns:min(47%,166px) minmax(0,1fr);align-items:center;background:var(--base);gap:16px}
+.aha-editorial .card-copy{padding:8px 8px 8px 0;gap:10px}
+.aha-editorial .aha-text{font-size:17px;line-height:23px;-webkit-line-clamp:4}
+.aha-editorial .aha-art{border-radius:12px}
+.aha-editorial>.card-star{left:calc(min(47%,166px) - 50px);right:auto}
+.timeline-feature{grid-template-columns:minmax(0,55fr) minmax(0,45fr);gap:12px;align-items:stretch}
+.timeline-feature>.chapter-card .chapter-open{height:100%;aspect-ratio:auto;min-height:0}
+.timeline-feature>.chapter-card .card-title{font-size:22px;line-height:27px}
+.timeline-feature>.chapter-card .card-copy{left:12px;right:12px;bottom:14px}
+.timeline-feature>.chapter-card .card-tags .card-tag:nth-child(n+2){display:none}
+.timeline-feature .later{gap:12px;min-width:0}
+.timeline-feature .aha-square .aha-text{font-size:14px;line-height:18px;-webkit-line-clamp:2}
+.timeline-feature .aha-square .card-copy{padding:10px;gap:5px}
+.timeline-feature .aha-square .aha-time{font-size:11px;line-height:15px}
+.timeline-feature .aha-square .card-shade{height:70%}
+.timeline-feature .chapter-card.is-narrow .chapter-open{min-height:238px;aspect-ratio:3/4}
+.timeline-feature>.chapter-card .period{font-size:13px}
+@media(max-width:360px){
+ .timeline{gap:14px}
+ .timeline-pair{gap:10px}
+ .chapter-card.is-narrow .chapter-open{min-height:238px}
+ .chapter-card.is-narrow .card-copy{left:10px;right:10px}
+ .chapter-card.is-narrow .card-title{font-size:18px;line-height:23px}
+ .chapter-card.is-narrow .period{font-size:13px;gap:4px;padding-right:14px}
+ .chapter-card.is-narrow .period img{width:16px;height:16px}
+ .chapter-card.is-narrow .card-tag{max-width:100%}
+ .aha-compact .aha-open{grid-template-columns:42% minmax(0,1fr)}
+ .aha-compact .card-copy{padding:10px 12px}
+ .aha-compact .aha-text{font-size:15px;line-height:20px}
+ .aha-compact>.card-star{left:calc(42% - 48px)}
+ .aha-compact .aha-badge{left:8px;top:10px;font-size:10px}
+ .aha-editorial .aha-open{grid-template-columns:44% minmax(0,1fr);gap:12px}
+ .aha-editorial .aha-text{font-size:15px;line-height:21px}
+ .aha-editorial>.card-star{left:calc(44% - 50px)}
+ .aha-caption .card-copy{padding:10px}
+ .aha-caption .aha-text{font-size:14px;line-height:20px}
+ .timeline-feature{display:flex;flex-direction:column;gap:14px}
+ .timeline-feature>.chapter-card .chapter-open{height:auto;aspect-ratio:1}
+ .timeline-feature>.chapter-card .card-tags .card-tag:nth-child(n+2){display:inline-flex}
+ .timeline-feature .later{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+ .timeline-feature .later>.chapter-card .chapter-open{height:100%}
+ .timeline-feature .later>.aha-card .aha-open{height:100%}
+ .timeline-feature .later>.aha-card .aha-art{flex-shrink:0}
+ .timeline-feature .later>.aha-card .card-copy{flex:1}
+ .timeline-feature .later>.aha-card .aha-time{margin-top:auto}
+ .timeline-feature .aha-square .card-copy{position:static;color:var(--ink);padding:11px 10px}
+ .timeline-feature .aha-square .aha-text{-webkit-line-clamp:3;font-size:14px;line-height:20px}
+ .timeline-feature .aha-square .aha-time{color:var(--secondary)}
+ .timeline-feature .aha-square .card-shade{display:none}
+ .timeline-feature .aha-art{border-radius:12px 12px 0 0}
+}

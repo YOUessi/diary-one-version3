@@ -1,0 +1,102 @@
+type NexleapCloudPlanProps = {
+  className?: string;
+  capacity?: string;
+  detail?: string;
+  price?: string;
+  state?: "Default" | "Current";
+  stateLabel?: string;
+};
+
+function NexleapCloudPlan({ className, capacity = "500 GB", detail = "Cloud storage", price = "US$5 / month", state = "Default", stateLabel = "" }: NexleapCloudPlanProps) {
+  const isCurrent = state === "Current";
+  return (
+    <div className={className || "bg-[var(--subtle,#eeece7)] content-stretch flex flex-col gap-[var(--d1-layout-compact-gap,8px)] items-start p-[var(--d1-space-16,16px)] relative rounded-[var(--d1-radius-card,12px)] w-[353px]"} id={isCurrent ? "node-8232_540" : "node-8232_528"}>
+      <div className="content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-between overflow-clip relative shrink-0 w-[321px]" id={isCurrent ? "node-8232_541" : "node-8232_529"} data-name="Plan name and state">
+        <p className="font-['SF_Pro:Semibold'] font-[590] leading-[27px] relative shrink-0 text-[20px] text-[color:var(--ink,#171717)] tracking-[-0.1px] w-[180px]" data-node-id="8232:530" style={{ fontVariationSettings: '"wdth" 100' }}>
+          {capacity}
+        </p>
+        {state === "Default" && (
+          <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[120px]" data-node-id="8232:531" style={{ fontVariationSettings: '"wdth" 100' }}>
+            {stateLabel}
+          </p>
+        )}
+        {isCurrent && (
+          <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[120px]" data-node-id="8232:543" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Current plan
+          </p>
+        )}
+      </div>
+      <p className="font-['SF_Pro:Medium'] font-[510] leading-[24px] relative shrink-0 text-[17px] text-[color:var(--ink,#171717)] w-[321px]" data-node-id="8232:532" style={{ fontVariationSettings: '"wdth" 100' }}>
+        {price}
+      </p>
+      <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[321px]" data-node-id="8232:533" style={{ fontVariationSettings: '"wdth" 100' }}>
+        {detail}
+      </p>
+    </div>
+  );
+}
+
+export default function LightEnCloudPlansFree() {
+  return (
+    <div className="bg-[var(--base,#faf9f6)] relative size-full" data-node-id="8243:31166" data-annotations="CONFIRMED: Free 60 GB; 500 GB USD 5/month; 1 TB USD 8/month. Usage numbers are QA fixtures. Selection is a draft, not entitlement activation. Purchase provider, subscription terms, renewal, proration and downgrade policy are not yet confirmed. Continue must request a verified checkout session, not directly grant quota." data-name="Light / EN / Cloud plans / free">
+      <div className="absolute bg-[var(--base,#faf9f6)] h-[44px] left-0 overflow-clip top-0 w-[393px]" data-node-id="8243:31167" data-name="iOS Status Bar">
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[17px] left-[24px] text-[12px] text-[color:var(--ink,#171717)] top-[14px] w-[50px]" data-node-id="8243:31168" style={{ fontVariationSettings: '"wdth" 100' }}>
+          9:41
+        </p>
+      </div>
+      <div className="absolute content-stretch flex gap-[var(--d1-layout-micro-gap,4px)] h-[52px] items-center left-[12px] overflow-clip top-[44px] w-[369px]" data-node-id="8243:31169" data-name="Navigation">
+        <button className="content-stretch cursor-pointer flex gap-[var(--d1-layout-micro-gap,4px)] items-center justify-center overflow-clip relative shrink-0 size-[44px]" data-node-id="8243:31170" data-name="Back · 44 pt">
+          <div className="relative shrink-0 size-[24px]" data-node-id="8243:31171" data-name="Nexleap/Icon/Back">
+            <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Medium'] font-[510] justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--ink,#171717)] text-center top-[12px]" data-node-id="I8243:31171;2303:3531" style={{ fontVariationSettings: '"wdth" 100' }}>
+              <SFSymbol>{`Image(systemName: "chevron.left")`}</SFSymbol>
+            </div>
+          </div>
+        </button>
+        <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[24px] relative shrink-0 text-[17px] text-[color:var(--ink,#171717)] w-[281px]" data-node-id="8243:31174" style={{ fontVariationSettings: '"wdth" 100' }}>
+          Cloud storage
+        </p>
+      </div>
+      <div className="absolute h-[690px] left-[20px] overflow-x-clip overflow-y-auto top-[116px] w-[353px]" data-node-id="8243:31175" data-name="Scroll viewport">
+        <div className="[word-break:break-word] absolute content-stretch flex flex-col gap-[var(--d1-space-24,24px)] items-start left-0 overflow-clip top-0 w-[353px]" data-node-id="8243:31176" data-name="Screen content">
+          <p className="font-['SF_Pro:Semibold'] font-[590] leading-[27px] relative shrink-0 text-[20px] text-[color:var(--ink,#171717)] tracking-[-0.1px] w-[353px]" data-node-id="8243:31178" style={{ fontVariationSettings: '"wdth" 100' }}>
+            More room for my memories.
+          </p>
+          <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="8243:31179" style={{ fontVariationSettings: '"wdth" 100' }}>
+            12.4 GB used · 60 GB free plan
+          </p>
+          <div className="content-stretch flex flex-col gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8243:31180" data-name="Cloud plans">
+            <NexleapCloudPlan capacity="60 GB" className="bg-[var(--subtle,#eeece7)] content-stretch flex flex-col gap-[var(--d1-layout-compact-gap,8px)] items-start p-[var(--d1-space-16,16px)] relative rounded-[var(--d1-radius-card,12px)] shrink-0 w-[353px]" price="Free" state="Current" stateLabel="Current plan" />
+            <NexleapCloudPlan className="bg-[var(--subtle,#eeece7)] content-stretch cursor-pointer flex flex-col gap-[var(--d1-layout-compact-gap,8px)] items-start p-[var(--d1-space-16,16px)] relative rounded-[var(--d1-radius-card,12px)] shrink-0 text-left w-[353px]" />
+            <NexleapCloudPlan capacity="1 TB" className="bg-[var(--subtle,#eeece7)] content-stretch cursor-pointer flex flex-col gap-[var(--d1-layout-compact-gap,8px)] items-start p-[var(--d1-space-16,16px)] relative rounded-[var(--d1-radius-card,12px)] shrink-0 text-left w-[353px]" price="US$8 / month" />
+          </div>
+          <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="8243:31199" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Choose a plan when I need more space.
+          </p>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--ink,#171717)] h-[5px] left-[129.5px] rounded-[3px] top-[837px] w-[134px]" data-node-id="8243:31177" data-name="Home Indicator" />
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / Metadata / 12–17 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 17, letterSpacing: 0), Nexleap / Section / 20–27 Semibold: Font(family: "SF Pro", style: Semibold, size: 20, weight: 590, lineHeight: 27, letterSpacing: -0.10000000149011612), Nexleap / Caption/Primary / 13–18 Regular: Font(family: "SF Pro", style: Regular, size: 13, weight: 400, lineHeight: 18, letterSpacing: 0), Nexleap / List / 17–24 Medium: Font(family: "SF Pro", style: Medium, size: 17, weight: 510, lineHeight: 24, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Nexleap/Icon/Back
+**Node ID:** 2303:3530
+
+UI-REV-027. Canonical SF Symbol chevron.left. 24 pt visual slot; use within existing 44 pt action target. Product routing is owned by the parent, not this icon.
+
+## Nexleap/Cloud plan
+**Node ID:** 8232:546
+
+UI-DEV-050. Uses current Nexleap semantic colors and SF Pro styles; inherits Light/Dark. Text properties are localized by screen. Cloud plan
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+Some elements have annotation data attributes. They provide extra information about how the element should be implemented.IMPORTANT: Do not ignore these annotation attributes. They should not appear in your final code.

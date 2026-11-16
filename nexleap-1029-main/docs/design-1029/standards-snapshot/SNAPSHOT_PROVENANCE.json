@@ -1,0 +1,40 @@
+{
+  "snapshot": "Nexleap-1029 approved UI-DEV-057 standards",
+  "copiedAtUTC": "2026-10-29T12:13:25.527426+00:00",
+  "method": "Byte-for-byte copy of these three approved files only; originals untouched.",
+  "sourceProjectHEADAtCopy": "faf09b83b9a46cab71c60f4acbe65b4ff1b5f00c",
+  "sourceCommitCaveat": "HEAD identifies the source checkout only. Individual source files may have uncommitted changes; recorded byte hashes are authoritative for this snapshot.",
+  "authoritativeFigmaFileKey": "wAN41az3LOhcp2Jb1peZqv",
+  "historicalProcessFigmaFileKey": "zR1QKS1EdY2BD43rZiUwH0",
+  "files": [
+    {
+      "sourceProject": "Nexleap-Diary-One",
+      "sourcePath": "04_App/design_handoffs/UI-DEV-057_2026-10-29/DESIGN_STANDARDS.md",
+      "snapshotPath": "docs/design-1029/standards-snapshot/DESIGN_STANDARDS.md",
+      "bytes": 28467,
+      "sha256": "cb465ac242458e7fd191db41a8f3890ece5ee68b7f99d006416fd6f4374cbc08",
+      "sourceWorktreeStatus": "clean tracked path; see exact-file hash"
+    },
+    {
+      "sourceProject": "Nexleap-Diary-One",
+      "sourcePath": "04_App/design_handoffs/UI-DEV-057_2026-10-29/PAGE_COVERAGE.json",
+      "snapshotPath": "docs/design-1029/standards-snapshot/PAGE_COVERAGE.json",
+      "bytes": 31950,
+      "sha256": "752defac6fef54a034c8727f5841469a66350d89ab2fc54471a17e55e5ce3551",
+      "sourceWorktreeStatus": "clean tracked path; see exact-file hash"
+    },
+    {
+      "sourceProject": "Nexleap-Diary-One",
+      "sourcePath": "04_App/design_handoffs/UI-DEV-057_2026-10-29/evidence/figma-1029-contracts-render-content.json",
+      "snapshotPath": "docs/design-1029/standards-snapshot/evidence/figma-1029-contracts-render-content.json",
+      "bytes": 15957,
+      "sha256": "ed7cce2e0ac077a05766c6386001c428c0f855e3eed405cd950479a3d1c8c23d",
+      "sourceWorktreeStatus": "clean tracked path; see exact-file hash"
+    }
+  ],
+  "limits": [
+    "Snapshot preserves approved requirements, not proof of implemented screens, motion, APIs or production readiness.",
+    "Original planning-repository paths, browser demo routes and historical node references inside files remain provenance; they are not promised to exist in this native checkout.",
+    "Do not edit snapshot files in place. Create and document a newer version for approved rule changes."
+  ]
+}

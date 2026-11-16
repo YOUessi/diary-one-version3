@@ -1,0 +1,50 @@
+{
+  "recordedAtUTC": "2026-10-29T15:31:29.811245+00:00",
+  "recordedAtShanghai": "2026-10-29T23:31:29.811245+08:00",
+  "device": {
+    "name": "GD iPhone",
+    "model": "iPhone 16 Plus",
+    "osVersion": "27.0",
+    "osBuild": "24A437",
+    "transport": "wired"
+  },
+  "bundleIdentifier": "com.nexleap.diaryone.internal",
+  "previousVersion": "1.1",
+  "previousBuild": "1023.41",
+  "installedVersion": "1.1",
+  "installedBuild": "1029.1",
+  "releaseCommit": "09edfd02befc1a7332546a1fb69005f02a7131d2",
+  "releaseTag": "nexleap-1029-build-1029.1",
+  "signatureVerification": "passed --deep --strict with authorized keychain access",
+  "executableSHA256": "5d0c87fe30ce6d3c8ef607c8467962ca3d9d9970c72c1ff295bd0f33e522b958",
+  "infoPlistSHA256": "006f09811037930fee29a8c25bdb471bc5abba653cdde02d78f84f77b6fac8a7",
+  "installation": "success: devicectl in-place install, no uninstall or data-reset command",
+  "versionReadback": "passed",
+  "launch": "success",
+  "processObservedAfterLaunch": true,
+  "dataPreservationEvidence": {
+    "sameBundleIdentifier": true,
+    "uninstalled": false,
+    "dataReset": false,
+    "oldDemoOffPreferenceRetained": true,
+    "fullArchiveAndNoteIntegrity": "not inspected; user interaction acceptance pending",
+    "containerPathChangedDuringUpdate": true
+  },
+  "demo": {
+    "includedInSealedApp": true,
+    "bundle": "NexleapDemoMedia1029.bundle",
+    "fileCount": 32,
+    "totalBytes": 126888547,
+    "chapters": [
+      "Hiking",
+      "Cycling",
+      "Citywalk"
+    ],
+    "existingDemoEnabledPreference": false,
+    "diagnosis": "Old local-library preference remained off after in-place upgrade. User instructed to tap Device > Explore demo content; not a missing media bundle.",
+    "toggleCompletion": "not yet verified",
+    "privateMediaReadOrUploaded": false
+  },
+  "acceptanceBoundary": "Installation/version/launch verified. Complete physical-device UI acceptance and backend/algorithm integration are not claimed.",
+  "rawEvidence": "artifacts/phone-install-1029 (local, git-ignored; device identifiers omitted from tracked receipt)"
+}

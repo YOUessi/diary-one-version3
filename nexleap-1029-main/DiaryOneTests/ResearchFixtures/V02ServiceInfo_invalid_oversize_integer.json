@@ -1,0 +1,23 @@
+{
+  "contract_id": "diary_one_jobs_draft_v0.2",
+  "principal_id": "be005-fixture-principal-001",
+  "service_scope_id": "be005-r2-fixture-scope-001",
+  "deployment_id": "be005-r2-offline-001",
+  "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+  "accepted_profile_ids": [
+    "be005_r2_v163_fixture_v1"
+  ],
+  "accepting_jobs": true,
+  "limits": {
+    "max_request_bytes": 2147483648,
+    "max_request_context_bytes": 8192,
+    "max_manifest_bytes": 32768,
+    "max_input_bytes": 262144,
+    "max_result_bytes": 1048576,
+    "max_assets": 5,
+    "max_frames": 5,
+    "max_queued_jobs": 4,
+    "max_active_attempts": 4
+  }
+}
+

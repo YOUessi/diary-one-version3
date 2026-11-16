@@ -1,0 +1,91 @@
+/* 052 Device: light status hierarchy, product-linked HMI cues. No new product rules. */
+.phone .device-page-052{padding:0 20px 108px;gap:0;min-height:0}
+.phone .device-page-052 .device-heading{height:40px;min-height:40px;display:flex;align-items:center;margin:0}
+.phone .device-page-052 .device-heading h1{font-size:30px;line-height:38px;font-weight:600;letter-spacing:-.5px}
+.phone .product-map-052{position:relative;width:100%;aspect-ratio:353/240;margin-top:10px;isolation:isolate}
+.phone .product-render-052{position:absolute;top:4.2%;left:0;width:100%;height:auto;display:block;z-index:1;pointer-events:none}
+.phone .product-leaders-052{position:absolute;inset:0;width:100%;height:100%;color:var(--secondary);z-index:2;pointer-events:none;opacity:.65}
+.phone .product-label-052{position:absolute;top:0;z-index:3;padding:0;min-height:44px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:3px;background:none;text-align:left;border-radius:0}
+.phone .product-label-052 strong{font-size:12px;line-height:17px;font-weight:500;color:var(--ink);letter-spacing:0}
+.phone .product-label-052 small{font-size:11px;line-height:15px;color:var(--secondary);display:flex;gap:4px;align-items:center;font-weight:400}
+.phone .product-label-052 .icon,.phone .product-label-052 .icon svg{width:10px;height:10px}
+.phone .camera-label-052{left:0}.phone .dial-label-052{right:0;align-items:flex-end;text-align:right}
+.phone .product-hotspot-052{position:absolute;width:44px;height:44px;min-height:44px;background:none;border:0;border-radius:50%;z-index:4;padding:0;transform:translate(-50%,-50%)}
+.phone .product-hotspot-052:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.phone .camera-hotspot-052{left:36.83%;top:49.58%}.phone .dial-hotspot-052{left:92.35%;top:49.58%}
+.phone .product-button-label-052{position:absolute;bottom:0;min-height:36px;padding:12px 0 0;font-size:10px;line-height:14px;color:var(--secondary);font-weight:400;z-index:4;min-width:50px;text-align:left;letter-spacing:0}
+.phone .button-one-052{left:2%}.phone .button-two-052{left:21.8%}
+.phone .product-identity-052{display:flex;flex-direction:column;align-items:center;gap:0;margin:2px 0 10px}
+.phone .product-identity-052 .device-status-row{min-height:32px;margin:0;font-size:12px;line-height:17px;gap:4px}
+.phone .product-identity-052 .device-status-row button{min-height:32px;padding:6px;line-height:18px;font-size:12px}
+.phone .product-identity-052 .device-status-row .icon,.phone .product-identity-052 .device-status-row svg{width:15px;height:15px}
+.phone .product-identity-052 .battery-glyph{width:24px;height:16px}
+.phone .product-identity-052 .battery-glyph svg{width:24px;height:16px}
+.phone .product-identity-052 h2{font-size:22px;line-height:28px;font-weight:600;letter-spacing:-.35px;max-width:100%;overflow-wrap:anywhere;text-align:center}
+.phone .connect-strip-052 .primary{min-height:44px;padding:10px 16px;border-radius:10px;font-size:14px;line-height:20px;font-weight:500}
+.phone .sync-strip-052{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:6px 0}
+.phone .sync-strip-052>div{display:grid;gap:3px;min-width:0}
+.phone .sync-strip-052 strong{font-size:14px;line-height:20px;font-weight:500}
+.phone .sync-strip-052 small{font-size:11px;line-height:16px;color:var(--secondary);font-weight:400}
+.phone .sync-action-052{flex:none;min-width:60px;min-height:40px;padding:8px 14px;background:var(--ink);color:var(--base);border-radius:10px;font-size:13px;line-height:18px;font-weight:500}
+.phone .sync-strip-052>progress{position:absolute;bottom:-3px;left:0;width:100%;height:2px;accent-color:var(--ink)}
+.phone .storage-inline-052{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:14px 0 10px;padding:0;background:transparent;border:0;border-radius:0}
+.phone .device-storage-status-052{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;position:relative;padding:0 0 8px}
+.phone .storage-label-052{display:flex;gap:5px;align-items:center;font-size:11px;line-height:16px;color:var(--secondary)}
+.phone .storage-label-052 .fig-icon{width:13px;height:13px;opacity:.7}
+.phone .storage-value-052{font-size:13px;line-height:18px;font-weight:500;letter-spacing:0;font-variant-numeric:tabular-nums}
+.phone .storage-track-052{height:2px;background:var(--border);overflow:hidden;width:100%;margin-top:3px;border-radius:2px}
+.phone .storage-track-052 i{display:block;height:100%;background:var(--secondary);border-radius:2px}
+.phone .device-warning-052{margin:2px 0 8px;padding:0;background:none;color:var(--warning-ink);font-size:12px;line-height:18px}
+.phone .settings-inline-052{margin:0;padding:0;border-top:1px solid var(--border)}
+.phone .settings-inline-052 .switch-row,.phone .settings-inline-052 .list-row{height:44px;min-height:44px;margin:0;padding:0;font-size:14px;line-height:20px;background:transparent;border:0}
+.phone .settings-inline-052 .switch-right{font-size:11px;gap:6px}.phone .settings-inline-052 .switch-right>span:first-child{display:none}
+.phone .settings-inline-052 .switch{width:36px;height:22px;padding:2px}.phone .settings-inline-052 .switch:after{width:18px;height:18px}
+.phone .settings-inline-052 .list-row .accessory,.phone .settings-inline-052 .list-row .accessory .icon,.phone .settings-inline-052 .list-row .accessory svg{width:14px;height:14px}
+.phone .device-page-052 .import-test-button{font-size:12px;line-height:18px;text-align:center;min-height:36px;margin:8px 0 0;padding:8px 0;color:var(--secondary);text-decoration:none;background:none;border:0;align-self:center;max-width:100%}
+.phone .dial-sheet-052 .modal-panel{padding:28px 20px 26px;min-height:0;max-height:75%;border-radius:22px 22px 0 0}
+.phone .dial-sheet-052 .modal-heading{margin-bottom:14px;min-height:28px}
+.phone .dial-sheet-052 .modal-heading h2{font-size:18px;line-height:24px;font-weight:600}
+.phone .dial-sheet-052 .modal-content{gap:12px}
+.phone .dial-guidance-052,.phone .dial-cycle-052{font-size:12px;line-height:18px;color:var(--secondary);margin:0}
+.phone .dial-steps-052{display:flex;flex-direction:column;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.phone .dial-step-052{display:flex;gap:10px;align-items:center;min-height:40px;position:relative;border-bottom:1px solid var(--border)}
+.phone .dial-step-052:last-child{border-bottom:0;min-height:48px}
+.phone .dial-index-052{font-size:10px;line-height:15px;color:var(--secondary);font-variant-numeric:tabular-nums;width:18px;text-align:center;flex:none}
+.phone .dial-step-052.current .dial-index-052{color:var(--accent);font-weight:600}
+.phone .dial-mode-label-052{font-size:14px;line-height:20px;flex:1}
+.phone .dial-step-052.current .dial-mode-label-052{font-weight:600}
+.phone .dial-step-052.current:before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px;position:absolute;left:-8px;top:calc(50% - 7px)}
+.phone .dial-step-052>small{font-size:11px;line-height:16px;color:var(--secondary)}
+.phone .dial-duration-052{display:flex;gap:0;flex:none;background:var(--subtle);border-radius:8px;padding:2px}
+.phone .dial-duration-052 button{padding:5px 10px;min-width:52px;min-height:32px;border-radius:6px;font-size:12px;line-height:18px;color:var(--secondary)}
+.phone .dial-duration-052 button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px #0001}
+.phone .dial-sheet-052 .primary{min-height:44px;font-size:14px;line-height:20px;padding:10px 16px;margin-top:4px;font-weight:500}
+.phone .camera-sheet-052 .modal-panel{padding:30px 20px 28px;max-height:75%}
+.phone .camera-sheet-052 .modal-heading h2{font-size:18px;line-height:24px}
+.phone .camera-sheet-052 .modal-copy{font-size:14px;line-height:21px}
+.phone .camera-sheet-052 .modal-hint{font-size:12px;line-height:18px}
+.phone .camera-positions-052{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.phone .camera-state-052{display:flex;align-items:center;flex-direction:column;padding:10px 8px 14px;border:1px solid var(--border);border-radius:12px;background:transparent;text-align:center;gap:3px}
+.phone .camera-state-052[aria-pressed="true"]{border-color:var(--ink);background:var(--subtle)}
+.phone .camera-diagram-052{display:block;width:110px;height:76px;color:var(--ink)}
+.phone .camera-state-052 strong{font-size:14px;line-height:20px;font-weight:500}
+.phone .camera-state-052 small{font-size:11px;line-height:16px;color:var(--secondary)}
+.phone[lang="zh-CN"] .device-page-052 .device-heading h1{letter-spacing:0}
+@media(max-width:760px){.phone .device-page-052{padding-bottom:106px}}
+@media(prefers-reduced-motion:reduce){.phone .product-map-052 *{animation:none!important;transition:none!important}}
+/* Short desktop previews shrink only the product diagram, never the reading size.
+   Map, image, SVG leader coordinates and percentage hotspots scale as one unit. */
+.phone .device-page-052 .product-map-052{
+  --device-map-height-052:clamp(170px,calc(var(--phone-height,852px) - 612px),240px);
+  width:min(100%,calc(var(--device-map-height-052) * 1.4708333333));
+  height:auto;aspect-ratio:353/240;align-self:center;flex:none;
+  margin-top:6px;
+}
+.phone .product-label-052{min-height:44px;min-width:84px}
+.phone .product-button-label-052{min-height:44px;height:44px;min-width:52px;padding:0;display:flex;align-items:flex-end;padding-bottom:0}
+.phone .product-identity-052 .device-status-row{min-height:44px}
+.phone .product-identity-052 .device-status-row button{min-height:44px;padding:10px 6px}
+.phone .device-page-052 .import-test-button{min-height:44px;padding-top:12px;padding-bottom:12px}
+.phone .sync-action-052{min-height:44px}
+.phone .dial-duration-052 button{min-height:44px}

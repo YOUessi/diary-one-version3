@@ -1,0 +1,97 @@
+[
+  {
+    "file": "screens/final-1029-Chapter-Hero.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029ChapterUITests/testChapterVideoStaysInlineAndMomentActionsRemainCompact()",
+    "capturedAtUnix": 1793278069.011,
+    "sha256": "b5492aa7311a68f1a937f3c12bfded6eef77fbc71263a50d305fd632ec3c47ad"
+  },
+  {
+    "file": "screens/final-1029-Chapter-Video-Inline.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029ChapterUITests/testChapterVideoStaysInlineAndMomentActionsRemainCompact()",
+    "capturedAtUnix": 1793278079.528,
+    "sha256": "ed028993963f998505d5f10c1e3040461c8ecf859e6361d6cffb22fb32ffa6e9"
+  },
+  {
+    "file": "screens/final-1029-Chapter-Chinese-Photo-Actions.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029ChapterUITests/testChapterStoryCanBeEditedAndPhotoActionsStayCompactInChinese()",
+    "capturedAtUnix": 1793278061.292,
+    "sha256": "2c42939d7de069d8746431dc6f06e3905b83eb302230532c4b92880e401c6883"
+  },
+  {
+    "file": "screens/final-1029-Chapter-Chinese-Story.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029ChapterUITests/testChapterStoryCanBeEditedAndPhotoActionsStayCompactInChinese()",
+    "capturedAtUnix": 1793278056.757,
+    "sha256": "9ad7baaec2b29e608773dba0c112eae23996877ea6a600d2ed5e74ff7d683ad6"
+  },
+  {
+    "file": "screens/final-1029-Search-Results.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029NavigationUITests/testMemorySearchKeyboardDoesNotLiftTabsAndReturnsToMemory()",
+    "capturedAtUnix": 1793278101.662,
+    "sha256": "2e5720ed25d9a8f666548d0811d278f662664c2087453a5a90a65b4ccc9927ca"
+  },
+  {
+    "file": "screens/final-1029-Search-Keyboard.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029NavigationUITests/testMemorySearchKeyboardDoesNotLiftTabsAndReturnsToMemory()",
+    "capturedAtUnix": 1793278099.866,
+    "sha256": "7dd9948ba8d076f3fb47bc3bddd7529299b6ce332ee12fa6275cc0a8adaa6a0a"
+  },
+  {
+    "file": "screens/final-1029-Memory-Light.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029NavigationUITests/testMemorySearchKeyboardDoesNotLiftTabsAndReturnsToMemory()",
+    "capturedAtUnix": 1793278093.908,
+    "sha256": "292824b81d721c2e6f13e20a714cd925855e47d79d6a7b7738174fdaace60a06"
+  },
+  {
+    "file": "screens/final-1029-Account-After-Chapter.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029ChapterUITests/testChapterVideoStaysInlineAndMomentActionsRemainCompact()",
+    "capturedAtUnix": 1793278087.316,
+    "sha256": "ecae448df323566bd8b8fdefc402a6736940df4cf34a3f29e4aa56f98213282b"
+  },
+  {
+    "file": "screens/final-1029-Life-After-Chapter.png",
+    "batch": "final",
+    "device": "iPhone SE (3rd generation)",
+    "testIdentifier": "Nexleap1029ChapterUITests/testChapterVideoStaysInlineAndMomentActionsRemainCompact()",
+    "capturedAtUnix": 1793278085.255,
+    "sha256": "7706cc0535f6ad0f1c421e105fd5099ed84343eca462e62bf9cd482c0927d575"
+  },
+  {
+    "file": "screens/core-1029-Device.png",
+    "batch": "core",
+    "device": "iPhone 16 Pro",
+    "testIdentifier": "Nexleap1029SettingsUITests/testDeviceHasCompactStorageAndFourSlotDialWithoutSettingsGear()",
+    "capturedAtUnix": 1793276471.164,
+    "sha256": "1fd25cdae2ebeff4cafc38fc99f04f002142658f640665b7ce19246420779f8f"
+  },
+  {
+    "file": "screens/core-1029-Lifestyle-Atlas-Dark-ZH.png",
+    "batch": "core",
+    "device": "iPhone 16 Pro",
+    "testIdentifier": "Nexleap1029NavigationUITests/testLifestyleReturnsThroughAtlasRatherThanLosingItsOrigin()",
+    "capturedAtUnix": 1793276445.295,
+    "sha256": "9584fc72af127b38f399d6f97ded965e5cc3b312aba7f283d9f62d23b97829d8"
+  },
+  {
+    "file": "screens/core-1029-Left-Dial.png",
+    "batch": "core",
+    "device": "iPhone 16 Pro",
+    "testIdentifier": "Nexleap1029SettingsUITests/testDeviceHasCompactStorageAndFourSlotDialWithoutSettingsGear()",
+    "sha256": "45b3755e3634c606fe469408f642c609adac5cd94ab314ee6736b50bb62aee90"
+  }
+]

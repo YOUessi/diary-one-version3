@@ -1,0 +1,254 @@
+{
+  "artifact_kind": "AppBE007SyntheticMultipartHandoffV1",
+  "be007_service_info": {
+    "accepted_profile_ids": [
+      "be007_app112_synthetic_admission_v1"
+    ],
+    "accepting_jobs": true,
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "bundled_fixture_exact_project_copy": true,
+    "bundled_fixture_path": "DiaryOneTests/ResearchFixtures/BE007ServiceInfo_valid.json",
+    "bytes": 703,
+    "contract_id": "diary_one_jobs_draft_v0.2",
+    "deployment_id": "be007-app112-offline-admission-001",
+    "limits": {
+      "max_active_attempts": 1,
+      "max_assets": 2,
+      "max_frames": 2,
+      "max_input_bytes": 29712,
+      "max_manifest_bytes": 2550,
+      "max_queued_jobs": 1,
+      "max_request_bytes": 327680,
+      "max_request_context_bytes": 8192,
+      "max_result_bytes": 1048576
+    },
+    "principal_id": "be007-app112-synthetic-principal-001",
+    "service_scope_id": "be007-app112-admission-scope-001",
+    "sha256": "ea509a4c52479704f481a7fc23e0f48aba1ad85268624b7a1ce9fcc1daf530a5",
+    "source_git_blob": "51717b660a2017e6ab86060095a86f09c6d31f23",
+    "source_path": "07_Cloud_Backend/contracts/fixtures/service_info_be007_admission_v0.2/service_info.valid.json"
+  },
+  "canonical_selection": {
+    "automatic_retry_used": false,
+    "canonical_handoff_count": 1,
+    "full_suite_capture_artifact_selected": false,
+    "same_path_overwrite_allowed": false,
+    "selected_test": "APP114BE007MultipartExportTests/testExportExactAPP112PayloadUnderBE007Identity",
+    "source": "SELECTED_TEST_XCRESULT_ONLY"
+  },
+  "capture": {
+    "backend_202_proven": false,
+    "backend_response_used": false,
+    "credentials_exported": false,
+    "get_count": 1,
+    "manifest_or_frame_reencoded_or_rerendered": false,
+    "network_performed": false,
+    "post_count": 1,
+    "post_response_exists": false,
+    "post_response_fabricated": false,
+    "request_sequence": [
+      "GET /v1/service-info",
+      "POST /v1/jobs"
+    ],
+    "response_artifact_exported": false,
+    "transport": "INJECTED_CAPTURE_THEN_THROW_SENTINEL",
+    "user_media_used": false
+  },
+  "context": {
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "bytes": 946,
+    "client_attempt_id": "427f134d-d535-46ca-8ab8-904d14712ad5",
+    "contract_id": "diary_one_jobs_draft_v0.2",
+    "manifest_sha256": "71afec05970241de7b88cbd80fc8b2d530a4c8258ec8766bc05a71bcf6a555ef",
+    "parts": [
+      {
+        "bytes": 2550,
+        "path": "bundle.json",
+        "sha256": "71afec05970241de7b88cbd80fc8b2d530a4c8258ec8766bc05a71bcf6a555ef"
+      },
+      {
+        "bytes": 13581,
+        "path": "evidence/asset_b885819d-646f-4639-95b7-7189cc6e4a48/frame_00.jpg",
+        "sha256": "40f1f7187f96a1a16c6bb4c274023d26e5974b59d546f83523e41cecce40adbe"
+      },
+      {
+        "bytes": 13581,
+        "path": "evidence/asset_f704711b-aef8-43bc-bbc9-57a738468bb0/frame_00.jpg",
+        "sha256": "578821aaac4778a3fc56c1ce8ce0faf81ca8fb9f9debea87d7ce421f2faabfcd"
+      }
+    ],
+    "principal_id": "be007-app112-synthetic-principal-001",
+    "prior_attempt_id": null,
+    "processing_profile_id": "be007_app112_synthetic_admission_v1",
+    "service_scope_id": "be007-app112-admission-scope-001",
+    "sha256": "88a2ef3ae741224f87080fde60068e79d999519a08fa910a34291def16f16e8e"
+  },
+  "contract": {
+    "algorithm_revision": "r2",
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "be007_input_profile_sha256": "5f928bbc7a0c27d4d06263e7bc5777ab7d8f10bf656544d915a4be88eab5cc48",
+    "bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V04",
+    "contract_id": "diary_one_jobs_draft_v0.2",
+    "deployment_id": "be007-app112-offline-admission-001",
+    "input_schema_sha256": "217eae77733df52bf50505525a70a9e0cf754f69c59d68055afb471a81d99726",
+    "principal_id": "be007-app112-synthetic-principal-001",
+    "processing_profile_id": "be007_app112_synthetic_admission_v1",
+    "profile_max_result_bytes": 1048576,
+    "result_schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+    "service_info_bytes": 703,
+    "service_info_sha256": "ea509a4c52479704f481a7fc23e0f48aba1ad85268624b7a1ce9fcc1daf530a5",
+    "service_scope_id": "be007-app112-admission-scope-001"
+  },
+  "counts": {
+    "asset_count": 2,
+    "frame_count": 2,
+    "input_part_count": 3,
+    "multipart_part_count": 4
+  },
+  "current_handoff_inventory_referenced": false,
+  "fixture_only": true,
+  "frames": [
+    {
+      "bytes": 13581,
+      "exactly_matches_app112": true,
+      "frame_id": "frame_b885819d-646f-4639-95b7-7189cc6e4a48_00",
+      "relative_path": "evidence/asset_b885819d-646f-4639-95b7-7189cc6e4a48/frame_00.jpg",
+      "sha256": "40f1f7187f96a1a16c6bb4c274023d26e5974b59d546f83523e41cecce40adbe"
+    },
+    {
+      "bytes": 13581,
+      "exactly_matches_app112": true,
+      "frame_id": "frame_f704711b-aef8-43bc-bbc9-57a738468bb0_00",
+      "relative_path": "evidence/asset_f704711b-aef8-43bc-bbc9-57a738468bb0/frame_00.jpg",
+      "sha256": "578821aaac4778a3fc56c1ce8ce0faf81ca8fb9f9debea87d7ce421f2faabfcd"
+    }
+  ],
+  "generation_path": "STRICT_PARSE_APP112_BYTES_TO_ISOLATED_PACKAGE -> ResearchEvidencePackage.reopen -> checkedPayload -> JobServiceContext.make -> JobServiceClient.preflight -> JobServiceClient.submit -> INJECTED_CAPTURE_SENTINEL",
+  "manifest": {
+    "bytes": 2550,
+    "exactly_matches_app112": true,
+    "relative_path": "bundle.json",
+    "sha256": "71afec05970241de7b88cbd80fc8b2d530a4c8258ec8766bc05a71bcf6a555ef"
+  },
+  "phase": "APP114_A_CAPTURE_ONLY",
+  "phase_a_claim": "APP114-A_HANDOFF_CAPTURE_PASS_BACKEND_202_NOT_PROVEN_APP114_INCOMPLETE",
+  "receipt_reconstruction": {
+    "builder_rerun": false,
+    "method": "TEST_OWNED_MIRROR_CODABLE_SEED_ENCODE_THEN_JSONDECODER_DECODE_RESEARCH_EVIDENCE_RECEIPT",
+    "package_directory_component": "CC6C5FDF-026B-4AF6-8280-3CB320924E7F",
+    "private_initializer_relaxed": false,
+    "session_id": "cc6c5fdf-026b-4af6-8280-3cb320924e7f",
+    "temporary_root_resolved": true
+  },
+  "repository_binding": {
+    "app112": {
+      "acceptance_commit": "292804ae5142aed69001036168790c16dc24bba9",
+      "generator_commit": "811658a70e0aa54ccd3b25807e91b8dbd56bb9ee",
+      "tag": "app-v02-multipart-parser-gate-20260905",
+      "tag_object": "373064c99a2c78ab974c1a4aae212d7769cce021",
+      "tag_peeled_commit": "292804ae5142aed69001036168790c16dc24bba9"
+    },
+    "be007_input": {
+      "commit": "241d2eb7ce7946d0445f1749c3e32c9b7981d2a9",
+      "service_info_fixture_exact_project_copy": true,
+      "service_info_git_blob": "51717b660a2017e6ab86060095a86f09c6d31f23",
+      "service_info_path": "07_Cloud_Backend/contracts/fixtures/service_info_be007_admission_v0.2/service_info.valid.json",
+      "tag": "be-eng-007-app112-synthetic-admission-input",
+      "tag_object": "1dbff482d93e5383a432031263724c02106f96bc",
+      "tag_peeled_commit": "241d2eb7ce7946d0445f1749c3e32c9b7981d2a9",
+      "tree": "cda5b54a6b67fa8f488b529d5f040351ce29dcf8"
+    },
+    "generator": {
+      "commit": "d73ebc7e27682a86ec66b19b04cdd83cc152396f",
+      "commits_since_input": [
+        "d73ebc7e27682a86ec66b19b04cdd83cc152396f"
+      ],
+      "parent": "b979cb68efb8012b6ee8e8384d9ba97f88666da3",
+      "tree": "9bd2a046ace6fdff9dbbe2ef33a801194786d9f5"
+    },
+    "input": {
+      "commit": "b979cb68efb8012b6ee8e8384d9ba97f88666da3",
+      "parent": "dd4a6a42b8a6beac6fcd930e6d2e2c4595867001",
+      "provenance_status": "EXTERNALLY_VERIFIED_PRE_IMPLEMENTATION_PROVENANCE",
+      "tag": "app-be007-handoff-input-20260905",
+      "tag_object": "2936b17b07c70781ca74529f9c60094e7a77596d",
+      "tag_peeled_commit": "b979cb68efb8012b6ee8e8384d9ba97f88666da3",
+      "tree": "f320c3c932dc131565af27467673a74b7c866375"
+    },
+    "project_outer": {
+      "commit": "caf3279a1884141b11447534d6abffcd149eb18b",
+      "tag": "app-eng-113-v02-injected-state-machine-published",
+      "tag_object": "a7a3d83513891d00f1f2967ec3b4359967228b06",
+      "tag_peeled_commit": "caf3279a1884141b11447534d6abffcd149eb18b",
+      "tree": "e5b2bb5e01e5ac9235cdd99ff9158ea438b148e3"
+    }
+  },
+  "request": {
+    "body_bytes": 31482,
+    "body_file": "request.multipart",
+    "body_sha256": "339f51f0414912ed95507151a9af70032a1a27357d7393850c928abdc01c804f",
+    "boundary": "DiaryOneJobs-9B7C120A-C6C7-4D86-8673-77D7FAD3C242",
+    "client_attempt_id": "427f134d-d535-46ca-8ab8-904d14712ad5",
+    "content_length": 31482,
+    "content_type_bytes": 79,
+    "content_type_file": "content_type.txt",
+    "content_type_sha256": "eea1cb67f2c24a0838d5cac6d5eef0f64d1e1b365ac1387a4a971a157d2a8d7f",
+    "method": "POST",
+    "path": "/v1/jobs"
+  },
+  "source_handoff": {
+    "acceptance_commit": "292804ae5142aed69001036168790c16dc24bba9",
+    "acceptance_tag": "app-v02-multipart-parser-gate-20260905",
+    "acceptance_tag_object": "373064c99a2c78ab974c1a4aae212d7769cce021",
+    "boundary": "DiaryOneJobs-5245C0E3-D926-4EF5-A143-01648CE3D01D",
+    "client_attempt_id": "3539a91d-3939-45c2-a32c-f7c6c4954db1",
+    "content_type": {
+      "bytes": 79,
+      "git_blob": "9920244919cfd005fc0b11451887fbb59a53df94",
+      "sha256": "21cc315599ae73b0c1d79200fe55bfa9fe64643a73c499657f04131238e242b8"
+    },
+    "context": {
+      "bytes": 920,
+      "sha256": "b6c2fcf91762b6f205c08adf8d5de0110598cdd812e94609e1085ce9b07f4283"
+    },
+    "directory": "docs/checkpoints/evidence/APP-ENG-112/AppSyntheticMultipartHandoffV1-3539a91d-3939-45c2-a32c-f7c6c4954db1",
+    "generator_commit": "811658a70e0aa54ccd3b25807e91b8dbd56bb9ee",
+    "inventory": {
+      "bytes": 574,
+      "git_blob": "578f8cb162aa395b45037acfd8a7ceca6dc78f07",
+      "sha256": "16fe4429489bd35edb71a3ce71aa17c2bdee20dae97f9e062329b97f25854401"
+    },
+    "meta": {
+      "bytes": 2886,
+      "git_blob": "4b80a80786f279cf64969c120f15373b2c004eb5",
+      "sha256": "c56d3e67783d77e8dcb18b7028651821d08d60aba7889db7081b224a40597f75"
+    },
+    "old_full_request_reused_or_relabelled": false,
+    "payload_byte_equal_to_app112": true,
+    "request": {
+      "bytes": 31456,
+      "git_blob": "ad21fe40d62dca830514dcffd7b9b58f768929e9",
+      "sha256": "1c5a64f371c560651f1ca64cc02120d47a55efed25465d5c0c07ea3fdf58b47b"
+    }
+  },
+  "synthetic_fixture": {
+    "height": 20,
+    "kind": "SOLID_COLOR_JPEG",
+    "originals": [
+      {
+        "asset_id": "b885819d-646f-4639-95b7-7189cc6e4a48",
+        "bytes": 861,
+        "selection_order": 0,
+        "sha256": "8a000e0c7b257f26891f83f56b90503a93e7666ca686ba5b61b8257d7acc2f5a"
+      },
+      {
+        "asset_id": "f704711b-aef8-43bc-bbc9-57a738468bb0",
+        "bytes": 861,
+        "selection_order": 1,
+        "sha256": "0474e5db31f548843ae6f50951374fdbbf933976579e176f7007db4635481423"
+      }
+    ],
+    "source_identity": "PHOTO_LIBRARY_TEST",
+    "width": 20
+  }
+}

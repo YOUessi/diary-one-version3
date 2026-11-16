@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-14T04:41:00.6144435Z",
+  "package": "DiaryOne_Algorithms_Only_20261112",
+  "baseline": "E:\\AI耳机\\_stage\\乃胜_pre_r27_update_20261113\\DiaryOne_Algorithms_Only_20261112",
+  "source_release": "E:\\AI耳机\\diary-one-version3--4",
+  "policy": {
+    "frontend_reference": "nexleap-1029-main",
+    "frontend_modified": false,
+    "generated_files_excluded": [
+      "CHECKSUMS.sha256",
+      "UPDATE_MANIFEST_20261113.json",
+      "__pycache__",
+      ".pytest_cache",
+      "*.pyc",
+      "runtime data/*.lock"
+    ]
+  },
+  "summary": {
+    "current_files": 59,
+    "baseline_files": 59,
+    "added": 0,
+    "changed": 16,
+    "removed": 0
+  },
+  "verification": [
+    {
+      "suite": "BFF contracts, upload, worker checkpoint, capability, quota",
+      "result": "73 passed"
+    },
+    {
+      "suite": "Dev Lite idempotency, staging publication and recovery",
+      "result": "26 passed, 4 skipped"
+    },
+    {
+      "suite": "Direct VLM, language, visual and capacity",
+      "result": "47 passed"
+    },
+    {
+      "suite": "offline handoff and algorithms-only smoke",
+      "result": "2 passed"
+    },
+    {
+      "suite": "Python compileall",
+      "result": "passed for deliverable sources; generated caches removed"
+    }
+  ],
+  "direct_vlm_specialized_files_preserved": [],
+  "added": [],
+  "changed": [
+    {
+      "path": "cloud/diary_one_ci/direct_vlm.py",
+      "size": 28134,
+      "sha256": "67b512236f3286d8a0055c2a7f952f75d8f5918c5e549ad75285ed7790d50e46",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "cloud/tests/smoke.py",
+      "size": 5077,
+      "sha256": "16dce87814f44b29928c6601577333024eccf2f4f0bd45c57b1db8bdfd568522",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "INTERFACES.md",
+      "size": 3476,
+      "sha256": "d4ff18a505d6193227de5e64a0e91475f5860975f21f23e9379b4fd806acc7c4",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/modules/diary-one-vision/ios/DiaryOneVisionModule.swift",
+      "size": 5079,
+      "sha256": "d6588d132c5981fc787ee6463c8715cc801aaf40756f699650abbc2020f77467",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/package.json",
+      "size": 2782,
+      "sha256": "1e0a1723d8a821f0b49e373620c5830fc33d9954b801bf430fb00342aee9a2b2",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/src/cloud/validateDirectVlmResult.ts",
+      "size": 8015,
+      "sha256": "9ec203c53aa3cf83a71c81d657fe7c18d144072fcb4f6d2172fbacf45fa9f162",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/src/evidence/runSemanticVideoEvidence.ts",
+      "size": 8311,
+      "sha256": "3d1840a7e44a8b7962d59358fa21012d3d1a484d953f9a9628244aa5ce9f6ba8",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/src/model.ts",
+      "size": 10602,
+      "sha256": "f028cb8a56cbab914b8ac47b96a1e94bd3094fa9a7f703341727584faee9e9ad",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/src/pipeline/buildAppLibraryBundle.ts",
+      "size": 9411,
+      "sha256": "1dda74be9299a70269ebfcd0b4ac710785a9aa82eecbc2db74f8b232e853337b",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/src/pipeline/buildLiveChapterCovers.ts",
+      "size": 5351,
+      "sha256": "a323a08f7e44ef87ee25970b56dc10cdc1baf1f844081986fe06304b6ed67a32",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/src/pipeline/bundleTypes.ts",
+      "size": 1117,
+      "sha256": "39bdb0f1442620c8b87039238aad5e47e42813e0b129ebe8f96878d8321cfe42",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/src/pipeline/types.ts",
+      "size": 2202,
+      "sha256": "2c085e5f76a2a4287c2c8fb5a53dae5919abaedf8825d4bb5d9741977b7427b6",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "mobile/tsconfig.json",
+      "size": 85,
+      "sha256": "712583ff9cdb4b4e4f9b000a4a56d68db8dc1921cbfbc36d490a3a9f2be3dd72",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "README.md",
+      "size": 3171,
+      "sha256": "1b6ba55739d1b853bd3ac4029b41aafbbcebd01bd32b4cefe66482f667c45973",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "SDK_SOURCE_INDEX.json",
+      "size": 1961,
+      "sha256": "6b7d8f9e65da1dde03b90a67b020f74dca150efec0393076a458f09822a236fb",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "TESTING.md",
+      "size": 1032,
+      "sha256": "bba70969b606ac16189526f2cd046fbaab2c5a8ea753b16d0b9e96c60241ac98",
+      "source": "onecall-specialized-merge"
+    }
+  ],
+  "removed": []
+}

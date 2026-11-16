@@ -1,0 +1,337 @@
+const imgNexleapVideoPlay = "https://www.figma.com/api/mcp/asset/fcedf747-45b2-4b77-9429-27c0d200ef9d.svg";
+const imgHeroCover = "https://www.figma.com/api/mcp/asset/52213f0f-3f6a-439b-a82e-90838e49c4eb.png";
+const imgRectangle = "https://www.figma.com/api/mcp/asset/bc4268d3-56c8-4184-b82a-81e0bd642190.png";
+const img052LiveSilentVisibleLoopNoEnlargement = "https://www.figma.com/api/mcp/asset/62b8f31f-f47d-4c67-90cd-bc6a8b182ffd.png";
+const img052ManualVideoTapToPlayInline = "https://www.figma.com/api/mcp/asset/6baa7785-d1eb-4f85-8c4d-6cacc242d412.png";
+const imgGroup = "https://www.figma.com/api/mcp/asset/c3a8f4de-27ef-4e74-9472-08013cc7a5cb.svg";
+const imgPlayMotion = "https://www.figma.com/api/mcp/asset/6d7a0c14-f04b-4c68-9684-c6f3a8d6e717.svg";
+const imgGroup1 = "https://www.figma.com/api/mcp/asset/0e091e8b-4ecd-4f57-b756-5a50ca4d28a9.svg";
+const imgNexleapIconStar = "https://www.figma.com/api/mcp/asset/446586bf-29a4-444f-ae7b-5b21115f205d.svg";
+
+function NexleapVideoPlay({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[44px]"} data-node-id="8133:378" data-name="Nexleap/Video play">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgNexleapVideoPlay} />
+    </div>
+  );
+}
+
+function NexleapIconShareInverse({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="2307:4058" data-name="Nexleap/Icon/ShareInverse">
+      <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--d1-color-viewer-icon-primary,white)] text-center top-[12px]" data-node-id="2307:4059" style={{ fontVariationSettings: '"wdth" 100' }}>
+        <SFSymbol>{`Image(systemName: "square.and.arrow.up")`}</SFSymbol>
+      </div>
+    </div>
+  );
+}
+
+export default function LightChapterDetailMorningFishing() {
+  return (
+    <div className="bg-[var(--base,#faf9f6)] relative size-full" data-node-id="2541:15493" data-annotations="Hero 2 秒静音循环；正文 LIVE 2–5 秒静音自动循环；手动视频明确点播后有声；Hero 不计入正文素材数。输出资格与字段见 D05–D06。" data-name="Light / Chapter Detail / Morning Fishing">
+      <div className="absolute content-stretch flex flex-col gap-[24px] items-center left-0 overflow-clip top-0 w-[393px]" data-node-id="2541:15494" data-name="Chapter Detail Content">
+        <div className="h-[284px] overflow-clip relative shrink-0 w-[393px]" data-node-id="2541:15495" data-name="Hero Cover">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHeroCover} />
+          <div className="absolute bg-gradient-to-b from-[rgba(250,249,246,0)] h-[100px] left-0 to-[#faf9f6] top-[184px] w-[393px]" data-node-id="2541:15498" data-name="UI-REV-029 / Full-bleed fade" />
+          <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0.5)] h-[100px] left-0 to-[rgba(0,0,0,0)] top-0 w-[393px]" data-node-id="2541:15499" data-name="UI-REV-029 / Top readability" />
+        </div>
+        <div className="content-stretch flex flex-col gap-[10px] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:15500" data-name="Chapter Intro">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[33px] relative shrink-0 text-[26px] text-[color:var(--ink,#171717)] tracking-[-0.2px] w-[353px]" data-node-id="2541:15501" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Morning Fishing
+          </p>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[17px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:15502" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Aug 16, 2026 · Morning
+          </p>
+          <div className="content-start flex flex-wrap gap-[0px_8px] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:15503" data-name="Primary Tags">
+            <div className="bg-[var(--accent-subtle,#f3e6d8)] content-stretch flex h-[26px] items-center justify-center px-[var(--d1-layout-compact-gap,8px)] py-[var(--d1-layout-micro-gap,4px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" data-node-id="2541:15504" data-name="Nexleap/Tag">
+              <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--ink,#171717)] whitespace-nowrap" data-node-id="I2541:15504;14:3" style={{ fontVariationSettings: '"wdth" 100' }}>
+                <p className="leading-[17px]">Fishing</p>
+              </div>
+            </div>
+            <div className="bg-[var(--accent-subtle,#f3e6d8)] content-stretch flex h-[26px] items-center justify-center px-[var(--d1-layout-compact-gap,8px)] py-[var(--d1-layout-micro-gap,4px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" data-node-id="2541:15505" data-name="Nexleap/Tag">
+              <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--ink,#171717)] whitespace-nowrap" data-node-id="I2541:15505;14:3" style={{ fontVariationSettings: '"wdth" 100' }}>
+                <p className="leading-[17px]">Outdoors</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[var(--d1-space-8,8px)] h-[44px] items-center overflow-clip relative shrink-0" data-node-id="2541:15506" data-name="AI Summary and feedback">
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--secondary,#625f59)] w-[301px]" data-node-id="2541:15507" style={{ fontVariationSettings: '"wdth" 100' }}>
+              A quiet morning beside the lake.
+            </p>
+            <button className="content-stretch cursor-pointer flex items-center justify-center overflow-clip relative shrink-0 size-[44px]" data-node-id="2541:15508" data-name="Report an issue / local demo">
+              <div className="relative shrink-0 size-[24px]" data-node-id="2541:15509" data-name="Nexleap/Icon/MemoryFeedback">
+                <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] left-[12px] size-[24px] text-[18px] text-[color:var(--secondary,#625f59)] text-center top-[12px]" data-node-id="I2541:15509;2454:8283" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <SFSymbol>{`Image(systemName: "exclamationmark.circle")`}</SFSymbol>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[10px] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:15510" data-name="Your Story">
+          <div className="content-stretch flex h-[44px] items-center justify-between overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:15511" data-name="Your Story Header">
+            <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[27px] relative shrink-0 text-[20px] text-[color:var(--ink,#171717)] tracking-[-0.1px] w-[260px]" data-node-id="2541:15512" style={{ fontVariationSettings: '"wdth" 100' }}>
+              My story
+            </p>
+            <div className="content-stretch flex h-[44px] items-center justify-end overflow-clip relative shrink-0 w-[64px]" data-node-id="2541:15513" data-name="Edit Action">
+              <a className="content-stretch cursor-pointer flex h-[44px] items-center justify-center overflow-clip relative shrink-0 w-[56px]" data-node-id="2541:15514" data-name="Edit Hit Area">
+                <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[17px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-right w-[48px]" data-node-id="2541:15515" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Edit
+                </p>
+              </a>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[12px] h-[75px] items-start overflow-clip relative shrink-0 w-full" data-node-id="2541:15516" data-name="Story Body">
+            <div className="bg-[var(--accent,#9a6234)] h-[75px] opacity-55 relative shrink-0 w-[2px]" data-node-id="2541:15517" data-name="Personal Story Mark" />
+            <p className="[word-break:break-word] flex-[1_0_0] font-['SF_Pro:Regular'] font-normal leading-[24px] min-w-px relative text-[15px] text-[color:var(--secondary,#625f59)]" data-node-id="2541:15518" style={{ fontVariationSettings: '"wdth" 100' }}>
+              I almost went home early, but staying for another half hour made the morning feel completely different.
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:15519" data-name="Moments">
+          <div className="content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0" data-node-id="2541:15520" data-name="Moment / Photo">
+            <div className="h-[470.667px] overflow-clip relative rounded-[var(--d1-radius-media,12px)] shrink-0 w-[353px]" data-node-id="2541:15521" data-name="052 / LIVE · silent visible-loop, no enlargement">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[var(--d1-radius-media,12px)] size-full" src={imgHeroCover} />
+              <div className="absolute bg-[var(--media-black,black)] content-stretch flex items-start left-[12px] overflow-clip px-[8px] py-[4px] rounded-[6px] top-[12px]" data-node-id="2550:17472" data-name="036 / LIVE media type">
+                <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[15px] relative shrink-0 text-[11px] text-[color:var(--media-white,white)] tracking-[0.5px] whitespace-nowrap" data-node-id="2550:17473" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  LIVE
+                </p>
+              </div>
+              <button className="absolute block cursor-pointer left-[301px] overflow-clip size-[44px] top-[8px]" data-node-id="8323:33416" data-name="052 / Share or save this moment · 44pt">
+                <div className="absolute bg-[var(--media-black,black)] left-[6px] opacity-42 rounded-[var(--d1-radius-16,16px)] size-[32px] top-[6px]" data-node-id="8323:33417" data-name="Subtle media control" />
+                <NexleapIconShareInverse className="absolute left-[13px] size-[18px] top-[13px]" />
+              </button>
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:15524" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Live · 5 sec · 8:12 AM
+            </p>
+            <div className="absolute bg-black h-[24px] left-[12px] mix-blend-screen opacity-86 top-[440.67px] w-[78px]" data-node-id="2541:15525" data-name="Nexleap One · preview watermark">
+              <div className="absolute h-[12.065px] left-0 overflow-clip top-[5.97px] w-[78px]" data-node-id="I2541:15525;10007:29270" data-name="Nexleap one / Approved lowercase lockup">
+                <div className="absolute bg-white h-[17.132px] left-[-2.9px] mix-blend-screen overflow-clip top-[-2.47px] w-[57.912px]" data-node-id="I2541:15525;10007:29270;8072:353" data-name="Nexleap original wordmark inverse composite">
+                  <div className="absolute h-[17.132px] left-0 mix-blend-difference top-0 w-[57.912px]" data-node-id="I2541:15525;10007:29270;8072:354" data-name="Rectangle">
+                    <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgRectangle} />
+                  </div>
+                </div>
+                <div className="absolute h-[6.756px] left-[53.63px] overflow-clip top-[2.77px] w-[24.613px]" data-node-id="I2541:15525;10007:29270;8379:843" data-name="one · filled editable vector">
+                  <div className="absolute flex inset-[3.57%_1.47%_3.57%_0.53%] items-center justify-center" data-node-id="I2541:15525;10007:29270;8379:844" style={{ containerType: "size" }}>
+                    <div className="-skew-x-20 flex-none h-[hypot(-9.46671cqw,100cqh)] w-[90.5333cqw]">
+                      <div className="relative size-full" data-name="Group">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0" data-node-id="2541:15526" data-name="Moment / Motion">
+            <div className="h-[470.667px] overflow-clip relative rounded-[var(--d1-radius-media,12px)] shrink-0 w-[353px]" data-node-id="2541:15527" data-name="052 / LIVE · silent visible-loop, no enlargement">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[var(--d1-radius-media,12px)] size-full" src={img052LiveSilentVisibleLoopNoEnlargement} />
+              <div className="absolute left-[154.5px] size-[44px] top-[213.33px]" data-node-id="2541:15532" data-name="Play Motion">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPlayMotion} />
+              </div>
+              <div className="absolute bg-[var(--media-black,black)] content-stretch flex items-start left-[12px] overflow-clip px-[8px] py-[4px] rounded-[6px] top-[12px]" data-node-id="2550:17474" data-name="036 / LIVE media type">
+                <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[15px] relative shrink-0 text-[11px] text-[color:var(--media-white,white)] tracking-[0.5px] whitespace-nowrap" data-node-id="2550:17475" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  LIVE
+                </p>
+              </div>
+              <button className="absolute block cursor-pointer left-[301px] overflow-clip size-[44px] top-[8px]" data-node-id="8323:33421" data-name="052 / Share or save this moment · 44pt">
+                <div className="absolute bg-[var(--media-black,black)] left-[6px] opacity-42 rounded-[var(--d1-radius-16,16px)] size-[32px] top-[6px]" data-node-id="8323:33422" data-name="Subtle media control" />
+                <NexleapIconShareInverse className="absolute left-[13px] size-[18px] top-[13px]" />
+              </button>
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:15533" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Live · 3 sec · 8:20 AM
+            </p>
+            <div className="absolute bg-black h-[24px] left-[12px] mix-blend-screen opacity-86 top-[440.67px] w-[78px]" data-node-id="2541:15534" data-name="Nexleap One · preview watermark">
+              <div className="absolute h-[12.065px] left-0 overflow-clip top-[5.97px] w-[78px]" data-node-id="I2541:15534;10007:29270" data-name="Nexleap one / Approved lowercase lockup">
+                <div className="absolute bg-white h-[17.132px] left-[-2.9px] mix-blend-screen overflow-clip top-[-2.47px] w-[57.912px]" data-node-id="I2541:15534;10007:29270;8072:353" data-name="Nexleap original wordmark inverse composite">
+                  <div className="absolute h-[17.132px] left-0 mix-blend-difference top-0 w-[57.912px]" data-node-id="I2541:15534;10007:29270;8072:354" data-name="Rectangle">
+                    <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgRectangle} />
+                  </div>
+                </div>
+                <div className="absolute h-[6.756px] left-[53.63px] overflow-clip top-[2.77px] w-[24.613px]" data-node-id="I2541:15534;10007:29270;8379:843" data-name="one · filled editable vector">
+                  <div className="absolute flex inset-[3.57%_1.47%_3.57%_0.53%] items-center justify-center" data-node-id="I2541:15534;10007:29270;8379:844" style={{ containerType: "size" }}>
+                    <div className="-skew-x-20 flex-none h-[hypot(-9.46671cqw,100cqh)] w-[90.5333cqw]">
+                      <div className="relative size-full" data-name="Group">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0" data-node-id="2541:15535" data-name="Moment / Short Clip">
+            <div className="h-[470.667px] overflow-clip relative rounded-[var(--d1-radius-media,12px)] shrink-0 w-[353px]" data-node-id="2541:15536" data-name="052 / Manual video · tap to play inline">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[var(--d1-radius-media,12px)] size-full" src={img052ManualVideoTapToPlayInline} />
+              <button className="absolute block cursor-pointer left-[301px] overflow-clip size-[44px] top-[8px]" data-node-id="8323:33426" data-name="052 / Share or save this moment · 44pt">
+                <div className="absolute bg-[var(--media-black,black)] left-[6px] opacity-42 rounded-[var(--d1-radius-16,16px)] size-[32px] top-[6px]" data-node-id="8323:33427" data-name="Subtle media control" />
+                <NexleapIconShareInverse className="absolute left-[13px] size-[18px] top-[13px]" />
+              </button>
+              <div className="absolute bg-[var(--media-white,white)] h-[2px] left-[16px] top-[448.67px] w-[321px]" data-node-id="8323:33431" data-name="Inline playback progress" />
+              <NexleapVideoPlay className="absolute left-[164.5px] size-[24px] top-[223.33px]" />
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:15542" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Video · 15 sec · 8:31 AM
+            </p>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[17px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:15543" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Captured by me
+            </p>
+            <div className="absolute bg-black h-[24px] left-[12px] mix-blend-screen opacity-86 top-[440.67px] w-[78px]" data-node-id="2541:15544" data-name="Nexleap One · preview watermark">
+              <div className="absolute h-[12.065px] left-0 overflow-clip top-[5.97px] w-[78px]" data-node-id="I2541:15544;10007:29270" data-name="Nexleap one / Approved lowercase lockup">
+                <div className="absolute bg-white h-[17.132px] left-[-2.9px] mix-blend-screen overflow-clip top-[-2.47px] w-[57.912px]" data-node-id="I2541:15544;10007:29270;8072:353" data-name="Nexleap original wordmark inverse composite">
+                  <div className="absolute h-[17.132px] left-0 mix-blend-difference top-0 w-[57.912px]" data-node-id="I2541:15544;10007:29270;8072:354" data-name="Rectangle">
+                    <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgRectangle} />
+                  </div>
+                </div>
+                <div className="absolute h-[6.756px] left-[53.63px] overflow-clip top-[2.77px] w-[24.613px]" data-node-id="I2541:15544;10007:29270;8379:843" data-name="one · filled editable vector">
+                  <div className="absolute flex inset-[3.57%_1.47%_3.57%_0.53%] items-center justify-center" data-node-id="I2541:15544;10007:29270;8379:844" style={{ containerType: "size" }}>
+                    <div className="-skew-x-20 flex-none h-[hypot(-9.46671cqw,100cqh)] w-[90.5333cqw]">
+                      <div className="relative size-full" data-name="Group">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[12px] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:15545" data-name="More about this memory">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[27px] relative shrink-0 text-[20px] text-[color:var(--ink,#171717)] tracking-[-0.1px] w-[353px]" data-node-id="2541:15546" style={{ fontVariationSettings: '"wdth" 100' }}>
+            More about this memory
+          </p>
+          <div className="content-stretch flex gap-[8px] items-start overflow-clip relative shrink-0 w-[298px]" data-node-id="2541:15547" data-name="Detail Tags">
+            <div className="bg-[var(--subtle,#eeece7)] content-stretch flex h-[26px] items-center justify-center px-[var(--d1-layout-compact-gap,8px)] py-[var(--d1-layout-micro-gap,4px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" data-node-id="2541:15548" data-name="Nexleap/Tag">
+              <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] whitespace-nowrap" data-node-id="I2541:15548;14:5" style={{ fontVariationSettings: '"wdth" 100' }}>
+                <p className="leading-[17px]">Lakeside</p>
+              </div>
+            </div>
+            <div className="bg-[var(--subtle,#eeece7)] content-stretch flex h-[26px] items-center justify-center px-[var(--d1-layout-compact-gap,8px)] py-[var(--d1-layout-micro-gap,4px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" data-node-id="2541:15549" data-name="Nexleap/Tag">
+              <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] whitespace-nowrap" data-node-id="I2541:15549;14:5" style={{ fontVariationSettings: '"wdth" 100' }}>
+                <p className="leading-[17px]">Weekend</p>
+              </div>
+            </div>
+            <div className="bg-[var(--subtle,#eeece7)] content-stretch flex h-[26px] items-center justify-center px-[var(--d1-layout-compact-gap,8px)] py-[var(--d1-layout-micro-gap,4px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" data-node-id="2541:15550" data-name="Nexleap/Tag">
+              <div className="[word-break:break-word] flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] whitespace-nowrap" data-node-id="I2541:15550;14:5" style={{ fontVariationSettings: '"wdth" 100' }}>
+                <p className="leading-[17px]">Quiet morning</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="h-[80px] relative shrink-0 w-[353px]" data-node-id="2541:15551" data-name="Bottom Scroll Space" />
+        <div className="absolute bg-black h-[24px] left-[295px] mix-blend-screen opacity-86 top-[186px] w-[86px]" data-node-id="2541:15552" data-name="Nexleap One · preview watermark">
+          <div className="absolute h-[13.302px] left-0 overflow-clip top-[5.35px] w-[86px]" data-node-id="I2541:15552;10007:29278" data-name="Nexleap one / Approved lowercase lockup">
+            <div className="absolute bg-white h-[18.889px] left-[-3.19px] mix-blend-screen overflow-clip top-[-2.73px] w-[63.852px]" data-node-id="I2541:15552;10007:29278;8072:353" data-name="Nexleap original wordmark inverse composite">
+              <div className="absolute h-[18.889px] left-0 mix-blend-difference top-0 w-[63.852px]" data-node-id="I2541:15552;10007:29278;8072:354" data-name="Rectangle">
+                <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgRectangle} />
+              </div>
+            </div>
+            <div className="absolute h-[7.449px] left-[59.13px] overflow-clip top-[3.06px] w-[27.137px]" data-node-id="I2541:15552;10007:29278;8379:843" data-name="one · filled editable vector">
+              <div className="absolute flex inset-[3.57%_1.47%_3.57%_0.53%] items-center justify-center" data-node-id="I2541:15552;10007:29278;8379:844" style={{ containerType: "size" }}>
+                <div className="-skew-x-20 flex-none h-[hypot(-9.46671cqw,100cqh)] w-[90.5333cqw]">
+                  <div className="relative size-full" data-name="Group">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup1} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute cursor-pointer h-[52px] left-0 overflow-clip top-[44px] w-[393px]" data-node-id="2541:15553" data-name="Chapter Navigation">
+        <button className="absolute block left-[12px] overflow-clip size-[44px] top-[4px]" data-node-id="2541:15554" data-name="Back">
+          <div className="absolute bg-[var(--media-black,black)] left-[6px] rounded-[16px] size-[32px] top-[6px]" data-node-id="2541:15555" data-name="UI-REV-029 / Control contrast" />
+          <div className="absolute left-[10px] size-[24px] top-[10px]" data-node-id="2541:15558" data-name="Icon / UI-REV-027">
+            <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Medium'] font-[510] justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--media-white,white)] text-center top-[12px]" data-node-id="I2541:15558;2303:3533" style={{ fontVariationSettings: '"wdth" 100' }}>
+              <SFSymbol>{`Image(systemName: "chevron.left")`}</SFSymbol>
+            </div>
+          </div>
+        </button>
+        <button className="absolute block left-[289px] size-[44px] top-[4px]" data-node-id="2541:15566" data-name="Star / independent 44 pt target">
+          <div className="absolute bg-[var(--media-black,black)] left-[6px] rounded-[16px] size-[32px] top-[6px]" data-node-id="2541:15567" data-name="Control contrast" />
+          <div className="absolute left-[10px] size-[24px] top-[10px]" data-node-id="2541:15568" data-name="Nexleap/Icon/Star">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgNexleapIconStar} />
+          </div>
+        </button>
+      </div>
+      <div className="absolute h-[44px] left-0 overflow-clip top-0 w-[393px]" data-node-id="2541:15570" data-name="iOS Status Bar">
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[17px] left-[24px] text-[12px] text-[color:var(--media-white,white)] top-[14px] w-[50px]" data-node-id="2541:15571" style={{ fontVariationSettings: '"wdth" 100' }}>
+          9:41
+        </p>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / Chapter / 26–33 Semibold: Font(family: "SF Pro", style: Semibold, size: 26, weight: 590, lineHeight: 33, letterSpacing: -0.20000000298023224), Nexleap / Metadata / 12–17 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 17, letterSpacing: 0), Nexleap / Section / 20–27 Semibold: Font(family: "SF Pro", style: Semibold, size: 20, weight: 590, lineHeight: 27, letterSpacing: -0.10000000149011612), Nexleap / caption / 12–18 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 18, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Tone=Primary
+**Node ID:** 14:2
+
+Diary One semantic tag. Non-interactive metadata only; use 1–2 Primary tags on Diary Home Chapter cards. Keep labels short and avoid using tags as buttons.
+
+## Nexleap/Tag
+**Node ID:** 14:6
+
+Non-interactive semantic index tag for Diary One memory content. Tone=Primary is used sparingly on Diary Home Chapters (1–2 tags); Tone=Neutral is lower emphasis. Never use as an action control, filter chip, or selection state. Frontend contract: MemoryTag.
+
+## Nexleap/Icon/MemoryFeedback
+**Node ID:** 2454:8282
+
+UI-REV-031. Small neutral exclamation circle next to the AI description. Place in a 44pt hit target. Opens local demo feedback only; never auto-uploads media or claims server delivery.
+
+## Nexleap/Icon/ShareInverse
+**Node ID:** 2307:4058
+
+UI-REV-027. SF Symbol square.and.arrow.up. 24 pt visual slot. Parent owns hit target and interaction.
+
+## Brand / Media watermark / Width 78
+**Node ID:** 2500:5414
+
+Approved lowercase one lockup. Presentation example only; watermark preference default and output scope are determined by product/interface contract.
+
+## Brand / Nexleap one / White
+**Node ID:** 8379:715
+
+Original Nexleap mother mark unchanged. Lowercase one uses filled editable vector paths. Pending selection. Preserve proportions and baseline; preview scale is not a production export rule.
+
+## Action=Play
+**Node ID:** 285:4
+
+APP045. Reuses original D1 44 pt control. Name its action for accessibility.
+
+## Nexleap/Media Action
+**Node ID:** 285:15
+
+APP045: static action states. Play/Pause reuse 176:2004 and 176:1997. Replay / Try Again preserve D1 typography. Runtime code drives state.
+
+## Nexleap/Video play
+**Node ID:** 8133:378
+
+Media control; 20 pt vector within a 44 pt touch target.
+
+## Tone=Neutral
+**Node ID:** 14:4
+
+Neutral Diary One semantic tag. Use for lower-emphasis metadata, primarily in detail contexts; do not use as a button.
+
+## Brand / Media watermark / Width 86
+**Node ID:** 2500:5418
+
+Approved lowercase one lockup. Presentation example only; watermark preference default and output scope are determined by product/interface contract.
+
+## Nexleap/Icon/BackInverse
+**Node ID:** 2303:3532
+
+UI-REV-027. Canonical SF Symbol chevron.left. 24 pt visual slot; use within existing 44 pt action target. Product routing is owned by the parent, not this icon.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+Some elements have annotation data attributes. They provide extra information about how the element should be implemented.IMPORTANT: Do not ignore these annotation attributes. They should not appear in your final code.

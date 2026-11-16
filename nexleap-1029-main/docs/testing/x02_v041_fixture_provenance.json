@@ -1,0 +1,123 @@
+{
+  "schema": "APP079_PINNED_CONTRACT_FIXTURES_V01",
+  "candidate": "codex_app_20260904_r1",
+  "archive_sha256": "bba1db3866560fa9c43d7fe1c8153a26551b256644dad26bf4d2fff28e2dde99",
+  "real_media_included": false,
+  "algorithm_runtime_included": false,
+  "files": [
+    {
+      "path": "DiaryOneProductIntegration/ResearchContracts/X02V041InputSchema.json",
+      "source_member": "source/contracts/app_library_bundle_v03.schema.json",
+      "sha256": "b2b6772a617d21a1f570b7c875203e947e4b0c0720e04b2b9839f4ff9cc7340f",
+      "bytes": 8719
+    },
+    {
+      "path": "DiaryOneProductIntegration/ResearchContracts/X02V041ResultSchema.json",
+      "source_member": "source/contracts/codex_x02_staged_preview_v04_1_media_v01.schema.json",
+      "sha256": "8ac32d76ec0a62170407a377fc46532c0cfc584e747a79178109e0724996d2b8",
+      "bytes": 55876
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_visible_bundle.json",
+      "source_member": "codex_examples/codex_visible/bundle.json",
+      "sha256": "48b3b4ec95021f4540f5a3dc12da6c28ae34ff92da7c27b46ee38482ffe802e7",
+      "bytes": 6945
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_visible_result.json",
+      "source_member": "codex_examples/codex_visible/codex_result.json",
+      "sha256": "d12520ec4b839f5f9b873529b84195fa2199d072a1c23566f179ab00f4e06948",
+      "bytes": 57063
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_partial_delivery_bundle.json",
+      "source_member": "codex_examples/codex_partial_delivery/bundle.json",
+      "sha256": "768fcdb3a954a68fb44eea6148921cb4b7432219c0900a1bf4d0dc07241c38ff",
+      "bytes": 6945
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_partial_delivery_result.json",
+      "source_member": "codex_examples/codex_partial_delivery/codex_result.json",
+      "sha256": "8381a2c90cd08c6c6c000a5fb6638dd6f93e8d584f9c6a4b5c6bec9a05c5c7fb",
+      "bytes": 57758
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_all_copy_blocked_bundle.json",
+      "source_member": "codex_examples/codex_all_copy_blocked/bundle.json",
+      "sha256": "e37aef5bb656fc05ffd327dcff371f72e5fe3ab2a0de440e5aea9327239546ae",
+      "bytes": 2065
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_all_copy_blocked_result.json",
+      "source_member": "codex_examples/codex_all_copy_blocked/codex_result.json",
+      "sha256": "44e5e946f488e3dddb53fd9ef649c83c2cb9c99bf76c0a49e263b1fe58c977b5",
+      "bytes": 22819
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_partial_perception_blocked_bundle.json",
+      "source_member": "codex_examples/codex_partial_perception_blocked/bundle.json",
+      "sha256": "e773416e3d11ae7725c42dc0fc0ec66ce46fa159740e6a8e85a0078211fd2f8a",
+      "bytes": 6945
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_partial_perception_blocked_result.json",
+      "source_member": "codex_examples/codex_partial_perception_blocked/codex_result.json",
+      "sha256": "7162c0b811d17274239e3aec72609773e66f4d8870859ede00be431a94e7a97a",
+      "bytes": 56775
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_all_perception_blocked_bundle.json",
+      "source_member": "codex_examples/codex_all_perception_blocked/bundle.json",
+      "sha256": "255c6515b13bc1dfd1386367e574b6b881a1e1f217f9c22d8d27ba68f18548b2",
+      "bytes": 3285
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_all_perception_blocked_result.json",
+      "source_member": "codex_examples/codex_all_perception_blocked/codex_result.json",
+      "sha256": "df886d29241340219c8639413dd18639829111aceb165fcdb8c6eefa70b604ec",
+      "bytes": 23796
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_empty_bundle.json",
+      "source_member": "codex_examples/codex_empty/bundle.json",
+      "sha256": "4a64072c59996304f4db321c50953914320d08f65a06456cda70bff332905504",
+      "bytes": 3285
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_empty_result.json",
+      "source_member": "codex_examples/codex_empty/codex_result.json",
+      "sha256": "9f3bc8a2e6b1daa2a468cdf2fe54fcd2f7e8e7d8930ae106828c9cf45fe439e5",
+      "bytes": 19841
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_highlight_bundle.json",
+      "source_member": "codex_examples/codex_highlight/bundle.json",
+      "sha256": "538105f776fef1ad21f38731d1de5aaaf003f344e87bbc06760ba75845e0ea4e",
+      "bytes": 2065
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_highlight_result.json",
+      "source_member": "codex_examples/codex_highlight/codex_result.json",
+      "sha256": "840b99b052d943f5afbaefaa4d48c591867d18dfb3d0a99c3bda048589094e6b",
+      "bytes": 22126
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_fallback_bundle.json",
+      "source_member": "codex_examples/codex_fallback/bundle.json",
+      "sha256": "b430499720ac1ff6116defc2f1d123316b5a231dc0cd3eec648137f0aa5be287",
+      "bytes": 2065
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_fallback_result.json",
+      "source_member": "codex_examples/codex_fallback/codex_result.json",
+      "sha256": "fb0c899130a063c28a553528cff5b4eb8207eede5e23d989365c9bdc9400c5fa",
+      "bytes": 24799
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/X02V041_duration_bundle.json",
+      "source_member": "codex_examples/codex_duration_profiles/bundle.json",
+      "sha256": "ea66ab1879d5d09761402c62c7c9426784bb1eb0fe04f7e1d65e216c15da5b1a",
+      "bytes": 19881
+    }
+  ]
+}

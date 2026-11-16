@@ -1,0 +1,63 @@
+{
+  "assets": [
+    {
+      "asset_id": "asset_9c8f2989-fda9-5b85-8b4c-756fd57a4853",
+      "evidence_sampling_profile": "PHOTO_SINGLE_FRAME",
+      "evidence_window_count": 1,
+      "frames": [
+        {
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_9c8f2989-fda9-5b85-8b4c-756fd57a4853_00",
+          "height": 1024,
+          "relative_path": "evidence/9c8f2989-fda9-5b85-8b4c-756fd57a4853.jpg",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "sha256": "366f7a2bde0e641737f8b5cbbe443bae3fc213978cedb62143a451161b4e50c2",
+          "source_timestamp_ms": null,
+          "spatial_transform": "ASPECT_FIT_LETTERBOX",
+          "width": 768,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "logical_asset_duration_ms": 9000,
+      "materialized_video": false,
+      "media_kind": "PHOTO",
+      "media_source": "PHONE_LIBRARY_DAY_TEST",
+      "original_bytes": 10000,
+      "original_duration_ms": null,
+      "original_file_extension": "jpg",
+      "original_height": 1080,
+      "original_included": false,
+      "original_sha256": "85e322110183d082f62b04566ba494492d87bec4aad683841ef590e8d7ae9b09",
+      "original_width": 1920,
+      "sequence_index": 0
+    }
+  ],
+  "bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V04",
+  "device": {
+    "device_id": "SYNTHETIC_HANDOFF_NO_USER_DEVICE",
+    "firmware_version": "NOT_APPLICABLE",
+    "hardware_revision": "PHONE_LIBRARY_TEST",
+    "sdk_version": "CONTRACT_FIXTURE_ONLY"
+  },
+  "normalization": {
+    "aspect_ratio": "3:4",
+    "canonical_frame_offsets_ms": [
+      1500,
+      4500,
+      7500
+    ],
+    "evidence_profile_version": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "height": 1024,
+    "orientation": "PORTRAIT",
+    "spatial_transform": "ASPECT_FIT_LETTERBOX",
+    "temporal_transform": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "width": 768
+  },
+  "research_only": true,
+  "session": {
+    "exported_at": "2026-09-04T00:00:00Z",
+    "session_id": "589b1a26-b359-5997-bb2e-87d6e75fd0b1",
+    "timezone": "TEST_DAY_NO_TIMEZONE"
+  }
+}

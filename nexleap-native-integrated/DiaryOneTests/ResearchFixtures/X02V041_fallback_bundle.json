@@ -1,0 +1,63 @@
+{
+  "assets": [
+    {
+      "asset_id": "asset_1ccc6656-51f9-5022-8a0a-8242df3cf3a7",
+      "evidence_sampling_profile": "PHOTO_SINGLE_FRAME",
+      "evidence_window_count": 1,
+      "frames": [
+        {
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_1ccc6656-51f9-5022-8a0a-8242df3cf3a7_00",
+          "height": 1024,
+          "relative_path": "evidence/1ccc6656-51f9-5022-8a0a-8242df3cf3a7.jpg",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "sha256": "f8a15ab6cccb72665a626d14c55d8bb769d9d924d80c54b55cecb1d594a49138",
+          "source_timestamp_ms": null,
+          "spatial_transform": "CENTER_CROP_ASPECT_FILL",
+          "width": 768,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "logical_asset_duration_ms": 9000,
+      "materialized_video": false,
+      "media_kind": "PHOTO",
+      "media_source": "PHONE_LIBRARY_DAY_TEST",
+      "original_bytes": 10000,
+      "original_duration_ms": null,
+      "original_file_extension": "jpg",
+      "original_height": 1080,
+      "original_included": false,
+      "original_sha256": "ae94d0c86de1d5723f5e8d39a1aaefdfdc9899f2d93b84156837154b4658e151",
+      "original_width": 1920,
+      "sequence_index": 0
+    }
+  ],
+  "bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V03",
+  "device": {
+    "device_id": "SYNTHETIC_HANDOFF_NO_USER_DEVICE",
+    "firmware_version": "NOT_APPLICABLE",
+    "hardware_revision": "PHONE_LIBRARY_TEST",
+    "sdk_version": "CONTRACT_FIXTURE_ONLY"
+  },
+  "normalization": {
+    "aspect_ratio": "3:4",
+    "canonical_frame_offsets_ms": [
+      1500,
+      4500,
+      7500
+    ],
+    "evidence_profile_version": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "height": 1024,
+    "orientation": "PORTRAIT",
+    "spatial_transform": "CENTER_CROP_ASPECT_FILL",
+    "temporal_transform": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "width": 768
+  },
+  "research_only": true,
+  "session": {
+    "exported_at": "2026-09-04T00:00:00Z",
+    "session_id": "af782ac9-9eb1-56e0-a0fa-777fbd92870b",
+    "timezone": "TEST_DAY_NO_TIMEZONE"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "target": "10067:1060",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/hero-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "65502e61252b5a0a38a0865a66f4b350fdd6dacf",
+      "sizeBytes": 30514,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1060"
+    }
+  },
+  {
+    "target": "10067:1086",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/live-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "7e1a147c4bccd6675d543d024fa87ad88391625f",
+      "sizeBytes": 30740,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1086"
+    }
+  },
+  {
+    "target": "10067:1104",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/live-02-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "169dd1bf166a8893ce4ea530ffd5d78d0d270c9f",
+      "sizeBytes": 18208,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1104"
+    }
+  },
+  {
+    "target": "10067:1122",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/video-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "7657de3f5210f8b608e79e64e84ff81dbb65b438",
+      "sizeBytes": 27934,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1122"
+    }
+  }
+]

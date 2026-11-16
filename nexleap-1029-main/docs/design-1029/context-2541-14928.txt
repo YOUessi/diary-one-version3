@@ -1,0 +1,411 @@
+const imgPosterImage1 = "https://www.figma.com/api/mcp/asset/9e30f866-1976-45f3-be2f-651590aa42e4.png";
+const imgPosterImage2 = "https://www.figma.com/api/mcp/asset/1f0d10ee-790d-4db2-abb7-53473f4467bf.png";
+const imgChapterDinnerWithFriends = "https://www.figma.com/api/mcp/asset/470d5bf7-5e4e-476d-af54-c165359ccf84.png";
+const imgChapterASlowStudioMorning = "https://www.figma.com/api/mcp/asset/24ad21a1-6aa8-4da2-9b20-b0deac859b3f.png";
+const imgGroup = "https://www.figma.com/api/mcp/asset/9ba24e29-803e-4689-a91b-ec5fbd3c4b7f.svg";
+const imgGroup1 = "https://www.figma.com/api/mcp/asset/04d2d009-61a6-4914-876a-12425052d1ba.svg";
+const imgSharedDashedAxisGap0 = "https://www.figma.com/api/mcp/asset/ca81be13-aaf9-446f-b492-e69b6065fc41.svg";
+const imgSharedDashedAxisGap1 = "https://www.figma.com/api/mcp/asset/d7236dbd-7458-467e-aabb-cebca97bcbbc.svg";
+const imgSharedDashedAxisGap2 = "https://www.figma.com/api/mcp/asset/503a2fbd-cad3-46e1-ba86-28fcb4d6af06.svg";
+const imgBLifeSelected = "https://www.figma.com/api/mcp/asset/36a82d8c-e584-45ed-8601-cba2870aec31.svg";
+const imgBMemoryRest = "https://www.figma.com/api/mcp/asset/bc6bb760-e5cd-4eaa-8c36-f8726efd67ca.svg";
+const imgBDeviceRest = "https://www.figma.com/api/mcp/asset/48900a64-f623-488a-8f21-5e8680afae3f.svg";
+const imgIcon = "https://www.figma.com/api/mcp/asset/f0d5cf16-265c-4cb2-ae74-8113fddda508.svg";
+const imgEllipse = "https://www.figma.com/api/mcp/asset/f3295c80-407e-49aa-82a9-01761c7ee094.svg";
+const imgExpandCalendarGrayChevron = "https://www.figma.com/api/mcp/asset/047fa89a-abb6-4873-886c-cdfa50d51305.svg";
+
+type NexleapDayBoundaryProps = {
+  className?: string;
+  date?: string;
+};
+
+function NexleapDayBoundary({ className, date = "Aug 15" }: NexleapDayBoundaryProps) {
+  return (
+    <div className={className || "content-stretch flex gap-[var(--d1-space-12,12px)] h-[18px] items-center relative w-[353px]"} data-node-id="8072:425" data-name="Nexleap/ Day boundary">
+      <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[60px]" data-node-id="8072:426" style={{ fontVariationSettings: '"wdth" 100' }}>
+        {date}
+      </p>
+      <div className="bg-[var(--border,#e3dfd7)] flex-[1_0_0] h-px min-w-px relative" data-node-id="8072:427" data-name="Quiet day divider" />
+    </div>
+  );
+}
+
+export default function LightLifeHomeReady() {
+  return (
+    <div className="bg-[var(--base,#faf9f6)] relative size-full" data-node-id="2541:14928" data-annotations="UI-DEV-046：去除首页搜索与缩略热力图；日历图标+文字；单一固定日期28/34，星期年13/18；正文16/24、标签地点13/18。无重复大星期标题。跨天用13/18日期+1pt线。滚动日期更新见046本机交互演示及开发说明，Figma原生滚动不会自动改文字。D01–D04仍待确认。" data-name="Light / Life Home / READY">
+      <div className="absolute content-stretch flex flex-col gap-[var(--d1-space-40,40px)] items-start left-[20px] overflow-clip top-[152px] w-[353px]" data-node-id="2541:14929" data-name="Life Feed / 046">
+        <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:14943" data-name="Section / 2026-08-16">
+          <div className="content-stretch flex flex-col gap-[var(--d1-space-24,24px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12850" data-name="V13 / Reverse event timeline">
+            <div className="content-stretch flex gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12851" data-name="Daily recap · ready">
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start relative shrink-0 w-[68px]" data-node-id="8048:12852" data-name="Nexleap/ Day end metadata">
+                <p className="font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[16px] text-[color:var(--accent,#9a6234)] w-[68px]" data-node-id="I8048:12852;8103:21809" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Day end
+                </p>
+                <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[68px]" data-node-id="I8048:12852;8103:21810" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Recap
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[273px]" data-node-id="8048:12855" data-name="Media and optional summary">
+                <button className="content-stretch cursor-pointer flex flex-col h-[153.563px] items-start justify-end overflow-clip pl-[var(--d1-space-12,12px)] pr-[68px] py-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-8,8px)] shrink-0 w-[273px]" data-node-id="8048:12856" data-name="Nexleap/ Daily Recap · 30 seconds">
+                  <div className="absolute content-stretch flex gap-[2px] inset-0 items-start overflow-clip" data-node-id="I8048:12856;8072:452" data-name="Chapter collage · poster only">
+                    <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="I8048:12856;8072:453" data-name="Poster image 1">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPosterImage1} />
+                    </div>
+                    <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="I8048:12856;8072:454" data-name="Poster image 2">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPosterImage2} />
+                    </div>
+                  </div>
+                  <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0)] inset-0 to-[rgba(0,0,0,0.8)] via-[45%] via-[rgba(0,0,0,0)]" data-node-id="I8048:12856;8072:456" data-name="Local photo contrast" />
+                  <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start overflow-clip relative shrink-0 text-[color:var(--media-white,white)] text-left w-full" data-node-id="I8048:12856;8072:457" data-name="Recap identity">
+                    <p className="font-['SF_Pro:Semibold'] font-[590] leading-[28px] relative shrink-0 text-[22px] tracking-[-0.1px] w-full" data-node-id="I8048:12856;8072:458" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Daily recap
+                    </p>
+                    <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] w-full" data-node-id="I8048:12856;8072:459" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      2 chapters · 30 sec
+                    </p>
+                  </div>
+                  <div className="absolute bottom-[12px] overflow-clip right-[12px] size-[44px]" data-node-id="I8048:12856;8072:460" data-name="Play · 44 pt">
+                    <div className="absolute contents inset-0" data-node-id="I8048:12856;8072:461" data-name="Clip path group">
+                      <div className="absolute inset-0 mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-size-[44px_44px]" data-node-id="I8048:12856;8072:464" style={{ maskImage: `url("${imgGroup}")` }} data-name="Group">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup1} />
+                      </div>
+                    </div>
+                  </div>
+                </button>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12885" data-name="Event / Afternoon Citywalk">
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start relative shrink-0 w-[68px]" data-node-id="8048:12886" data-name="Nexleap/ Event metadata">
+                <p className="font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[16px] text-[color:var(--accent,#9a6234)] w-[68px]" data-node-id="I8048:12886;8103:21806" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  15:18
+                </p>
+                <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[68px]" data-node-id="I8048:12886;8103:21807" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Old town
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[273px]" data-node-id="8048:12889" data-name="Media and optional summary">
+                <a className="content-stretch cursor-pointer flex flex-col h-[364px] items-start justify-end overflow-clip p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-8,8px)] shrink-0 w-[273px]" data-node-id="2541:14961" data-name="Chapter / Afternoon Citywalk">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[var(--d1-radius-8,8px)] size-full" src={imgPosterImage2} />
+                  <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0)] inset-0 to-[rgba(0,0,0,0.8)] via-[45%] via-[rgba(0,0,0,0)]" data-node-id="I2541:14961;8072:429" data-name="Local photo contrast" />
+                  <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start overflow-clip relative shrink-0 text-[color:var(--media-white,white)] text-left w-full" data-node-id="I2541:14961;8072:430" data-name="Cover identity">
+                    <p className="font-['SF_Pro:Semibold'] font-[590] leading-[28px] relative shrink-0 text-[22px] tracking-[-0.1px] w-full" data-node-id="I2541:14961;8072:431" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Afternoon Citywalk
+                    </p>
+                    <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] w-full" data-node-id="I2541:14961;8072:432" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Citywalk · Dog walk
+                    </p>
+                  </div>
+                </a>
+                <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] w-[273px]" data-node-id="8048:12904" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  The side streets were quieter. There was time to notice the light between the trees.
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12905" data-name="Event / Morning Fishing">
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start relative shrink-0 w-[68px]" data-node-id="8048:12906" data-name="Nexleap/ Event metadata">
+                <p className="font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[16px] text-[color:var(--accent,#9a6234)] w-[68px]" data-node-id="I8048:12906;8103:21806" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  08:12
+                </p>
+                <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[68px]" data-node-id="I8048:12906;8103:21807" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  By the lake
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[273px]" data-node-id="8048:12909" data-name="Media and optional summary">
+                <a className="content-stretch cursor-pointer flex flex-col h-[364px] items-start justify-end overflow-clip p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-8,8px)] shrink-0 w-[273px]" data-node-id="2541:14958" data-name="Chapter / Morning Fishing">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[var(--d1-radius-8,8px)] size-full" src={imgPosterImage1} />
+                  <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0)] inset-0 to-[rgba(0,0,0,0.8)] via-[45%] via-[rgba(0,0,0,0)]" data-node-id="I2541:14958;8072:429" data-name="Local photo contrast" />
+                  <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start overflow-clip relative shrink-0 text-[color:var(--media-white,white)] text-left w-full" data-node-id="I2541:14958;8072:430" data-name="Cover identity">
+                    <p className="font-['SF_Pro:Semibold'] font-[590] leading-[28px] relative shrink-0 text-[22px] tracking-[-0.1px] w-full" data-node-id="I2541:14958;8072:431" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Morning Fishing
+                    </p>
+                    <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] w-full" data-node-id="I2541:14958;8072:432" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Fishing · Outdoors
+                    </p>
+                  </div>
+                </a>
+                <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] w-[273px]" data-node-id="8048:12923" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  One more cast, then another. The quiet was worth staying for.
+                </p>
+              </div>
+            </div>
+            <div className="absolute h-[126.063px] left-px top-[48px] w-0" data-node-id="8073:12803" data-name="Shared dashed axis / gap 0">
+              <div className="absolute inset-[0_-0.5px]">
+                <img alt="" className="block max-w-none size-full" src={imgSharedDashedAxisGap0} />
+              </div>
+            </div>
+            <div className="absolute h-[422.667px] left-px top-[234.06px] w-0" data-node-id="8073:12804" data-name="Shared dashed axis / gap 1">
+              <div className="absolute inset-[0_-0.5px]">
+                <img alt="" className="block max-w-none size-full" src={imgSharedDashedAxisGap1} />
+              </div>
+            </div>
+            <div className="absolute h-[66px] left-px top-[694.73px] w-0" data-node-id="8073:12805" data-name="Shared dashed axis / gap 2">
+              <div className="absolute inset-[0_-0.5px]">
+                <img alt="" className="block max-w-none size-full" src={imgSharedDashedAxisGap2} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:14962" data-name="Section / 2026-08-15">
+          <NexleapDayBoundary className="content-stretch flex gap-[var(--d1-space-12,12px)] h-[18px] items-center relative shrink-0 w-[353px]" />
+          <div className="content-stretch flex flex-col gap-[var(--d1-space-24,24px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12927" data-name="V13 / Reverse event timeline">
+            <div className="content-stretch flex gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12928" data-name="Event / Dinner with Friends">
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start relative shrink-0 w-[68px]" data-node-id="8048:12929" data-name="Nexleap/ Event metadata">
+                <p className="font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[16px] text-[color:var(--accent,#9a6234)] w-[68px]" data-node-id="I8048:12929;8103:21806" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  19:12
+                </p>
+                <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[68px]" data-node-id="I8048:12929;8103:21807" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  At the table
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[273px]" data-node-id="8048:12932" data-name="Media and optional summary">
+                <a className="content-stretch cursor-pointer flex flex-col h-[364px] items-start justify-end overflow-clip p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-8,8px)] shrink-0 w-[273px]" data-node-id="2541:14969" data-name="Chapter / Dinner with Friends">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[var(--d1-radius-8,8px)] size-full" src={imgChapterDinnerWithFriends} />
+                  <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0)] inset-0 to-[rgba(0,0,0,0.8)] via-[45%] via-[rgba(0,0,0,0)]" data-node-id="I2541:14969;8072:429" data-name="Local photo contrast" />
+                  <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start overflow-clip relative shrink-0 text-[color:var(--media-white,white)] text-left w-full" data-node-id="I2541:14969;8072:430" data-name="Cover identity">
+                    <p className="font-['SF_Pro:Semibold'] font-[590] leading-[28px] relative shrink-0 text-[22px] tracking-[-0.1px] w-full" data-node-id="I2541:14969;8072:431" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Dinner with Friends
+                    </p>
+                    <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] w-full" data-node-id="I2541:14969;8072:432" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Friends · Dinner
+                    </p>
+                  </div>
+                </a>
+                <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] w-[273px]" data-node-id="8048:12946" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Dinner was over, but the conversation wasn’t.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:14970" data-name="Section / 2026-08-14">
+          <NexleapDayBoundary className="content-stretch flex gap-[var(--d1-space-12,12px)] h-[18px] items-center relative shrink-0 w-[353px]" date="Aug 14" />
+          <div className="content-stretch flex flex-col gap-[var(--d1-space-24,24px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12947" data-name="V13 / Reverse event timeline">
+            <div className="content-stretch flex gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="8048:12948" data-name="Event / A Slow Studio Morning">
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start relative shrink-0 w-[68px]" data-node-id="8048:12949" data-name="Nexleap/ Event metadata">
+                <p className="font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[16px] text-[color:var(--accent,#9a6234)] w-[68px]" data-node-id="I8048:12949;8103:21806" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  09:08
+                </p>
+                <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[68px]" data-node-id="I8048:12949;8103:21807" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  At the studio
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[var(--d1-space-12,12px)] items-start overflow-clip relative shrink-0 w-[273px]" data-node-id="8048:12952" data-name="Media and optional summary">
+                <a className="content-stretch cursor-pointer flex flex-col h-[364px] items-start justify-end overflow-clip p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-8,8px)] shrink-0 w-[273px]" data-node-id="2541:14977" data-name="Chapter / A Slow Studio Morning">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[var(--d1-radius-8,8px)] size-full" src={imgChapterASlowStudioMorning} />
+                  <div className="absolute bg-gradient-to-b from-[rgba(0,0,0,0)] inset-0 to-[rgba(0,0,0,0.8)] via-[45%] via-[rgba(0,0,0,0)]" data-node-id="I2541:14977;8072:429" data-name="Local photo contrast" />
+                  <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start overflow-clip relative shrink-0 text-[color:var(--media-white,white)] text-left w-full" data-node-id="I2541:14977;8072:430" data-name="Cover identity">
+                    <p className="font-['SF_Pro:Semibold'] font-[590] leading-[28px] relative shrink-0 text-[22px] tracking-[-0.1px] w-full" data-node-id="I2541:14977;8072:431" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      A Slow Studio Morning
+                    </p>
+                    <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] w-full" data-node-id="I2541:14977;8072:432" style={{ fontVariationSettings: '"wdth" 100' }}>
+                      Studio · Coffee
+                    </p>
+                  </div>
+                </a>
+                <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] w-[273px]" data-node-id="8048:12964" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Coffee beside an unfinished sketch. A small start to a slower morning.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="h-[120px] relative shrink-0 w-[353px]" data-node-id="2541:14978" data-name="Bottom Scroll Space" />
+      </div>
+      <div className="absolute bg-[var(--surface,white)] content-stretch drop-shadow-[0px_4px_8px_rgba(0,0,0,0.08)] flex h-[64px] items-center justify-between left-[20px] px-[8px] py-[6px] rounded-[var(--d1-radius-full,999px)] top-[758px] w-[353px]" data-node-id="2541:14979" data-name="Bottom Tab Bar / Diary">
+        <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I2541:14979;8103:21813" data-name="Tab / Diary">
+          <div className="h-[22px] overflow-clip relative shrink-0 w-[24px]" data-node-id="I2541:14979;8103:21814" data-name="Icon">
+            <div className="absolute left-px size-[22px] top-0" data-node-id="I2541:14979;8103:21816" data-name="B / Life / Selected">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBLifeSelected} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--ink,#171717)] text-center w-[70px]" data-node-id="I2541:14979;8103:21821" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Life
+          </p>
+        </div>
+        <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I2541:14979;8103:21822" data-name="Tab / Memory">
+          <div className="h-[22px] overflow-clip relative shrink-0 w-[24px]" data-node-id="I2541:14979;8103:21823" data-name="Icon">
+            <div className="absolute left-px size-[22px] top-0" data-node-id="I2541:14979;8103:21825" data-name="B / Memory / Rest">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBMemoryRest} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-center w-[70px]" data-node-id="I2541:14979;8103:21828" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Memory
+          </p>
+        </div>
+        <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I2541:14979;8103:21829" data-name="Tab / Device">
+          <div className="h-[22px] overflow-clip relative shrink-0 w-[24px]" data-node-id="I2541:14979;8103:21830" data-name="Icon">
+            <div className="absolute left-px size-[22px] top-0" data-node-id="I2541:14979;8103:21832" data-name="B / Device / Rest">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBDeviceRest} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-center w-[70px]" data-node-id="I2541:14979;8103:21834" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Device
+          </p>
+        </div>
+        <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I2541:14979;8103:21835" data-name="Tab / Account">
+          <div className="h-[22px] relative shrink-0 w-[24px]" data-node-id="I2541:14979;8103:21836" data-name="Icon">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-center w-[70px]" data-node-id="I2541:14979;8103:21839" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Account
+          </p>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--ink,#171717)] h-[5px] left-[129.5px] rounded-[3px] top-[837px] w-[134px]" data-node-id="2541:14980" data-name="Home Indicator" />
+      <div className="absolute h-[64px] left-[20px] overflow-clip top-[758px] w-[353px]" data-node-id="2541:14990" data-name="Prototype / Tab Hit Areas">
+        <div className="absolute h-[64px] left-0 top-0 w-[88px]" data-node-id="2541:14991" data-name="Hit / Diary" />
+        <a className="absolute block cursor-pointer h-[64px] left-[88px] top-0 w-[88px]" data-node-id="2541:14992" data-name="Hit / Memory" />
+        <a className="absolute block cursor-pointer h-[64px] left-[176px] top-0 w-[88px]" data-node-id="2541:14993" data-name="Hit / Device" />
+        <a className="absolute block cursor-pointer h-[64px] left-[264px] top-0 w-[89px]" data-node-id="2541:14994" data-name="Hit / Account" />
+      </div>
+      <div className="absolute bg-[var(--base,#faf9f6)] h-[132px] left-0 top-0 w-[393px]" data-node-id="2541:14999" data-name="Life / Reading header">
+        <div className="absolute bg-[var(--base,#faf9f6)] h-[44px] left-0 overflow-clip right-0 top-0" data-node-id="I2541:14999;8072:334" data-name="iOS Status Bar">
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[17px] left-[24px] text-[12px] text-[color:var(--ink,#171717)] top-[14px] w-[50px]" data-node-id="I2541:14999;8072:335" style={{ fontVariationSettings: '"wdth" 100' }}>
+            9:41
+          </p>
+          <div className="absolute content-stretch flex gap-[4px] h-[18px] items-center overflow-clip right-[24px] top-[13px] w-[72px]" data-node-id="I2541:14999;8072:336" data-name="System Indicators">
+            <div className="bg-[var(--ink,#171717)] h-[6px] relative rounded-[1px] shrink-0 w-[3px]" data-node-id="I2541:14999;8072:337" data-name="Rectangle" />
+            <div className="bg-[var(--ink,#171717)] h-[9px] relative rounded-[1px] shrink-0 w-[3px]" data-node-id="I2541:14999;8072:338" data-name="Rectangle" />
+            <div className="bg-[var(--ink,#171717)] h-[12px] relative rounded-[1px] shrink-0 w-[3px]" data-node-id="I2541:14999;8072:339" data-name="Rectangle" />
+            <div className="relative shrink-0 size-[10px]" data-node-id="I2541:14999;8072:340" data-name="Ellipse">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse} />
+            </div>
+            <div className="border border-[var(--ink,#171717)] border-solid h-[10px] overflow-clip relative rounded-[3px] shrink-0 w-[22px]" data-node-id="I2541:14999;8072:341" data-name="Frame">
+              <div className="absolute bg-[var(--ink,#171717)] h-[6px] left-px rounded-[1px] top-px w-[15px]" data-node-id="I2541:14999;8072:342" data-name="Rectangle" />
+            </div>
+          </div>
+        </div>
+        <a className="absolute content-stretch cursor-pointer flex gap-[var(--d1-space-20,20px)] h-[62px] items-center justify-between left-[20px] right-[20px] top-[54px]" data-node-id="I2541:14999;8403:302" data-name="Date and calendar · shared tap target">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[2px] items-start overflow-clip relative shrink-0 text-left w-[140px]" data-node-id="I2541:14999;8403:303" data-name="Date lockup">
+            <p className="font-['SF_Pro:Semibold'] font-[590] leading-[34px] relative shrink-0 text-[28px] text-[color:var(--ink,#171717)] tracking-[-0.4px] w-[140px]" data-node-id="I2541:14999;8403:304" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Aug 16
+            </p>
+            <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[140px]" data-node-id="I2541:14999;8403:305" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Sunday · 2026
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[3px] items-center overflow-clip relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:306" data-name="Calendar thumbnail + expansion cue">
+            <div className="content-stretch flex flex-col gap-[2px] items-start overflow-clip relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:307" data-name="August 2026">
+              <div className="content-stretch flex gap-[2px] items-center relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:308" data-name="Week 1">
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:309" data-name="Day -5" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:310" data-name="Day -4" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:311" data-name="Day -3" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:312" data-name="Day -2" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:313" data-name="Day -1" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:314" data-name="Day 0" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:315" data-name="Day 1" />
+              </div>
+              <div className="content-stretch flex gap-[2px] items-center relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:316" data-name="Week 2">
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:317" data-name="Day 2" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:318" data-name="Day 3" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:319" data-name="Day 4" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:320" data-name="Day 5" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:321" data-name="Day 6" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:322" data-name="Day 7" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:323" data-name="Day 8" />
+              </div>
+              <div className="content-stretch flex gap-[2px] items-center relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:324" data-name="Week 3">
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:325" data-name="Day 9" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:326" data-name="Day 10" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:327" data-name="Day 11" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:328" data-name="Day 12" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:329" data-name="Day 13" />
+                <div className="bg-[var(--ink,#171717)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:330" data-name="Day 14" />
+                <div className="bg-[var(--ink,#171717)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:331" data-name="Day 15" />
+              </div>
+              <div className="content-stretch flex gap-[2px] items-center relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:332" data-name="Week 4">
+                <div className="bg-[var(--ink,#171717)] border-[1.5px] border-[var(--accent,#9a6234)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:333" data-name="Day 16" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:334" data-name="Day 17" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:335" data-name="Day 18" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:336" data-name="Day 19" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:337" data-name="Day 20" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:338" data-name="Day 21" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:339" data-name="Day 22" />
+              </div>
+              <div className="content-stretch flex gap-[2px] items-center relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:340" data-name="Week 5">
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:341" data-name="Day 23" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:342" data-name="Day 24" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:343" data-name="Day 25" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:344" data-name="Day 26" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:345" data-name="Day 27" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:346" data-name="Day 28" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:347" data-name="Day 29" />
+              </div>
+              <div className="content-stretch flex gap-[2px] items-center relative shrink-0 w-[57.5px]" data-node-id="I2541:14999;8403:348" data-name="Week 6">
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:349" data-name="Day 30" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:350" data-name="Day 31" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:351" data-name="Day 32" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:352" data-name="Day 33" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:353" data-name="Day 34" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:354" data-name="Day 35" />
+                <div className="bg-[var(--base,#faf9f6)] border-[0.7px] border-[var(--border,#e3dfd7)] border-solid opacity-0 relative shrink-0 size-[6.5px]" data-node-id="I2541:14999;8403:355" data-name="Day 36" />
+              </div>
+            </div>
+            <div className="h-[10px] relative shrink-0 w-[12px]" data-node-id="I2541:14999;8403:356" data-name="Expand calendar · gray chevron">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgExpandCalendarGrayChevron} />
+            </div>
+          </div>
+        </a>
+        <div className="absolute bg-[var(--border,#e3dfd7)] h-px left-0 right-0 top-[131px]" data-node-id="I2541:14999;8403:360" data-name="Header divider" />
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Nexleap / Timeline label / 16–22 Semibold: Font(family: "SF Pro", style: Semibold, size: 16, weight: 590, lineHeight: 22, letterSpacing: 0), Nexleap / meta / 13–18 Regular: Font(family: "SF Pro", style: Regular, size: 13, weight: 400, lineHeight: 18, letterSpacing: 0), Nexleap / Title/Chapter / 22–28 Semibold: Font(family: "SF Pro", style: Semibold, size: 22, weight: 590, lineHeight: 28, letterSpacing: -0.10000000149011612), Nexleap / body / 15–24 Regular: Font(family: "SF Pro", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0), Nexleap / boundary / 13–18 Medium: Font(family: "SF Pro", style: Medium, size: 13, weight: 510, lineHeight: 18, letterSpacing: 0), Elevation/Floating: Effect(type: DROP_SHADOW, color: #00000014, offset: (0, 4), radius: 16, spread: 0), Nexleap / Metadata / 12–17 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 17, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Nexleap/ Day end metadata
+**Node ID:** 8103:21808
+
+Primary timeline label: 17/22 Semibold for clock time and Day end. Secondary location or Recap: 13/18. Day end is not a scheduling promise. Timeline rail 68 pt; gap to media 12 pt. Day end fits on one line; no font shrinking.
+
+## Nexleap/ Daily Recap · 30 seconds
+**Node ID:** 8072:451
+
+Ready-only 16:9 collection poster. Belongs at the source date top, max one per date. Explicit 44pt play action opens the existing player. Poster ratio does not define output video ratio. No Chapter =&gt; no Chapter-based recap. No new regenerate policy. 046 typography: body16/24; metadata and tags13/18; title22/28 and time17/22 retained. 045 originals remain frozen.
+
+## Nexleap/ Event metadata
+**Node ID:** 8103:21805
+
+Primary timeline label: 17/22 Semibold for clock time and Day end. Secondary location or Recap: 13/18. Day end is not a scheduling promise. Timeline rail 68 pt; gap to media 12 pt. Day end fits on one line; no font shrinking.
+
+## Nexleap/ Chapter cover · 3:4
+**Node ID:** 8072:428
+
+V13 / UI-DEV-045. 3:4 cover, title and optional tags inside. Frame is a static design keyframe. Set Live available only with a playable 2s muted preview; visible primary card only; static fallback on error/reduced motion. 046 typography: body16/24; metadata and tags13/18; title22/28 and time17/22 retained. 045 originals remain frozen.
+
+## Nexleap/ Day boundary
+**Node ID:** 8072:425
+
+Between date groups only. First group has no duplicated heading. 13/18 compact date at the time rail; 1pt rule aligned to media column. 40pt space before boundary; 24pt after. No cross-day timeline.
+
+## Active=Life
+**Node ID:** 8103:21812
+
+UI-REV-037: generic navigation glyphs; Life display label. Routing IDs unchanged. Account icon preserved.
+
+## Nexleap/Bottom Tab Bar / B Spatial
+**Node ID:** 8103:21811
+
+Approved B Spatial icons unchanged. 12/16 label in an unclipped 16 pt text box. Bar height and tab hit targets unchanged.
+
+## Life / Reading header / Light
+**Node ID:** 8403:292
+
+Fixed date and calendar header; no home logo or search. Date 28/34 Semibold. Date follows visible day. Calendar thumbnail and gray chevron form one accessible tap target.
+
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+
+Some elements have annotation data attributes. They provide extra information about how the element should be implemented.IMPORTANT: Do not ignore these annotation attributes. They should not appear in your final code.

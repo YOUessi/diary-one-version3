@@ -1,0 +1,270 @@
+{
+  "algorithm_connected": false,
+  "app": {
+    "branch": "codex/app-job-recovery",
+    "generator_commit": "811658a70e0aa54ccd3b25807e91b8dbd56bb9ee",
+    "parent_commit": "a3e1c931936c7f5b546a45777f60e5028e5e2c24",
+    "previous_tag": "app-original-evidence-recovery-20260905",
+    "production_files_changed": false,
+    "xcode_project_changed": false
+  },
+  "artifact_kind": "APP112_APP_MULTIPART_BACKEND_PARSER_ACCEPTANCE_V1",
+  "backend": {
+    "algorithm_handoff_archive_sha256": "86a4adfd143e832c1c4897f23f99fe88563f2ef1bb3625ef3a010612d512c6be",
+    "algorithm_handoff_candidate": "codex_app_20260904_r2",
+    "algorithm_handoff_input_schema_sha256": "217eae77733df52bf50505525a70a9e0cf754f69c59d68055afb471a81d99726",
+    "algorithm_handoff_profile_sha256": "517167650043b32179a15b1eebcbe96b38cfdc456cc97777f65adff3536f5bc0",
+    "commit": "3c8d2df69d82e4e0b0ee3d276053bed547d57cc3",
+    "input_commit": "4cb36e713a3caec476c8ced15e88a0794099abd1",
+    "previous_tag": "be005-v02-wire-r1",
+    "tag": "be006-app-v02-handoff-verifier-r1",
+    "tag_object": "78b772e78fe4aa249fad5a90a96afb5b14a715b8",
+    "test_sha256": "efcc88c8da4fb995b81c1f95bcba265e460017be4ec0cc767b70f821a3d986b7",
+    "verifier_sha256": "0391f4f54c638e07315dab4f5cd48da5c6e5993c021f111317d39aa72b887892"
+  },
+  "claim_scope": "STRUCTURAL_HANDOFF_PASS_EXECUTION_ADMISSION_NOT_SUPPORTED",
+  "complete": true,
+  "complete_scope": "LOCAL_JOINT_GATE_EVIDENCE_ONLY",
+  "contract": {
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "contract_id": "diary_one_jobs_draft_v0.2",
+    "principal_id": "be005-fixture-principal-001",
+    "processing_profile_id": "be005_r2_v163_fixture_v1",
+    "processing_profile_sha256": "4c64b0eb3150a0a107a440df607b7be0c13c9bb6eab6ef77091e2233a5c7d7d0",
+    "profile_max_result_bytes": 1048576,
+    "result_schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+    "service_scope_id": "be005-r2-fixture-scope-001"
+  },
+  "diagnostic_root_receipt": {
+    "byte_identical_to_canonical_receipt": false,
+    "canonical": false,
+    "directory": "/private/tmp/DiaryOneAPP111-Handoff.GaA67v/backend-receipt",
+    "difference": "generated_at only",
+    "material_gate_fields_equal": true,
+    "receipt_inventory_sha256": "dadb986e73caef6e7719aff48f59cff4f974157ea05afbe09d555ed193691db5",
+    "receipt_sha256": "fce4d96df8a384c2b3e602844b3e6a9906a98fd62e776880c992f5cf7387562c"
+  },
+  "evidence_sha256": {
+    "app_handoff.log": "1f3328b24a12414eca6db10ea0c98e39780227c24f4db822c83e37848c996dc5",
+    "app_project_guard.log": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+    "app_project_guard_after.log": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+    "app_schemes.log": "bf7767d3737e0771cca9252b539ea1febd87437f3d615fa62a2ab2b89022daf2",
+    "app_selected_test.log": "8e113b88039dce53d44bdb5e0862f0e7fbf21f95528801ef8c53582f9f2f7e8e",
+    "app_xcresult_activities.json": "2ec5b1ad248b7ed6fd2da7a99498cad002eb7fc39ea1ec5609f3edecca8fd47f",
+    "app_xcresult_attachment_manifest.json": "f017868f7014c19ba305dcc9afe6b2425c18b6f5f4d2d1db63292c17037989e3",
+    "app_xcresult_summary.json": "3a3e6e06d0c7db2974c08aa07700f390b423526c9d11df8a7b2c016d42663c17",
+    "app_xcresult_tests.json": "0600da01e74f064831f08f08b3398ea2dc819f36d2a49024c84980751f45c735",
+    "backend_attempt_response.json": "ae144b7189ec1710c5be40741bbe349b3187afdf580c1f1964120c294002d774",
+    "backend_post_response.json": "09465f70d82b231fd0976a4fe7872cc69183da98d588a42af633047a57416486",
+    "backend_receipt.json": "b4d9ddf12a7c2b8f6f8d7869e1ea74691b6bd2fede2ef686e5660078b0eaecdd",
+    "backend_receipt_SHA256SUMS.json": "203fafd9e5e0d2af9b843fdcf7149233107964758b9013ba9d44ab1fe4c0a544",
+    "full_be004_provenance.log": "0e10b143411ad9d9ffd7611896f15e27b431fab6f52974f68b1160caba711262",
+    "full_be005_provenance.log": "352e6b45bc2505b76fed7ab18ef6fce83f2d4ca4b20f1f3107935802004002f5",
+    "full_project_guard.txt": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+    "full_release.log": "1d575244822c2d73c6883f099d72494b9bd0fd31753104f37c71e3c59eff7932",
+    "full_schemes.log": "bf7767d3737e0771cca9252b539ea1febd87437f3d615fa62a2ab2b89022daf2",
+    "full_unit.log": "cf91ef7cad1327c8179bf55ef4595db07df4751b044be2078e182ddd1608e179"
+  },
+  "explicit_exclusions": [
+    "HTTP_202_OR_JOB_ADMISSION",
+    "R2_WORKER_OR_RESULT_RETRIEVAL",
+    "ALGORITHM_EXECUTION_OR_OUTPUT",
+    "DIARY_PUBLICATION",
+    "LIVE_HTTP_TLS_AUTH_OR_CLOUD_DEPLOYMENT",
+    "REAL_MEDIA_PHONE_OR_PHOTOS_TESTING",
+    "UI_FIGMA_SDK_FIRMWARE_OR_PROMPT_CHANGES",
+    "MODEL_QUALITY_COST_OR_PRODUCTION_READINESS",
+    "DURABILITY_POWER_LOSS_OR_COMPLETE_BETA_ACCEPTANCE"
+  ],
+  "failure_history": [
+    {
+      "effect": "STOPPED_BEFORE_ARGUMENT_PARSING_HANDOFF_READ_OR_RECEIPT_CREATION",
+      "first_runtime": "Apple Python 3.9",
+      "reason": "EXISTING_BACKEND_TYPE_UNION_SYNTAX_REQUIRES_NEWER_PYTHON",
+      "resolution": "RERUN_SAME_HANDOFF_WITH_BUNDLED_PYTHON_3_12_14"
+    }
+  ],
+  "full_regression": {
+    "be004_provenance": "PASS_38_ORIGINAL_JSON_RESOURCES",
+    "be005_provenance": "PASS_126_ORIGINAL_JSON_RESOURCES",
+    "consumer_release": "PASS",
+    "evidence_directory": "/private/tmp/DiaryOneJobRecovery-Gate.84IQQv",
+    "expanded_cases": 817,
+    "expected_failures": 0,
+    "failed": 0,
+    "project_guard": "PASS",
+    "simulator_id": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+    "simulator_os": "18.3.1",
+    "skipped": 0,
+    "test_methods": 350,
+    "unit_summary_sha256": "1a29af982f425e14f0ef3df29d212c986223734214656e08336475402d7f4b71"
+  },
+  "gate": {
+    "attempt": {
+      "admission_state": "REJECTED",
+      "attempt_count": 1,
+      "error_code": "EVIDENCE_INVALID",
+      "job_id": null
+    },
+    "execution": {
+      "algorithm_functions_executed": false,
+      "jobs": 0,
+      "model_calls": 0,
+      "network_calls": 0,
+      "network_listener": false,
+      "worker_runs": 0
+    },
+    "input_copied_to_receipt": false,
+    "input_reencoded": false,
+    "overall": "WIRE_PARSER_PASS_PROFILE_ADMISSION_NOT_ACCEPTED",
+    "profile_gate": {
+      "code": "EVIDENCE_INVALID",
+      "expected": true,
+      "http_status": 422,
+      "policy": "BE005_EXACT_NINE_INPUT_ALLOWLIST",
+      "status": "PROFILE_ADMISSION_NOT_ACCEPTED"
+    },
+    "wire_parser": {
+      "asset_count": 2,
+      "context_bytes": 920,
+      "frame_count": 2,
+      "input_bytes": 29712,
+      "manifest_bytes": 2550,
+      "one_less_rejected": [
+        "max_request_bytes",
+        "max_request_context_bytes",
+        "max_manifest_bytes",
+        "max_input_bytes",
+        "max_assets",
+        "max_frames"
+      ],
+      "request_bytes": 31456,
+      "status": "WIRE_PARSER_PASS"
+    }
+  },
+  "handoff": {
+    "archived_path": "docs/checkpoints/evidence/APP-ENG-112/AppSyntheticMultipartHandoffV1-3539a91d-3939-45c2-a32c-f7c6c4954db1",
+    "artifact_kind": "AppSyntheticMultipartHandoffV1",
+    "client_attempt_id": "3539a91d-3939-45c2-a32c-f7c6c4954db1",
+    "exact_copy_verified": true,
+    "files": [
+      {
+        "bytes": 79,
+        "path": "content_type.txt",
+        "sha256": "21cc315599ae73b0c1d79200fe55bfa9fe64643a73c499657f04131238e242b8"
+      },
+      {
+        "bytes": 574,
+        "path": "inventory.json",
+        "sha256": "16fe4429489bd35edb71a3ce71aa17c2bdee20dae97f9e062329b97f25854401"
+      },
+      {
+        "bytes": 2886,
+        "path": "meta.json",
+        "sha256": "c56d3e67783d77e8dcb18b7028651821d08d60aba7889db7081b224a40597f75"
+      },
+      {
+        "bytes": 31456,
+        "path": "request.multipart",
+        "sha256": "1c5a64f371c560651f1ca64cc02120d47a55efed25465d5c0c07ea3fdf58b47b"
+      }
+    ],
+    "fixture_only": true,
+    "source_run_directory": "/private/tmp/DiaryOneAPP111-Handoff.GaA67v",
+    "user_media_used": false
+  },
+  "canonical_backend_receipt": {
+    "canonical": true,
+    "directory": "/private/tmp/DiaryOneBE006-Gate.FuWZ6s/receipt",
+    "input_hashes_unchanged": true,
+    "receipt_inventory_sha256": "203fafd9e5e0d2af9b843fdcf7149233107964758b9013ba9d44ab1fe4c0a544",
+    "receipt_sha256": "b4d9ddf12a7c2b8f6f8d7869e1ea74691b6bd2fede2ef686e5660078b0eaecdd"
+  },
+  "input_project_commit": "47e0332fbdb06b0db5c7eefbe045115142d51f67",
+  "local_structural_evidence_complete": true,
+  "planned_tag": "app-v02-multipart-parser-gate-20260905",
+  "project_backend_checkpoint": {
+    "commit": "bdc507a249edc46cfe0d81de92feab4e041d00d4",
+    "document": "07_Cloud_Backend/integration_checkpoints/BE-ENG-006_app_raw_multipart_parser_gate_2026-09-05.md",
+    "parent_commit": "47e0332fbdb06b0db5c7eefbe045115142d51f67",
+    "receipt_directory": "07_Cloud_Backend/integration_checkpoints/evidence/BE006/receipt",
+    "targeted_test_report": "07_Cloud_Backend/integration_checkpoints/evidence/BE006/test_report.json",
+    "targeted_test_report_sha256": "8aa80b23493eb1af4c5038c87c26e99bd63f1a1e1c7731c5cb4cae0cb399f60f",
+    "targeted_tests": {
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "total": 33
+    }
+  },
+  "production_ready": false,
+  "publication": {
+    "acceptance_commit": "PENDING_PROJECT_APP112_FINAL_BINDING",
+    "annotated_tag_object": "PENDING_PROJECT_APP112_FINAL_BINDING",
+    "branch_exact_readback": "PENDING",
+    "final_binding": "PROJECT_APP112",
+    "private_remote_repository": "Nexleap-Tech/diary-one-ios-0901",
+    "publication_complete": false,
+    "status": "PENDING_FINAL_APP_COMMIT_TAG_REMOTE_READBACK",
+    "tag_exact_readback": "PENDING",
+    "tag_peeled_commit": "PENDING_PROJECT_APP112_FINAL_BINDING"
+  },
+  "recorded_at": "2026-09-05T03:52:29+08:00",
+  "review": {
+    "archive_and_rollback_audit": "PASS",
+    "evidence_independently_checked": true,
+    "fixed_before_acceptance": {
+      "p0": 0,
+      "p1": 2,
+      "p2": 3
+    },
+    "generator_gate_review": "GO",
+    "remaining_known_p0_p1_p2": 0
+  },
+  "selected_app_gate": {
+    "expected_failures": 0,
+    "failed": 0,
+    "passed": 1,
+    "skipped": 0,
+    "test": "APP111MultipartExportTests/testExportActualR2JobMultipart()",
+    "total": 1
+  },
+  "rollback": {
+    "code_rollback_cancels_remote_effects": false,
+    "delete_user_data": false,
+    "method": "SEPARATE_CHECKOUT_OF_PRIOR_TAG_OR_APPEND_SCOPED_REVERT",
+    "move_existing_tags": false,
+    "reset_shared_worktree": false
+  },
+  "source_sha256": {
+    "APP111MultipartExportTests.swift": "5d3b9b42e724cb722fb5053f0b8b61a37cbd9b505f7387a37db7b20930c2caee",
+    "DiaryOne.xcodeproj/project.pbxproj": "1368c052d19bc3342b895368154975f7bfbbc6ff9e752f8dceadd49c2eb3933e",
+    "JobServiceClient.swift": "e77ce156653526d48d8c52f3cd331df94edb75b019aa7dfe1546788dca0dfd51",
+    "ResearchEvidencePackageBuilder.swift": "6edefc9a0d73c58f8db15c4ff617db8e813ffac8c1bace279b57afe4e7bb461a",
+    "ResearchHTTPTransport.swift": "cd1d85efed58b3c4f62e7318d4df25df6f92b43b9e84ddddc3a4a9d2468df949",
+    "export_app111_multipart.py": "79cd90afaf0138d3eddb9e2393861c5e9b900e526e4ebbd13304f95ae9590b12",
+    "test_app111_multipart_handoff_simulator.sh": "0bc47d6c2b508152df4ca0cde5f568fbe113553daffbdcc679f2b81fd3f43b6f"
+  },
+  "toolchain": {
+    "backend_python": "3.12.14",
+    "xcode_build": "16C5032a",
+    "xcode_version": "16.2",
+    "xcresulttool_format": "3.53",
+    "xcresulttool_version": "23500"
+  },
+  "transient_raw_logs": {
+    "durable": false,
+    "reason": "TEMPORARY_DIAGNOSTIC_DIRECTORIES_ARE_NOT_THE_LONG_TERM_AUTHORITY",
+    "reproducible_by": [
+      "bash scripts/test_app111_multipart_handoff_simulator.sh <already-booted-simulator-UUID>",
+      "bash scripts/test_job_recovery_simulator.sh <already-booted-simulator-UUID>",
+      "Backend tag be006-app-v02-handoff-verifier-r1"
+    ],
+    "retained_durable_evidence": [
+      "APP-ENG-112_unit_summary.json",
+      "docs/checkpoints/evidence/APP-ENG-112/AppSyntheticMultipartHandoffV1-3539a91d-3939-45c2-a32c-f7c6c4954db1",
+      "Project 07_Cloud_Backend/integration_checkpoints/evidence/BE006"
+    ]
+  },
+  "status": "STRUCTURAL_JOINT_GATE_PASS_PROFILE_ADMISSION_EXPECTED_NOT_ACCEPTED"
+}

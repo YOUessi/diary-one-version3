@@ -1,0 +1,88 @@
+{
+  "revision": "APP119 / UI-DEV-039",
+  "date": "2026-10-23",
+  "baselineCommit": "1b2370d",
+  "ui": {
+    "newTests": 5,
+    "regressionTests": 10,
+    "failed": 0,
+    "screenshots": 8
+  },
+  "unit": {
+    "functions": 30,
+    "parameterExecutions": 36,
+    "failed": 0
+  },
+  "web": {
+    "checks": 333,
+    "screenshots": 119,
+    "errors": 0,
+    "sourceFingerprintsVerified": 12,
+    "frozen038FingerprintsVerified": 14
+  },
+  "build": {
+    "internalOfflineRelease": "passed",
+    "consumerRelease": "passed",
+    "projectGuard": "passed",
+    "launchScreen": "passed"
+  },
+  "simulator": {
+    "id": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+    "model": "iPhone 16 Pro",
+    "os": "18.3.1"
+  },
+  "simulatorPackageSHA256": {
+    "executable": "845ccb5b2819797b1a6f2873f41c8bd93511e7fa03408e0e0ab060412b1108e8",
+    "debugDylib": "5dee92932c26776cbb93896ad322e4662f110612c808d6962e22d524d917c50e",
+    "plist": "2b412ce27df2547b69d9793f208da8c84f9c24de8da1f013570cb21726c61025",
+    "assets": "1c25484a9ee82d136930f3072642fa3359687ae200a49769da199c0a9a76c395"
+  },
+  "figma": {
+    "fileKey": "vPm5LsOkWxCNpeV93Qzyex",
+    "before": "4039:22415",
+    "halfSheets": [
+      "4043:22478",
+      "4043:22533",
+      "4043:22588",
+      "4043:22643"
+    ],
+    "searchKeyboard": [
+      "4045:22482",
+      "4045:22600"
+    ],
+    "editSection": "4045:22481",
+    "acceptance": "static render only; no player acceptance claim"
+  },
+  "physicalCandidate": {
+    "bundle": "com.nexleap.diaryone.internal",
+    "version": "1.1",
+    "build": "1023.39",
+    "install": "success",
+    "launch": "success",
+    "readback": "device info apps confirmed 1.1 / 1023.39",
+    "method": "in-place install; no uninstall or data reset",
+    "actualPhoneInteractionAcceptance": "not performed; simulator keyboard acceptance is separate"
+  },
+  "boundaries": [
+    "No media upload or algorithm call",
+    "No data migration",
+    "Third-party keyboards and VoiceOver combinations not yet verified",
+    "Other modal pages not declared fully audited"
+  ],
+  "rawEvidence": "artifacts/APP119",
+  "physicalPackageSHA256": {
+    "executable": "6bcbfe40b1d1afd9d114ccc4a2cfd8fc520170ecf959d7d61c74d0c0957684d9",
+    "debugDylib": "14457b05c051158b34add4561e85d2f8a634720282521add2e1063eac34858f7",
+    "plist": "87bed84d4893242c97d8e05c44b5a343c8962cea360be373440d11a0f84eace5",
+    "assets": "e9d612012c89eb96a4becb015a75d96ee9d1fb5a51dc1b413119066ac403c338"
+  },
+  "sourceSHA256": {
+    "DiaryOneProductUI/Components/D1KeyboardVisibilityObserver.swift": "e160a623a4e862d2734aa183324828c710ddae70dce9b28d408ab786b2769f95",
+    "DiaryOneProductUI/Components/YourStoryEditor.swift": "e56d8e0e974c2b382b339f0d5d4110310682b6f434e1190423b1f4fae98ee650",
+    "DiaryOneProductUI/DesignSystem/D1NavigationPreferences.swift": "06ea7c60dc082b2330e58fe534c61e7450307d5864807842cacf729835a34f3f",
+    "DiaryOneProductUI/Root/DiaryOneProductRootView.swift": "31b2e0bea23f2f602ba4223f3773efe3529a3c500bd8874713fb181ad9255d00",
+    "DiaryOneProductUI/Screens/AccountLocalSettingsViews.swift": "5f204d2e0767ec0687d1351ae8376ccc88b872973fe44c8cd3a3675863cd1ef1",
+    "DiaryOneTests/APP119KeyboardTests.swift": "24fd17f342d0d511788e7a1a07638050ec40a844f281ad65841e6c230eb9724e",
+    "DiaryOneUITests/APP119PresentationUITests.swift": "8f4725cf14db5014d9e3b5b7aef8d16d22d20618320082d5bd670f0ecdf2f37c"
+  }
+}

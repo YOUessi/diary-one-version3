@@ -1,0 +1,78 @@
+{
+  "artifact_kind": "AppSyntheticMultipartHandoffV1",
+  "capture": {
+    "credentials_exported": false,
+    "get_count": 1,
+    "network_performed": false,
+    "post_count": 1,
+    "post_response_fabricated": false,
+    "request_sequence": [
+      "GET /v1/service-info",
+      "POST /v1/jobs"
+    ],
+    "transport": "INJECTED_CAPTURE_THEN_THROW_SENTINEL",
+    "user_media_used": false
+  },
+  "context": {
+    "bytes": 920,
+    "sha256": "b6c2fcf91762b6f205c08adf8d5de0110598cdd812e94609e1085ce9b07f4283"
+  },
+  "contract": {
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "contract_id": "diary_one_jobs_draft_v0.2",
+    "principal_id": "be005-fixture-principal-001",
+    "processing_profile_id": "be005_r2_v163_fixture_v1",
+    "processing_profile_sha256": "4c64b0eb3150a0a107a440df607b7be0c13c9bb6eab6ef77091e2233a5c7d7d0",
+    "profile_max_result_bytes": 1048576,
+    "result_schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+    "service_scope_id": "be005-r2-fixture-scope-001"
+  },
+  "counts": {
+    "asset_count": 2,
+    "frame_count": 2,
+    "input_part_count": 3,
+    "multipart_part_count": 4
+  },
+  "fixture_only": true,
+  "frames": [
+    {
+      "bytes": 13581,
+      "frame_id": "frame_b885819d-646f-4639-95b7-7189cc6e4a48_00",
+      "relative_path": "evidence/asset_b885819d-646f-4639-95b7-7189cc6e4a48/frame_00.jpg",
+      "sha256": "40f1f7187f96a1a16c6bb4c274023d26e5974b59d546f83523e41cecce40adbe"
+    },
+    {
+      "bytes": 13581,
+      "frame_id": "frame_f704711b-aef8-43bc-bbc9-57a738468bb0_00",
+      "relative_path": "evidence/asset_f704711b-aef8-43bc-bbc9-57a738468bb0/frame_00.jpg",
+      "sha256": "578821aaac4778a3fc56c1ce8ce0faf81ca8fb9f9debea87d7ce421f2faabfcd"
+    }
+  ],
+  "generation_path": "ResearchEvidencePackageBuilder.r2 -> checkedPayload -> JobServiceContext.make -> JobServiceClient.preflight -> JobServiceClient.submit",
+  "generator_commit": "811658a70e0aa54ccd3b25807e91b8dbd56bb9ee",
+  "manifest": {
+    "bytes": 2550,
+    "relative_path": "bundle.json",
+    "sha256": "71afec05970241de7b88cbd80fc8b2d530a4c8258ec8766bc05a71bcf6a555ef"
+  },
+  "request": {
+    "body_bytes": 31456,
+    "body_file": "request.multipart",
+    "body_sha256": "1c5a64f371c560651f1ca64cc02120d47a55efed25465d5c0c07ea3fdf58b47b",
+    "boundary": "DiaryOneJobs-5245C0E3-D926-4EF5-A143-01648CE3D01D",
+    "client_attempt_id": "3539a91d-3939-45c2-a32c-f7c6c4954db1",
+    "content_length": 31456,
+    "content_type_bytes": 79,
+    "content_type_file": "content_type.txt",
+    "content_type_sha256": "21cc315599ae73b0c1d79200fe55bfa9fe64643a73c499657f04131238e242b8",
+    "method": "POST",
+    "path": "/v1/jobs"
+  },
+  "synthetic_fixture": {
+    "height": 20,
+    "jpeg_count": 2,
+    "kind": "SOLID_COLOR_JPEG",
+    "source_identity": "PHOTO_LIBRARY_TEST",
+    "width": 20
+  }
+}

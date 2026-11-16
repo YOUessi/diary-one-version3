@@ -1,0 +1,159 @@
+{
+  "source": "UI-DEV-061",
+  "chapterCount": 3,
+  "files": [
+    {
+      "path": "assets/hiking/hero.mp4",
+      "bytes": 2088119,
+      "sha256": "7e05bb2e536fb24c1d69a6ccf02e8c1768f471c438a03571f9f9341c7dba45e3",
+      "width": 1080,
+      "height": 1920,
+      "duration": 2
+    },
+    {
+      "path": "assets/hiking/live-01.mp4",
+      "bytes": 11305315,
+      "sha256": "b7cfb1e27f5cc44484a5fdbae2d70db4275c9490def7c54c0ded15c0ecb9b9d8",
+      "width": 1080,
+      "height": 1920,
+      "duration": 3
+    },
+    {
+      "path": "assets/hiking/photo-01.jpg",
+      "bytes": 664673,
+      "sha256": "3ab36576b422894666cf3da18907c58422de7d8a8cb71455b214ddc0cb2c00b8",
+      "width": 1080,
+      "height": 1920,
+      "duration": null
+    },
+    {
+      "path": "assets/hiking/live-02.mp4",
+      "bytes": 3377365,
+      "sha256": "0aa2af7439d9f8a60ae593d0023ad4afd54a78221d0a46af9d8f1518d959d923",
+      "width": 1080,
+      "height": 1920,
+      "duration": 3
+    },
+    {
+      "path": "assets/hiking/photo-02.jpg",
+      "bytes": 155269,
+      "sha256": "db314330b4fd99004dfbf07ab72cb7d299cf044fd301656dc81d8eea2f95b693",
+      "width": 1080,
+      "height": 1920,
+      "duration": null
+    },
+    {
+      "path": "assets/hiking/video-01.mp4",
+      "bytes": 15102050,
+      "sha256": "ba05d8719736f94ab4938cb9f074efab839e621aeb4a00eab6e08f17acadd4af",
+      "width": 1080,
+      "height": 1920,
+      "duration": 10
+    },
+    {
+      "path": "assets/cycling/hero.mp4",
+      "bytes": 6825184,
+      "sha256": "0849850040cd239e04d7d2d3a5786c561e28435e9266e7ef41119c37632ccbdd",
+      "width": 1080,
+      "height": 1920,
+      "duration": 2
+    },
+    {
+      "path": "assets/cycling/live-01.mp4",
+      "bytes": 10811268,
+      "sha256": "cfed18f0983102246164b9711d9d9b1dd1e91130cb93e3d9e08b0a3a69a0b315",
+      "width": 1080,
+      "height": 1920,
+      "duration": 3
+    },
+    {
+      "path": "assets/cycling/photo-01.jpg",
+      "bytes": 357205,
+      "sha256": "de1927e34a8ba3a96eb25d4973cd46faf4ba3945122aff8bccebfd57441c6a7a",
+      "width": 1080,
+      "height": 1920,
+      "duration": null
+    },
+    {
+      "path": "assets/cycling/live-02.mp4",
+      "bytes": 6321785,
+      "sha256": "596136d184dab1d993179fff6860058be612769a507ecb8ece6f59f1db32b0fc",
+      "width": 1080,
+      "height": 1920,
+      "duration": 3
+    },
+    {
+      "path": "assets/cycling/photo-02.jpg",
+      "bytes": 393357,
+      "sha256": "c8067a21adf8ff18e83515e3511663e733c05a8f966783f032fb730eb24b0d4e",
+      "width": 1080,
+      "height": 1920,
+      "duration": null
+    },
+    {
+      "path": "assets/cycling/video-01.mp4",
+      "bytes": 19931900,
+      "sha256": "5166e7101b1dfd30f0aa133e978100aa6a535afda15bcb307fff7be6c3920e3d",
+      "width": 1080,
+      "height": 1920,
+      "duration": 10
+    },
+    {
+      "path": "assets/citywalk/hero.mp4",
+      "bytes": 1430981,
+      "sha256": "e194509d0fb9c2ed97ed261680ebc0faba3bfbfb1361b3348a49434325e4cd45",
+      "width": 1080,
+      "height": 1920,
+      "duration": 2
+    },
+    {
+      "path": "assets/citywalk/live-01.mp4",
+      "bytes": 2225058,
+      "sha256": "a8b860498ca8583d6ddbef6345c30f0b3b07172f950c7baf61c135df402ccc25",
+      "width": 1080,
+      "height": 1920,
+      "duration": 3
+    },
+    {
+      "path": "assets/citywalk/photo-01.jpg",
+      "bytes": 372247,
+      "sha256": "c09ba62b565d4f99b948379e4d089d28b2ee33c621e4a63cb87a5460f2472017",
+      "width": 1080,
+      "height": 1920,
+      "duration": null
+    },
+    {
+      "path": "assets/citywalk/live-02.mp4",
+      "bytes": 4221217,
+      "sha256": "f90bd2888aae7b44756a7ecae31b39c6a16b1585e8294c13cf047dc5c4f5987b",
+      "width": 1080,
+      "height": 1920,
+      "duration": 3
+    },
+    {
+      "path": "assets/citywalk/photo-02.jpg",
+      "bytes": 566597,
+      "sha256": "a67d1615dc9e6ac5be17871051cd56c69c29970ebed8cd0ccbe71e5b0069abc5",
+      "width": 1080,
+      "height": 1920,
+      "duration": null
+    },
+    {
+      "path": "assets/citywalk/video-01.mp4",
+      "bytes": 16089173,
+      "sha256": "9672a31e4bbebcc992e20db1c0ca233ad5422ec5981664eeafbe59c3ade032d0",
+      "width": 1080,
+      "height": 1920,
+      "duration": 10
+    },
+    {
+      "path": "recap.mp4",
+      "bytes": 19900151,
+      "sha256": "e04def1dba4b422d368fa443f7e39ce7aa8bedc595f122cf5cdc0ea82b50cbf5",
+      "duration": 30,
+      "stagedDemoOnly": true
+    }
+  ],
+  "sourceHashesMatch": true,
+  "privateFolder1Included": false
+}

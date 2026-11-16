@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": [
+    "old three chapters appear first",
+    "all chapters show tags below time",
+    "locations use small pin plus specific place",
+    "card images no longer repeat tags",
+    "portrait cover fills its existing 3:4 card",
+    "home really wraps through the two-second loop",
+    "offscreen first cover pauses",
+    "at most one cover plays after scrolling",
+    "calendar freezes every home loop",
+    "Reduce Motion stops home without a reload",
+    "detail keeps full garden narrative",
+    "home uses half-length Chinese paragraphs",
+    "all teasers preserve a paragraph at about half original length",
+    "failed preview leaves a clickable poster",
+    "failed preview adds no nested retry control",
+    "failed preview does not block detail navigation",
+    "retired model note is retained after save and reload",
+    "new paper craft does not inherit retired notes",
+    "existing sea note and star survive changed display date",
+    "retired model star remains recoverable"
+  ],
+  "manifestSHA256": "0b3ca3a13a34481a25d69a7d1e0b8cabfe38dde6680680b9bd6db0eb8213f16e"
+}

@@ -1,0 +1,34 @@
+{
+  "checkpoint": "APP-ENG-120",
+  "date": "2026-10-23",
+  "sourceCommit": "cc9abf657bd9155c88b774091073e01e162e744f",
+  "previousCommit": "681d2c5b525fb33216132929381beffe8347a1a1",
+  "installedVersion": "1.1 / 1023.40",
+  "bundleIdentifier": "com.nexleap.diaryone.internal",
+  "deviceModel": "iPhone 16 Plus",
+  "installed": true,
+  "launched": true,
+  "versionReadback": true,
+  "processReadback": true,
+  "localArtifactsRoot": "artifacts/APP120/release-1023.40",
+  "privacy": "Media, screenshots, signed packages, raw installation receipts and xcresult remain local and gitignored.",
+  "sourceScope": {"folder": "1", "originalVideos": 20, "generatedStills": 9, "derivedSilentLoops": 9, "packagedFiles": 69, "originalHashesVerifiedAgainstSourceAndApp": true},
+  "demo": {"days": 3, "chapters": 6, "ahas": 3, "bodyItemsPerChapter": 3, "datesAndStoriesAreIllustrative": true},
+  "hashes": {
+    "Nexleap-1.1-1023.40-iPhone.app.zip": "307db42dee431cc246800f5843d820daa1166dee073a1eee86632f41a4835128",
+    "NexleapDemoMedia-folder1-v2.zip": "886bc8e2d62f72c18f018ad7fadd0f7930e0cf1d1a394ef4b0d745838e644836",
+    "installedExecutable": "51e17147bf0caa4354eac2cbcd95d488189ba924f3559e80af781357f36ccfa9",
+    "mediaManifest": "0e62b3cde1f0db57ed459e4a682bccb9a102ea230ad4e1509a824b53587cc82e",
+    "fixtureProvenance": "501554c82f07e017bf663528188527f85f61a2d664a79aff0274eb8820ef73d1",
+    "unchangedProject": "fb49828304491f1d3c1b01500593c731a1df017a4e681ca3f3fb97513e86dcce"
+  },
+  "tests": [
+    {"artifact": "APP120-unit-r2.xcresult", "result": "passed", "testFunctions": 25},
+    {"artifact": "APP120-ui-r1.xcresult", "result": "failed", "issues": "Aha and gallery thumbnail hit surfaces; fixed and rerun in r2."},
+    {"artifact": "APP120-ui-r2.xcresult", "result": "passed", "tests": 9},
+    {"artifact": "APP120-ui-r3.xcresult", "result": "failed", "issues": "Video controls inaccessible; replaced with existing playback controller and rerun in r4."},
+    {"artifact": "APP120-ui-r4.xcresult", "result": "passed", "tests": 2, "assertion": "Actual video position advances beyond 0:00."},
+    {"artifact": "APP120-unit-final.xcresult", "result": "passed", "testFunctions": 19, "note": "Includes 7 repeated APP120 tests and 12 playback tests; not additive independent coverage."}
+  ],
+  "notEstablished": ["Backend or algorithm integration", "Generated stills as Live video", "Daily Recap export", "Third-party publishing success", "Production readiness"]
+}

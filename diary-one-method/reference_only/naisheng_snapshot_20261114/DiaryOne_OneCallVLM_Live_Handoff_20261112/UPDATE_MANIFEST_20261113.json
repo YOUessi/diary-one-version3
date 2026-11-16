@@ -1,0 +1,1529 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-14T08:35:17.4489744Z",
+  "package": "DiaryOne_OneCallVLM_Live_Handoff_20261112",
+  "baseline": "E:\\AI耳机\\_stage\\乃胜_pre_r27_update_20261113\\DiaryOne_OneCallVLM_Live_Handoff_20261112",
+  "source_release": "E:\\AI耳机\\diary-one-version3--4",
+  "policy": {
+    "frontend_reference": "nexleap-1029-main",
+    "frontend_modified": false,
+    "generated_files_excluded": [
+      "CHECKSUMS.sha256",
+      "UPDATE_MANIFEST_20261113.json",
+      "__pycache__",
+      ".pytest_cache",
+      "*.pyc",
+      "runtime data/*.lock"
+    ]
+  },
+  "summary": {
+    "current_files": 724,
+    "baseline_files": 563,
+    "added": 161,
+    "changed": 80,
+    "removed": 0
+  },
+  "verification": [
+    {
+      "suite": "BFF contracts, upload, worker checkpoint, capability, quota",
+      "result": "73 passed"
+    },
+    {
+      "suite": "Dev Lite idempotency, staging publication and recovery",
+      "result": "26 passed, 4 skipped"
+    },
+    {
+      "suite": "Direct VLM, language, visual and capacity",
+      "result": "50 passed"
+    },
+    {
+      "suite": "offline handoff and algorithms-only smoke",
+      "result": "2 passed"
+    },
+    {
+      "suite": "Python compileall",
+      "result": "passed for deliverable sources; generated caches removed"
+    },
+    {
+      "suite": "native_v08 MobileCLIP sidecar materialization",
+      "result": "1 passed"
+    },
+    {
+      "suite": "formal frontend capability inventory coverage",
+      "result": "1 passed"
+    }
+  ],
+  "direct_vlm_specialized_files_preserved": [
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/direct_vlm.py",
+      "sha256": "e5f5da42e32452c59a01ef3e84919b8878dac393ae77c54a70e14ff9c3bf4cd7"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/direct_vlm_compact.py",
+      "sha256": "941ac3491c1bd104331126729fa3dcce826221b85b26ceb53f36da5de59bb6b1"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/direct_vlm_language.py",
+      "sha256": "9214b51e83cd2a82a6055de9aa59182260dbba7d382152eb50c7bd0dfc4dda4d"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/bundle.py",
+      "sha256": "6b21c361fa802aa8ebade8cc37f4ea8f78331217c60ed7c6a77baa89de2650b0"
+    },
+    {
+      "path": "source/apps/mobile/modules/diary-one-vision/ios/ChapterMotionExporter.swift",
+      "sha256": "572960d1584e6433b4988abaa132f50cd7a92ffb66632d8ad1b44dbe2475e592"
+    }
+  ],
+  "added": [
+    {
+      "path": "source/apps/mobile/src/evidence/visualReferences.ts",
+      "size": 4707,
+      "sha256": "2b5816d424ebc9635562a2e024b959c8396c1c348258e87fd83981c64cc4498b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/bulkImportPlan.ts",
+      "size": 1523,
+      "sha256": "72caa14798744909e1af5c8e1b9408b236d0b3e7791169870fe328664ef8fbcc",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/retainQueuedSources.ts",
+      "size": 1670,
+      "sha256": "0c7a83011cf0f677be14e0b283440178e29560a5330fe1dc67beafffed5ed330",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/docs/native-backend-capabilities.json",
+      "size": 8947,
+      "sha256": "3f2e3ddef7ae05b5721c524c376cd4e0b69e235b5e0c62db36568f42c46e0c29",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/app_library_bundle_v01.schema.json",
+      "size": 3240,
+      "sha256": "eb479f29ec829cae63595dbef5fe6c6522aa5d85dd2758a6cb4d6a1d6ff14b64",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/app_library_bundle_v02.schema.json",
+      "size": 4258,
+      "sha256": "2bf249bec61ad054bc1b830ec0f2168a391bbf5336c8aed22afe174cce5ee6b1",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/app_library_bundle_v03.schema.json",
+      "size": 8719,
+      "sha256": "b2b6772a617d21a1f570b7c875203e947e4b0c0720e04b2b9839f4ff9cc7340f",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/canonical_concept_registry_v1.json",
+      "size": 5595,
+      "sha256": "a76343f872a0c9e18d69b9037c4aeb04bd5f14fa24709833406ec9c815436009",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/codex_app_library_bundle_v04.schema.json",
+      "size": 22417,
+      "sha256": "95dc159752d91b04bbb26fe39bc7bc6a9f1e4cbaa91f28794d6822c1d1176bef",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/codex_x02_staged_preview_v04_1_media_v01_input_v04.schema.json",
+      "size": 55962,
+      "sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/codex_x02_staged_preview_v04_1_media_v01.schema.json",
+      "size": 55876,
+      "sha256": "8ac32d76ec0a62170407a377fc46532c0cfc584e747a79178109e0724996d2b8",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/codex_x02_staged_preview_v04_1_storyline_v03.schema.json",
+      "size": 55634,
+      "sha256": "26313706708d07a84d2c1a206623daa1dfed96096953cdc4303ab8817e0d3abb",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/day_eval_case_v01.schema.json",
+      "size": 8842,
+      "sha256": "2f39024a38a87910ff01085e8dd324373a54fa005b1adae61ed1424a63d91d5b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/experiment_bundle_v01.schema.json",
+      "size": 2344,
+      "sha256": "9df172d00ca502ed29c052add5ca79885c78b4edd065a13eaaf54685dbff5b82",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/product_preview_v01.schema.json",
+      "size": 12391,
+      "sha256": "f1db65ec3ff8bce96ee84ebe48dc6af3f6d82f7c7187eafefe8e8d68b5d819a7",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/production_pipeline_v1.outputs.schema.json",
+      "size": 9285,
+      "sha256": "e4a60bd463aa9c8aebe395c0be35f84daa11fc306948e1fa9904c9e61df1ee37",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/production_pipeline_v1.schema.json",
+      "size": 12288,
+      "sha256": "e5dfd2651c84b67dd58da823cb753a02ff48967bb326909d65bebb71fe18a9ab",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/validation_scorecard_v01.schema.json",
+      "size": 2664,
+      "sha256": "80cd78ca7fce902b0344081b5cae7be93bfcf02e86be452a25afeed7dded1a55",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/validation_suite_v01.schema.json",
+      "size": 5426,
+      "sha256": "cd40f09fecf2e788ae85d1139b855d4a1fb5669c3681fe58c9e78e50b3206830",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/x01_diary_preview_v01.schema.json",
+      "size": 15193,
+      "sha256": "87eae3ed667f607ea5dc30e53bffe2d0d173e688a4ab31671a7d26666a049459",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/x02_staged_preview_v01.schema.json",
+      "size": 8303,
+      "sha256": "865fcb2f1766fec5940dbfe7dceef9a85184bb40734180550bc97b26241da6bc",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/x02_staged_preview_v02.schema.json",
+      "size": 8588,
+      "sha256": "d21340d167deb8085292d6a2f4b3c3ce21d43fb853892507787ec8f886cfc1e6",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/x02_staged_preview_v03.schema.json",
+      "size": 9253,
+      "sha256": "1fa81a3047b88431222b1bbb7503d46226b271b03b0805532be9158d24df3703",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/x02_staged_preview_v04_1.schema.json",
+      "size": 40311,
+      "sha256": "e0a774e6fce581c9f3903945852092a7a27094b6b0b70f5c1cb08db132c95776",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/contracts/x02_staged_preview_v04.schema.json",
+      "size": 12462,
+      "sha256": "41c13a97a312318f0882bb411abce21b7c8ce5f89edb38584a250f42a548bb52",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/examples/experiment_bundle_v01/bundle.json",
+      "size": 941,
+      "sha256": "27ea842d2b62a20fc5e3dae9d78e52b4194b02bb419e0a1bc25c64b260f491ac",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/examples/experiment_bundle_v01/media/source_fixture.json",
+      "size": 140,
+      "sha256": "94471f6b3124253b419c997285f64635da91cd7693ed077222fef1c06dc93c0c",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/fixtures/production_v1/ancient_town_reference_day.json",
+      "size": 15016,
+      "sha256": "2e7c08860b1cd71129d63492163f528292b3e42b218cfc9ed0236172b2667773",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/fixtures/validation_v01/semantic_day_suite_v01.json",
+      "size": 270431,
+      "sha256": "706885fb4bd5cf3447ed7eeb9cff7d83787dedc1cc54c4be3d077e4474ead97a",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/handoff_support/run_v1_75_bundle.py",
+      "size": 2513,
+      "sha256": "baee33c525f0bedd556d393e89c32a177fc2a17383f5ce5f114f86993a95cd7e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/handoff_support/verify_handoff.py",
+      "size": 2990,
+      "sha256": "6ac54cba5807d65d0757818742b9e954c795aa75d740cd5ad31046c8b62b0d2a",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/README.md",
+      "size": 4672,
+      "sha256": "6d8ef4b9760e55dd8214f705bb5e0c24e4e7f8895a1abfd89d13590cdf9de4e3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/chapter_examples.py",
+      "size": 6909,
+      "sha256": "32cce8b8d42830e9f23d83ca68203471c75026078f911a61bc05e61e99b9cb7c",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/chapter_organization.py",
+      "size": 14282,
+      "sha256": "42e92fd4027492c2ab6b5a59a96befaf122102ff3d3c4299fd28c7fe92b0c043",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/visual_references.py",
+      "size": 17421,
+      "sha256": "798ae78c4904793068b4939a2936140aec8e0f6e240359eff286dd5a984c964a",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_aha_writer_live_comparison_failed.json",
+      "size": 18313,
+      "sha256": "1f9defd99884d42442e586378e3a83b4ef3e81e45938eacc564c11335d1f9bba",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_aha_writer_real_failures.json",
+      "size": 21652,
+      "sha256": "876598aa0850b36bf14ce91dd11a6cf507bb0899733ae22a2fbfeadb8359699e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_chapter_media_real_members.json",
+      "size": 937,
+      "sha256": "d3e2ae911cf8d59e4397abedc66ebbfbf7c5bbecd3d8e21222231b4710e6c11c",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_subject_codes_real_v1_61.json",
+      "size": 7635,
+      "sha256": "27abea2ae96f0509690f9011871b3c19e563c2c8283bd691c051551922b1fc1b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_v1_48_aha_selection_real.json",
+      "size": 19141,
+      "sha256": "c57691d690dcd4d9e96a617f47901657dc38c9fdf562a72d826ad751ba6cc483",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_v1_48_s04_overlong_real.json",
+      "size": 1600,
+      "sha256": "8093bd6f0150da10d171eca993a5cf466c042cb0011b236adaef5189205dd8f6",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_v1_48_s10_partial_ranking_real.json",
+      "size": 3374,
+      "sha256": "d3ef6030da3e2f0336c93e41629463aa3b0ff92fec3d875283163b4e60f11d19",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_v1_65_recorded_structure.json",
+      "size": 167280,
+      "sha256": "fbb4e17a6ea9a69ceb85683d97c51b5fc042c872391df08699e49393c0cae0ee",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_v1_66_recorded_allocation_scope.json",
+      "size": 72823,
+      "sha256": "61bf39fbb5fa1d74b6c91621df8bf4c560418cde83c50ad6a46ae5694b14bae3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_v1_67_recorded_structure_wire.json",
+      "size": 313964,
+      "sha256": "7266dd4e9a38069a6de1a5bb0dcc54bbb4f9f8485396e5969641a186efb84ba4",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_writer_exit_real.json",
+      "size": 36580,
+      "sha256": "b50626038e9a938b8a95eee113732112b5682c341d22f6d2ae4af12874400d3a",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_writer_model_comparison_v1_39.json",
+      "size": 18268,
+      "sha256": "c36188c4658b283b8b95b6970e3cef9a8173a664310cefcd47a75d158c0e98a7",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_x02_grouping_reference_data.json",
+      "size": 16023,
+      "sha256": "1850ff1a44726e5487995c65d07b126dee65da85855382c411b406b45150fd6c",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_x02_real_run_data_excerpt.json",
+      "size": 1248,
+      "sha256": "33c4884197c077a786fa9605f5d27f51c6738b119da9075dbb9d726b6e883154",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/codex_x02_recorded_storyline_members.json",
+      "size": 8794,
+      "sha256": "559764228344d2788f861f9f48b3527ea382f84c7a5bbccc1cee91c8b18c7f7d",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/product_media_explanation_nagoya_v071.json",
+      "size": 24508,
+      "sha256": "324101399f8b65741fa30a148c8b6faae3cb9c8e838df84548c70782364ccc0f",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/product_missing_focus_with_continuity_r53.json",
+      "size": 6076,
+      "sha256": "dea04e751de378b03e7f8230971a75b65912bc04ba36618fe1b48a993261e783",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/product_r55_title_rejected_valid_body.json",
+      "size": 12878,
+      "sha256": "917999a51c40e9f9b291add90ef8e3f1db08c382945b836f59dad14957fa751d",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/product_r56_title_repair_cross_clip.json",
+      "size": 2689,
+      "sha256": "9f172a97d6979c101302e4cffad45bef1ca108bdde3a385b701485ee0548b1bb",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/product_reason_fallback_zoo_r5.json",
+      "size": 43065,
+      "sha256": "03be18bec33813603549f63abdf7227253a8078b5d054f70898096cf8395fac1",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/product_structure_missing_focus_rural_v071.json",
+      "size": 46980,
+      "sha256": "937440932ad6474c59b04ee4db766778e3e838648a56a5ddf97fc3c58b970156",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/fixtures/product_unavailable_proposal_nagoya_r2.json",
+      "size": 125587,
+      "sha256": "b413abad83273d3236c3b6e66624543d487b897f36fade1c5d5c73358febeca1",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_chapter_example_references.py",
+      "size": 5210,
+      "sha256": "dc064d22c950984c976cca2b31bf73635046d2fee9d8b66a7cd3c58c06b32644",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_chapter_organization.py",
+      "size": 8364,
+      "sha256": "96e55ea655674d36077628262f5774c06996a3dcba8f53b7659bf13556b29c7b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_product_highlight_rebinding.py",
+      "size": 5933,
+      "sha256": "65a9816ea9ddb9f3a66401e58fa8c4e7109b495cebf11d61db8ffe86af7217cc",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_product_reference_capacity.py",
+      "size": 3089,
+      "sha256": "b4d97bce01c5e2d037f1e874c49c2c3f37b54b218f8996620393e7bf6cf1e483",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_reference_library_assets.py",
+      "size": 1343,
+      "sha256": "c3378a0db54e4dd45355a7a7fc1eaa4f687906feec1df394b19d89bfe55174d0",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_reference_source_import.py",
+      "size": 2917,
+      "sha256": "bc22da3398332cce5ef0646b98532b0e09227eeb2c878e0a9481af1425ac185d",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_server_capacity_gate.py",
+      "size": 1773,
+      "sha256": "ee4f25e144eb77550c5b3aeeba1960a23f81b1df5bae6e0e0cd1c8501192da4f",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_visual_references.py",
+      "size": 15794,
+      "sha256": "1bf1d36532da07198d0b5d03811bb1e0bbc586f657b6c6727ef736a2685c0fb2",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/.dockerignore",
+      "size": 71,
+      "sha256": "dc224bc54fb3a2934c38e721b4145c04bd0415d22c02bba6b50ef6d370be10c4",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/.env.example",
+      "size": 2131,
+      "sha256": "13404243bd4fe0e98fd91c3665c082eaeeac728130978697f4432f61079592ea",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/.gitignore",
+      "size": 59,
+      "sha256": "b88a6e7a32d6efc572a5bae104a738e49deeda7e426b9320978359eb974d4d50",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/dev_lite/account_lifecycle.py",
+      "size": 2368,
+      "sha256": "1801d184a7868db23f31a3dd82bd5bcf4853b6638ad239b29772868f3b6ef740",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/docker-compose.quality.yml",
+      "size": 716,
+      "sha256": "bba690001c55ada15dff10c749503ce76c2a48202585cf25be74ac5b04422c4d",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/Dockerfile.minio",
+      "size": 286,
+      "sha256": "8220d4750ceed65df61914c9bf41774a49dffcc56921481910c06a402ec4dce4",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/docs/DEPLOY.md",
+      "size": 1837,
+      "sha256": "7ea77a1cd25d36f2160c4b9b6d9e429e79b5a3852a396ad8246e90ca0de85172",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/docs/EXPO_GO_DEV_LITE.md",
+      "size": 2907,
+      "sha256": "4d25c180ea7e55621c3bece4096a270f970872aadb0db4b07e4a8cb546fe431e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/scripts/verify_illustration.py",
+      "size": 2301,
+      "sha256": "ddea0f1cf6378a9e5df5660524bf7ae6541cbaf22bab60c125ff8eca657903c4",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/scripts/verify_native_recap_local.py",
+      "size": 3338,
+      "sha256": "df3f15254e88c278eb83e39f0463f564b92eeb4844177eaeeb8e351d3181cf02",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/algorithm_contract.py",
+      "size": 1644,
+      "sha256": "406dc71a9f3474ea514922664a2e344d8161c2b946130fa6ac30ea32bd70540e",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/shared/algorithm_transport.py",
+      "size": 3032,
+      "sha256": "1cbd2aab5b12d7ac9ebf4b385d1b36cfd82f9a053d827ca4f17c363a69015569",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/database_admission.py",
+      "size": 6194,
+      "sha256": "f92190029d576d02f50eef44c4ab5817e96b74caf2c6ee966150854c89dce3c6",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/database_maintenance.py",
+      "size": 2973,
+      "sha256": "c5344f1d46d1874d69fa15c1c97c6ddf73885d8b57c7e2ee6b2f3e59137c1edf",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/database_otp.py",
+      "size": 14570,
+      "sha256": "35add141d6dcce23fc1928127f007b6589bcdcb452e22e2a91bcfbf668d3c313",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/database_quota.py",
+      "size": 1635,
+      "sha256": "f84da6ed26db2deaccbfbb01c8d67842f18f37422c9bd16acc7b83ee05053d79",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/database_sessions.py",
+      "size": 7817,
+      "sha256": "0be252a732266acdef46936e2b8a866d0b62660ef07b64078bdea676d08fb1ca",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/http_security.py",
+      "size": 1362,
+      "sha256": "08779413d18ab653defbd3c0cb16639288135806c816ab8898947d522bbaadce",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/illustration_provider.py",
+      "size": 7462,
+      "sha256": "bff40fc4e6adfa4c1a1893de25f7af8198cbb9e92b634855b97e7c33bcb19647",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/integration_inventory.py",
+      "size": 2695,
+      "sha256": "625aa35ad97b37053194a67e4ab4ffb31273206f8db8e9079a9e1e1fef80e536",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/job_visibility.py",
+      "size": 935,
+      "sha256": "119883c1b34fbf976c68e43c95be83b0405ed53673349f94607ff8765fd31520",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/native_algorithm_contract.py",
+      "size": 728,
+      "sha256": "10070e47331126d988f85a9d4c893820bfd7f5878862634d9afd806f38e7ee34",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/outbound_response.py",
+      "size": 1446,
+      "sha256": "64d855891166dd83145860d33deec7500b37f3b409969b29f2a748f5b0144b83",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/recap_audio.py",
+      "size": 3574,
+      "sha256": "5497c58683fc6ab7c62efeb0935aa8401d13a990d9e463a9219ff67417a31a50",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/result_size.py",
+      "size": 1430,
+      "sha256": "64808736e17efa95e4a676226cf1fc4f8de20dacc2b099eb120eef478d63d688",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/runtime_config.py",
+      "size": 2496,
+      "sha256": "00f069d73b584698cde722e28f30e2973f7fe63c1bbdab707072b592dd53cae9",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/schema_migrations.py",
+      "size": 2981,
+      "sha256": "62f0e43325b4f3708e558bd0e59dc5a5f44f1bde0a24b98c23932952d27d67c0",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/share_inputs.py",
+      "size": 1497,
+      "sha256": "d891ec865342c1f2790fee69252262671798edc2fdebe8099f1f41131dea954b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/state_lock.py",
+      "size": 1328,
+      "sha256": "afc6647740735adb95994eda8083714ed7e349205cf49a5a983ba9e7e5979b12",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/upload_capacity.py",
+      "size": 1362,
+      "sha256": "831a97290d770d7881e1a7e38bd60b75460f3ab349202d1310b4823f52e3bf85",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/shared/upload_limit.py",
+      "size": 1849,
+      "sha256": "db8edcf6dc628404051cbc3185f02276df66b9864ad7312dd7c8a6ad655e3873",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/upload_validation.py",
+      "size": 7135,
+      "sha256": "6ad9806b1d0c51f47e8efc57ab0e9ed83340ac0c250a94092fc69f4316154678",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/shared/visual_features.py",
+      "size": 3383,
+      "sha256": "227fc0b13170e571b50ce0bfa04d495f773387f61fc2c8eba2f491e4d0355495",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/worker_health.py",
+      "size": 2808,
+      "sha256": "5e6307dfa704b168d31622a7613cd3d81cbf2211cf89268facd06d4381a1302e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/algorithm_transport_fakes.py",
+      "size": 1212,
+      "sha256": "1f1557a2dbc56142c61582fa76d4498db38fdae6b25abcbfdc129b95d8a498fa",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/index.json",
+      "size": 1596,
+      "sha256": "ab9396e4db394c8639b60d39adeb732a9a36e10da97a508a2d9c77efe241d09e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/nagoya_r52-manifest.json",
+      "size": 9439,
+      "sha256": "b68293288c0124d065b10045e7724de2a9d11fcba0147ba63e7f419f1ff50752",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/nagoya_r52-result.json",
+      "size": 44724,
+      "sha256": "91cb49ff1e4398d943d28dd4c9c9eff19d47bcda822ab1f19147a3c09b0ca61b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/photo_v07-manifest.json",
+      "size": 1588,
+      "sha256": "d7a7f33ef8a7d6a4759aa5d4a390db9ba1a2145977c423cfd4e27346ceda5b36",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/photo_v07-result.json",
+      "size": 11265,
+      "sha256": "9f376f18d1d7a2fbac6598f198d3b9c1003be5c1a06d4329c7d3e34014be92cf",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/rural_r55-manifest.json",
+      "size": 9108,
+      "sha256": "ec8109a1a3736a7369e4ec65cbb265439f43194ad99172fa5e942cd64266488e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/rural_r55-result.json",
+      "size": 34959,
+      "sha256": "4e1addfa39a3837f4209f1a380f24d4063d0a53b0b2ae143e50d21d7a7512141",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/zoo_r52-manifest.json",
+      "size": 9731,
+      "sha256": "07bf0fb91c0e762f55575e343db8c50c0f26b2f0990fe744da697334607c00b6",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/product_contract/zoo_r52-result.json",
+      "size": 60642,
+      "sha256": "9c7bdfa61e6a09a1a7defb0f6ef10a6a1611f3397bd0785ce09e5e2597bff3a8",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/fixtures/synthetic_qwen38_result.json",
+      "size": 26086,
+      "sha256": "ff2b17b9e480642f10608aea03e7c261ecc1715373a855a453129c95e9e89154",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_account_deletion_receipt.py",
+      "size": 4308,
+      "sha256": "5174eb2a801ab689dedb791d72be5a59d6a3e8fa407cbcee09cfb36d521c954d",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_algorithm_contract_mode.py",
+      "size": 884,
+      "sha256": "227f0177607430ed395e3def8d29ca4150520471c89050ebd5e995ce96159f6c",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/tests/test_algorithm_transport_boundary.py",
+      "size": 6093,
+      "sha256": "d3a929d4befd31f1fc8c1b684ba1c412d44db9c5fe979a075172276b2a5bee16",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_atomic_state_writes.py",
+      "size": 1406,
+      "sha256": "918f624ba40477450f464d8648973fc030302616bfffd134c825bee1f8eb2d34",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_auth_input_boundaries.py",
+      "size": 3627,
+      "sha256": "aa705046a26d6d749a4dc58ada7e251bc786bbaae67ff5f9e7d53adad2c5931d",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_backend_hardening.py",
+      "size": 20192,
+      "sha256": "6ef061a2ea858c7e521b8e6c74728d8cc16395bf1e8b071deb6b30404c906c3b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_account_deletion.py",
+      "size": 4234,
+      "sha256": "b647eb0e0765e1c2431af1c387d74764773b18d3c4974f98ab79123f52e4bf92",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_admission.py",
+      "size": 4945,
+      "sha256": "f90a01fa59ba127488696bfd3fa81589ab9c0684f0ca8f5ef706e9c6974d3b5e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_maintenance.py",
+      "size": 3636,
+      "sha256": "c3ba927853957cfe4003014c884d0750a9f5c87811b68acabb8e1b376220a671",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_oauth_admission.py",
+      "size": 4107,
+      "sha256": "753abedbb98f3d6b651aca61ddb2a52e867143852242ba110489057362acda94",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_otp.py",
+      "size": 7539,
+      "sha256": "3542f5ae17d6acb98dca86f74e2a23b06e04a1edda669569799c68610df2cdbc",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_quota.py",
+      "size": 4886,
+      "sha256": "7bfba4fe766891929e7adbec27b3762473c28901fed7aa592b89418126bef28b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_render_admission.py",
+      "size": 4694,
+      "sha256": "e7cc5d9ea4949c86a9b3f852c680b7850a603423b8220dd3dca559284869676e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_semantic_admission.py",
+      "size": 3428,
+      "sha256": "dc55eadbef895ef6f6075350f384adcbe5e79f3572aa4a63d84d050029ad75f4",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_database_sessions.py",
+      "size": 5202,
+      "sha256": "1e6842543637a625a01f66b6f24298bb5bbce71de9b38ed6cff5a8b59a40bc03",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_dev_lite_native_parity.py",
+      "size": 13294,
+      "sha256": "51e2ea1bdec3357f55e45cee38a178634aabce419ab5163eba09d1340dbb76ab",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_expanded_upload_capacity.py",
+      "size": 11784,
+      "sha256": "ba0190bf17c3f5c468864eabb94a7b26b6321fcedccd002ae17ee36798a9244b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_formal_frontend_alignment.py",
+      "size": 4070,
+      "sha256": "40e09b258f9512f9ebc67113a3b9ef9be6dc351f5362ee0522111be3ebd794ad",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_http_commercial_boundary.py",
+      "size": 3233,
+      "sha256": "16619c52c39f238c5519d69d9fadefd55462dced4abe554c1103a95d31a2f5d0",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_illustration_provider.py",
+      "size": 3399,
+      "sha256": "27e16630ac38a195cfcfdaf956adf4991d11ca1b1759d9dd20a7d77b4fb857d9",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_job_result_boundary.py",
+      "size": 2404,
+      "sha256": "23c000840ece4445c4f8b03ec09269621c1cf8deba17517f41b7aa69cd14737c",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_algorithm_compatibility.py",
+      "size": 5034,
+      "sha256": "2f88cb5fa4977c7fab4abf269eccd33a54741a04b271111b4409195492dfb3a3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_apple_authorization.py",
+      "size": 3310,
+      "sha256": "f6a71f956fb56e9a5927bbb7545af1e384b7bafc169b20cca935aabd2dde8b6f",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_capability_coverage.py",
+      "size": 403,
+      "sha256": "ae48b9207f3bf1bf6e191dd9260986ea2e29eea3417f1ea0e8e86a5f876bafa0",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_feature_admission.py",
+      "size": 3721,
+      "sha256": "95a94c0879eabeb0c76742012dcede9ddb34f47f1d11b3d5e27a4aa5210d804b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_semantic_alignment.py",
+      "size": 4918,
+      "sha256": "550b7064a837d52fed6385af6f54a8889c0a1fe289d2363482ef77d8bc901fd9",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_sessions.py",
+      "size": 2141,
+      "sha256": "cdab5239b42c752ee044ab8d0e76f87c8e1523c4cc3ba05030cedb76f099918a",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_share_alignment.py",
+      "size": 3995,
+      "sha256": "403f9cb5b5dae67abf1e91f4fd1d2b3b4ae2396ea9fb1e84673dc499fd21c1b7",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_upload_contract.py",
+      "size": 5090,
+      "sha256": "d00ceff6a29f21f4d61cac3b308473324e66ef52a3a9a157ff46f2662caf14e9",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_native_worker_publication.py",
+      "size": 3671,
+      "sha256": "8fac33110616ae6b8244953fcbc9ee2cceb7221ee649380836de153475732af6",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_otp_delivery_ownership.py",
+      "size": 3750,
+      "sha256": "6e4e766fb1f4bb23b81fd2febb25b4a0a34057a0eaf6aeb753a92bdaf274eab2",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_outbound_provider_boundary.py",
+      "size": 7307,
+      "sha256": "2d05f7ee804c4bb0b20c098503af2c915a8c984dcc08c042133da39008f0bc7c",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_production_runtime_gate.py",
+      "size": 3092,
+      "sha256": "2d92c1595bc20c96692bd38e8244db20dc0122040ea05ae1f00a5adec1632f7a",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_queue_deadlines.py",
+      "size": 3950,
+      "sha256": "197a433f24564d38125c3c27664a6f45666c8fc2b171404208d6d7a92e333797",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_recap_audio.py",
+      "size": 3229,
+      "sha256": "a7ada47f7a9b4f348194bf22b2a3c4724878ede3b606f82af42e31a32550ddd1",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_recap_resource_boundary.py",
+      "size": 4877,
+      "sha256": "157846d6328109d9f5f1504f793c5896fe0ecb5d8502dbc9943eb8ef929ae17f",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_schema_migrations.py",
+      "size": 4366,
+      "sha256": "0188d2d7848f67098392796f26be85f972bd34020f2e33c7da0d30ad66652f0f",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_semantic_resource_boundary.py",
+      "size": 5797,
+      "sha256": "969b011fd9699cde7fd8ca277618a6ba369a1481878493c739762219f9f8c4bf",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_session_persistence_security.py",
+      "size": 3090,
+      "sha256": "cdc199f4f5f196f059ff21f6ca516f8fd2e6462454a165e8b343223a67afb8a2",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_share_resource_boundary.py",
+      "size": 5034,
+      "sha256": "cd800ab315b1f157fc749fc18bb1df55f5aae08d4a9d3462d307a5e0a4691dcf",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_storage_download_limits.py",
+      "size": 5481,
+      "sha256": "f99ce8e1c19dd50b5d4c77a4fd013eb966aa40aa8bd6e3c8573823777b512c2b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_storage_transport_deadlines.py",
+      "size": 2198,
+      "sha256": "bca63d10875c00f8d49c0a9fb024f910d249d78c310535fa6172ea8dc0d14227",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_submission_compensation.py",
+      "size": 7308,
+      "sha256": "dcc8019d8ecf53ec56496471663ac7214209f4236c43e43d2fe1e42950bacdec",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_submission_resource_boundary.py",
+      "size": 2578,
+      "sha256": "f3924fa247c122e70f1a2176738ad746d7b75a8b29bec2be43a57763bd93c065",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_upload_event_loop.py",
+      "size": 1695,
+      "sha256": "cb43ab4d1361501dd08122a7983e76f12c8e50775f25ab681564e4729eb8f7e3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_v08_theme_contract.py",
+      "size": 8679,
+      "sha256": "3043775c40e8ba988dc7221983429274e3c42439f5cf46ab059843d44ddac3ed",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_visual_features.py",
+      "size": 5311,
+      "sha256": "8e3e48b386cd48b143cf98c0d44309aea868e30b95f5aa861b6dbf8ede21d9bb",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_worker_execution_recovery.py",
+      "size": 5084,
+      "sha256": "3703450c87155048f1e03c5b4571133e61f2717dabeb8600d44fd5bc1068e44f",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_worker_health.py",
+      "size": 4726,
+      "sha256": "c872576f8ae335b0aa20c4e4eecdbca9405209e1e38eb68755b9dd959eacb646",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_worker_result_checkpoint.py",
+      "size": 4934,
+      "sha256": "c11985ff8d4aff51d29f3a31e2dabfd1092c3a1f57d7a3c40b668a2866cb2544",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/worker/result_checkpoint.py",
+      "size": 1687,
+      "sha256": "096f5e935c9e9db92bd4246d6d5984abed810844df1d250fbad6cc89a3455e9c",
+      "source": "diary-one-version3--4"
+    }
+  ],
+  "changed": [
+    {
+      "path": "API_CONTRACT.md",
+      "size": 4356,
+      "sha256": "e164f373ae2eb2a98928f5368afa15ae72533764ce79fcdfce48699c753dbe33",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "INTEGRATION_GUIDE.md",
+      "size": 4581,
+      "sha256": "fddeac55e03ba5e286a9afdf3dcf2468161639c8a09c6a6a55930cc94e262d6c",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "README.md",
+      "size": 4170,
+      "sha256": "d96bae72fddf740fb845c70ead508e940f8f2da724309e0db327586608694efa",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/apps/mobile/modules/diary-one-vision/ios/DiaryOneVisionModule.swift",
+      "size": 5079,
+      "sha256": "d6588d132c5981fc787ee6463c8715cc801aaf40756f699650abbc2020f77467",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/backend/productionCloudService.ts",
+      "size": 8736,
+      "sha256": "13c17ac2eca37d3719c799cad82d5b034476b0ce7b2c26ece421fd534b952999",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/cloud/researchClient.ts",
+      "size": 4142,
+      "sha256": "ae091121f788cfca47a79a12ad093199cf4724ed047e19e1e4fcbe6cc3ff9719",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/cloud/rnFormData.ts",
+      "size": 3693,
+      "sha256": "1350516fde67391f13aa9424efcb9f25ba66c35526e625db0c3ca4e3e59e9c7a",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/cloud/validatePreviewResult.ts",
+      "size": 4431,
+      "sha256": "5a14d2c1bbde42842b77f79a115647775f3b0ce700fea24eba587d3e73388df8",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/cloud/validateResultBinding.ts",
+      "size": 20417,
+      "sha256": "feb87d9403c04f9899c1c3b0b4aa36940e2e0a9c4813d3d0ffa9ba7269da974d",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/evidence/runSemanticVideoEvidence.ts",
+      "size": 8311,
+      "sha256": "3d1840a7e44a8b7962d59358fa21012d3d1a484d953f9a9628244aa5ce9f6ba8",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/attachChapterMedia.ts",
+      "size": 11764,
+      "sha256": "571642e389014f8a40ee190a86d9353d586172c1254b6821f3abc0244ecefcb4",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/buildAppLibraryBundle.ts",
+      "size": 9411,
+      "sha256": "1dda74be9299a70269ebfcd0b4ac710785a9aa82eecbc2db74f8b232e853337b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/bundleTypes.ts",
+      "size": 1117,
+      "sha256": "39bdb0f1442620c8b87039238aad5e47e42813e0b129ebe8f96878d8321cfe42",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/launchEvidenceImport.ts",
+      "size": 10685,
+      "sha256": "b9362b2d885773e1f9beb441f0984da37b9aa4551f2f33d3aacf21fe5340bd95",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/localMediaPaths.ts",
+      "size": 4032,
+      "sha256": "f4e187a39d5575c2441cb4fb5f0639784e45383338c033e7977f8b810bf5f254",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/pipelineActive.ts",
+      "size": 717,
+      "sha256": "a833c5f7485d55a6127f2ea72b05684e73d4c986a4e6d2796a4514ee5f301c13",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/runPipeline.ts",
+      "size": 29972,
+      "sha256": "2b8d1fbbeb846a05f22810439a9d2831eb72180097c1affb8567bec8b42fc5a0",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/types.ts",
+      "size": 2202,
+      "sha256": "2c085e5f76a2a4287c2c8fb5a53dae5919abaedf8825d4bb5d9741977b7427b6",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/apps/mobile/src/pipeline/validatePickedMedia.ts",
+      "size": 2409,
+      "sha256": "0714abc6dea0e24b6adb9784be9c16d25c8cf1cd085b20deb4bdf66b84c1c6e1",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/pyproject.toml",
+      "size": 815,
+      "sha256": "3eb8165b507a72de0ad88f2184ae9ff1559ec31d0550b34e4f090ed48d209c65",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/direct_vlm.py",
+      "size": 29988,
+      "sha256": "e5f5da42e32452c59a01ef3e84919b8878dac393ae77c54a70e14ff9c3bf4cd7",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/final_copy_evidence.py",
+      "size": 9547,
+      "sha256": "d264d1ed5cd2448ebdfc166850ceb7e5ca8544cbf6b3a57daf55bc2f1fe35239",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/frame_observation.py",
+      "size": 15595,
+      "sha256": "f44bd8a579d5b326b876b1f7e9af0a37c79462a254a3860c2cccbd61d514f951",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/narrative_focus.py",
+      "size": 5736,
+      "sha256": "de8c1d36227938bf856d5e0934ee89b3b4cb924555427372cdcb32290c43ba95",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/product_editor.py",
+      "size": 236961,
+      "sha256": "194c588bffe410d6897fc68a1ec816e4de5aa9cd8d5d063cdcba7db120d21ed5",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/product_evidence.py",
+      "size": 44163,
+      "sha256": "0bcad34b3bdbb48eb21072f6794b90c0d4807685b9364a6d055b3627342656b7",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/src/diary_one_ci/x01_server.py",
+      "size": 59774,
+      "sha256": "e8b9003724e3c7c58763ad1e04c13c8064458ae02c99b7ae82a2ce8d4f0406f4",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_direct_vlm_compact.py",
+      "size": 10351,
+      "sha256": "70ba5f45a81c3b6d53585ab3bd77913e4175307d6616a03e8751983eb221de19",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_direct_vlm_visual_rubric.py",
+      "size": 2466,
+      "sha256": "794a1803d6da16e1b88047b9a5bb998acf27c1d31055345a7c28257fcf2b02e1",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/algorithm/algorithm/tests/test_direct_vlm.py",
+      "size": 5599,
+      "sha256": "d95745907ba307e23235f69f052f272b818d59136d089b0c1ad2b945034fd1a1",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/bff/auth.py",
+      "size": 619,
+      "sha256": "a54d90a789cd4d9e1597c5041e4cffef0809b2a09eb569ab76fbf3c9155f4f01",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/main.py",
+      "size": 2410,
+      "sha256": "fb9546ab3ed584af3824f19d4cb1f3d12bba127e1451450be644381e6b7374f2",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/routes/account.py",
+      "size": 6641,
+      "sha256": "d38a2de48c6bc61ed9500bc294b43ef8dcbab8e6cc11dc7c5f20963a41c04e16",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/routes/auth_otp.py",
+      "size": 4295,
+      "sha256": "0c0f600f8f899c56e0565f029d5c8a016eb25a999bc98895abd1cbb99d3086f3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/routes/day_revisions.py",
+      "size": 13421,
+      "sha256": "b09645afc46d913de5310254be6e10b34745e03fbb7af3f755270da8a2743f80",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/routes/evidence.py",
+      "size": 1043,
+      "sha256": "1a36316ad7b5cdd9a85da4bfa3b9cb9b392bde720928d3f5cc77d40a8cb01e91",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/routes/health.py",
+      "size": 4455,
+      "sha256": "6ab26523a99d1c9a97c041c4eb07b33a05e34d68148709b64e430e0ecd6b2acd",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/bff/routes/jobs.py",
+      "size": 2591,
+      "sha256": "0eb889bbc6ec03933e6f9ce18abc375fd496af0634055e503ede557f85ae6dbc",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/routes/share_compose.py",
+      "size": 7189,
+      "sha256": "17c8b7eac646daad256e6446491cca347aabb1644a397b9a5f1f37b93ed12821",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/bff/routes/share_recap.py",
+      "size": 8391,
+      "sha256": "650e3423fbf19e68ced2179c9c40040b3b9ae59c6920827c2f59d1f2c1e154c3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/dev_lite/app.py",
+      "size": 36883,
+      "sha256": "685017f95313ffecf48f0f63e5baea00e62b13c573c1ab2f112e8f83f8343c36",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/dev_lite/job_store.py",
+      "size": 4061,
+      "sha256": "b2e17e78421d80a3ac286f9d068c09e5d14df4f961d42d1e00c94b353b45cd19",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/dev_lite/semantic_routes.py",
+      "size": 9797,
+      "sha256": "9eb8cd34c7fcd73f1a6d25e9f2b2a310411c3278dc6d778654fe17b96d069651",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/dev_lite/share_compose.py",
+      "size": 1282,
+      "sha256": "24bf88bd9cc19056b105bcc6f96b2e282920a9828f0dd2ba1a75e6456cce2c90",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/dev_lite/share_recap.py",
+      "size": 3336,
+      "sha256": "94a8ebc5596ce2d11532afaf3b6d1c341bc92717c48197d592712149a1562b04",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/docker-compose.yml",
+      "size": 4657,
+      "sha256": "f0e58a574281ef10d4ef46931ae8afda89da4add8692f4c8f92be00768dd76e3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/README.md",
+      "size": 3671,
+      "sha256": "e0c03f27831636b478240488be2dc6b60d44a71b1461ac33b932974300ecc330",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/scripts/start-dev-lite-background.ps1",
+      "size": 7134,
+      "sha256": "ff0c68c2f660353e29df764f5f8688454c1cfcf7c30d2b5725f137d2608d5c81",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/scripts/start-dev-lite.ps1",
+      "size": 9292,
+      "sha256": "79cc07cc3cc1fc2b4e6f61033a7e51d324e2d765337815838197f035f6bd5897",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/api_auth.py",
+      "size": 1226,
+      "sha256": "e78e7be50a5f2b5c56b6a1f08977a1db8ca58829c798c5b9f7e6eca8e3bcc8bb",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/atomic_file.py",
+      "size": 1143,
+      "sha256": "0d94ec1194eb671bf811528254527e851fc159a772138ffc996188e2752ba245",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/config.py",
+      "size": 2039,
+      "sha256": "937a9580fd31e249d8715201c2dfa18425a8d97ad8a09763eeb1c90cfa51b9ed",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/shared/contracts/x02_product_preview_v01.schema.json",
+      "size": 12391,
+      "sha256": "f1db65ec3ff8bce96ee84ebe48dc6af3f6d82f7c7187eafefe8e8d68b5d819a7",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/db.py",
+      "size": 1435,
+      "sha256": "55f7382232a4b5a5a94b09d8d2e68da2f1b06bfff9bb924d2552f33f7730276e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/form_fields.py",
+      "size": 615,
+      "sha256": "c9b21568e2ff148afd612669062391222f0e5856c7beb3f578698b77a501245e",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/job_contract.py",
+      "size": 8875,
+      "sha256": "7a86765b55fd14abb7731c1a42749b5baf9d9beeabc4b033b9017ee2f256f1e8",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/models.py",
+      "size": 5798,
+      "sha256": "87eed0c952670252f2fc67a51272386dbc3879d6672b845bf0da4613c3422c7b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/oauth.py",
+      "size": 7694,
+      "sha256": "5ed36ae1b7a4cea5aceeb177e0cc4a02f4d23cde960c2e36db0003dfacdb0fd9",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/otp.py",
+      "size": 13172,
+      "sha256": "0e8afdb8331985ecd55fe820ef82d65a63ddbe2d6f91d8d18ad13056292cb6a2",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/queue.py",
+      "size": 1255,
+      "sha256": "51e79e78b3d21df63890ee7af19880519bc61e89e64a318bb343a56c8ccc1755",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/quota.py",
+      "size": 11068,
+      "sha256": "21f999a45e9aaf6e8bd7acd6eba7feaba837fdce85bae468ebb6ab35a40926ab",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/shared/recap_render.py",
+      "size": 5761,
+      "sha256": "7cb8e3aafb428399f75d6bcea25fc7254a1fc664f56f481dd52e56590a5fa592",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/result_admit.py",
+      "size": 5909,
+      "sha256": "d33dcec55a404765b35f10f5172867c0dd7ea0c514481f1490ee88d40b287a4e",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/shared/result_contract.py",
+      "size": 27822,
+      "sha256": "74c1aba24ff4a6173f27320f43af1488bcd9c55680635ab57e382e0ec39bf606",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/sessions.py",
+      "size": 6970,
+      "sha256": "6657bfc08983774239d13976b7b8d40e72b80324b85554284f349baa154bbde9",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/share_compose.py",
+      "size": 5274,
+      "sha256": "1d81976e7cf5422c42d8eea5d806d65d50217b02031a462f4b8df58a382f11f8",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/shared/storage.py",
+      "size": 4999,
+      "sha256": "8cad12b6cf6c83821ba12b233706d6a2008d155d8cb72a5113eabef8278678cd",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_api_auth.py",
+      "size": 1142,
+      "sha256": "1bc37893f8ca4454379ed78603ef15a7ae7246019d0feb0c31763d88a0c9d4ef",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_direct_vlm_contract.py",
+      "size": 9389,
+      "sha256": "f1b200f5d70bf5517d100394793d45785d203ce75fb31e5ff19fcc0dfca3ea37",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/tests/test_otp_session_shape.py",
+      "size": 1435,
+      "sha256": "c41065284dc1c4864f3b82657b424d675b5e83832c433154f77d60b766bc17ee",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_product_result_contract.py",
+      "size": 4202,
+      "sha256": "338d587cfb54fa798fe61ad913887167e41ada6a651b229871d776a6b1a19f81",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_quota.py",
+      "size": 2666,
+      "sha256": "45251fd5a9b7819190d549df21d9959243a69532b126c8a428e6fa29d388e8ce",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_refactor_safety.py",
+      "size": 11312,
+      "sha256": "01b7db724017973b1c224930395e0c0477a54a093b431710348f4bf565ef9f86",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_result_admit.py",
+      "size": 3176,
+      "sha256": "03b646d6a2b470fd34d1fd1741143064706e48aaab94a697a75a59adb060e7b3",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_result_contract.py",
+      "size": 3080,
+      "sha256": "42450d8793cf3ff4d0a1c9ba0c78580a3fc822bc8efee9139bfd00c680f47cc1",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/tests/test_share_recap.py",
+      "size": 11337,
+      "sha256": "2a49a19df6bb630647bedfa11b64dd0ea108cef4aa1648fedd05990863ecf54c",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/worker/main.py",
+      "size": 2963,
+      "sha256": "d913af8166b0cb75bd3d03baaa86b99aef20ec1c820f2cc295b6211a3490fd9b",
+      "source": "diary-one-version3--4"
+    },
+    {
+      "path": "source/services/bff/worker/processor.py",
+      "size": 8321,
+      "sha256": "3b27c30878739ffc4d30cebeaedcf5a8061402b5aaa004aed9f2333f570371d4",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "source/services/bff/worker/x02_proxy.py",
+      "size": 4946,
+      "sha256": "d196fc93bc274bc20606ac611f16cfe5645c0b23e5d762d925ebc0e0d990bce3",
+      "source": "onecall-specialized-merge"
+    },
+    {
+      "path": "TESTING_AND_LIMITATIONS.md",
+      "size": 1944,
+      "sha256": "71c9c0a50554e1dd8671e98ed4a0b9519c5e40083874fcc039966cb699feca41",
+      "source": "onecall-specialized-merge"
+    }
+  ],
+  "removed": []
+}

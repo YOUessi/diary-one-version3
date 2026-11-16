@@ -1,0 +1,8 @@
+# Sealed fixtures include exact hashes, raw numeric tokens and significant EOF bytes.
+*.json -text
+*.multipart -text
+*_content_type.txt -text
+# These sealed originals intentionally end in a blank line. The SHA gate, not
+# a whitespace cleanup, is authoritative; other code whitespace checks remain.
+V02ServiceInfo_*.json whitespace=-blank-at-eof
+BE005_profile.json whitespace=-blank-at-eof

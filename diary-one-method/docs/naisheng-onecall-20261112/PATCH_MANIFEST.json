@@ -1,0 +1,30 @@
+{
+  "services/algorithm/algorithm/src/diary_one_ci/direct_vlm.py": {
+    "origin": "06d08b447182e1ae921a9fe009a4ae1bfa80bf81a1b5caa947a74e489ae17f51",
+    "final": "e5bed36fc0090b21af035e9002ef5821084e17a1328176c8e89912fd8de78e67"
+  },
+  "services/algorithm/algorithm/src/diary_one_ci/direct_vlm_compact.py": {
+    "origin": "aa7656141a8d1dd61b14a7d87eea19c3f7bee8b34f20fb8782917c02c052a590",
+    "final": "941ac3491c1bd104331126729fa3dcce826221b85b26ceb53f36da5de59bb6b1"
+  },
+  "services/bff/shared/direct_result_contract.py": {
+    "origin": "d519bd072a00e00a2bf9771cbb70b3dd6eece221439afb1cac0624dbd1ca3159",
+    "final": "bd517a0647a76bd124634a5e21dc768bc653e37517e2bf0506508daae9522230"
+  },
+  "apps/mobile/src/cloud/validateDirectVlmResult.ts": {
+    "origin": "c5739f3dcbe85a46c00b906a0ed59e6c45ca9be9f5cb5d0d1a6ca9daa2ea9386",
+    "final": "9ec203c53aa3cf83a71c81d657fe7c18d144072fcb4f6d2172fbacf45fa9f162"
+  },
+  "services/bff/shared/contracts/direct_vlm_chapter_v01.schema.json": {
+    "origin": "2317cb5f00b24e46b9fd2c5f44c1e0f4770c4c8c21bd727521af93dfa9a98756",
+    "final": "87fa017028818199c76843cc7dbe81a05716e639b2f95433bec23d814cd1906c"
+  },
+  "apps/mobile/src/config/algorithmLock.ts": {
+    "origin": "339befd4911a40970dcff24bf9e0bf42c6b9dc48afafd959af9dac7358e71b8e",
+    "final": "5b23233c6907c28f49bbe5b024104466dc9e1b544ad667dd079a18b1bb9fc505"
+  },
+  "apps/mobile/src/pipeline/buildLiveChapterCovers.ts": {
+    "origin": "e02998f2138ef7bbec4b796512be0f11a203e8e04ca45b4ff3df2af7453ad820",
+    "final": "a323a08f7e44ef87ee25970b56dc10cdc1baf1f844081986fe06304b6ed67a32"
+  }
+}

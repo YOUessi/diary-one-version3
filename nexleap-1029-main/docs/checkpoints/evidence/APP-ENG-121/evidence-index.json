@@ -1,0 +1,54 @@
+{
+  "checkpoint": "APP121 / UI-DEV-041",
+  "date": "2026-10-24",
+  "build": "1.1 / 1023.41",
+  "baselineCommit": "71654ff6e821afd3e70537bb3a0d7807732813bb",
+  "implementationCommit": "9be10f69ec1693921a61589edcdd31530c1a5f41",
+  "finalAppSourceCommit": "60474fa2a2b469f214b915cb1eaed595c6e37e3f",
+  "releaseTag": "nexleap-1.1-1023.41",
+  "repository": "https://github.com/Nexleap-Tech/NEXLEAP-1.1-1023",
+  "archiveRoot": "artifacts/APP121/release-1023.41",
+  "figma": {"fileKey": "DoARRcFhRnF4wotYRwSe09", "name": "nexleap-1023-1.1", "pageCount": 31, "section": "6012:22491", "freshPlayerFullAcceptance": false},
+  "finalTests": {
+    "device": "iPhone 16 Pro simulator / iOS 18.3.1",
+    "unit": {"passed": 10, "failed": 0, "skipped": 0, "runtimeWarnings": 0},
+    "ui": {"passed": 27, "failed": 0, "skipped": 0, "runtimeWarnings": 0},
+    "directory": "final-gate-zero-warnings",
+    "summaryHashes": {
+      "Unit-summary.json": "d6ab9aff873ddb1a010b57b589d25d07d932ab2bab2e2b549f8e6b1d3393880b",
+      "UI-summary.json": "391f96cb9e8f0f07622bf2bba7b420c4fc6ec23f225109c4efb8e0b9f2d38606"
+    },
+    "simulatorBinaryBeforeAndAfter": {
+      "DiaryOneInternal": "845ccb5b2819797b1a6f2873f41c8bd93511e7fa03408e0e0ab060412b1108e8",
+      "DiaryOneInternal.debug.dylib": "8b0b6e773db98488ff32c72250b753317b5e91fb9a9aa1c1179ab7ee33d92715",
+      "Info.plist": "ab958f0178c1fd058187ccbda95eb8557fd52cb5f43f712ef31cf6bfc8140ff7",
+      "afterComparison": "Manual readback after suite; same checks added to future test script. Installation path changed during runner execution; content did not."
+    }
+  },
+  "phone": {
+    "device": "iPhone 16 Plus / iOS 27.0",
+    "beforeBuild": "1023.40", "afterBuild": "1023.41",
+    "installed": true, "launched": true, "processReadback": true,
+    "screenshotObserved": "Life screen, dark appearance, populated portrait demo content",
+    "uninstalledOrCleared": false,
+    "fullDeviceClickthrough": false,
+    "receiptHashes": {
+      "checks/device-install-final.json": "cd20db0702dfd78856139fd14add5a02589357261070eca6adc7d071f8f7c56b",
+      "checks/device-after.json": "ba3ad7fd43960bfa79133b2f6b75a41353c27b6f79a11dfa0993d0e4ee4bb685",
+      "checks/device-launch.json": "039e2f19e9ad0f2ef42df29fc4a26b13475af96d81a30bbff377b6320d133c7c",
+      "checks/device-process-check.json": "01156659c34be05dd3720deab33852d62f752c6f96267d0614d4ce05deffe75a",
+      "screenshots/iPhone27-installed-entry.png": "adb16bc7cea3a8d251d178a334ac6aad83025d94ab1b912544a9498c88c1953d"
+    }
+  },
+  "package": {
+    "path": "Nexleap-1.1-1023.41-iPhone.app.zip",
+    "sha256": "6c61013ae2f54c0faa7af8687742d4b35e471b90c70852b37b465fb5503844c1",
+    "releaseExecutableSha256": "489a596650408ee63e991e60354362b710c3821d7582f8f4b7b8c904b447f885",
+    "infoPlistSha256": "7b9d52320ac93651684e76b141f535ffc279e26c822145063d417ce8340a4e45",
+    "codeSignatureVerified": true
+  },
+  "projectFileSha256": "fb49828304491f1d3c1b01500593c731a1df017a4e681ca3f3fb97513e86dcce",
+  "historicalEvidenceKept": ["RC-timeout", "Timeout-recheck", "SE-initial-layout", "SE-old-installed-binary", "SE-verified-app", "SE-email-gesture", "final-gate with 3 geometry warnings", "device-install CoreDevice 4016"],
+  "publicationExcludes": ["private media", "signed apps", "screenshots", "xcresult bundles", "device identifiers", "credentials"],
+  "productionReadiness": false
+}

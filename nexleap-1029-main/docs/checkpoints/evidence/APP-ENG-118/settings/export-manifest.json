@@ -1,0 +1,116 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "335BE22B-0AC7-42D5-98AB-8D8138DB2969.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-Memory-Search-EN-Light_0_319DAFC7-4A44-4B10-991A-3D0C2F17F2BF.png",
+        "timestamp" : 1792735270.811
+      }
+    ],
+    "testIdentifier" : "APP118SettingsUITests/testMemorySearchUsesUpdatedPromptAtEntryAndDestination()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP118SettingsUITests/testMemorySearchUsesUpdatedPromptAtEntryAndDestination"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "DE37583F-8628-4BC7-AF22-23A0439B0170.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-Notifications-After-Tap_0_0FCE2AE9-4AB7-4102-9F11-35AC8D552EC8.png",
+        "timestamp" : 1792735281.795
+      }
+    ],
+    "testIdentifier" : "APP118SettingsUITests/testNotificationChoicesPersistWithoutPermissionPrompt()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP118SettingsUITests/testNotificationChoicesPersistWithoutPermissionPrompt"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "64E34759-61AB-4D53-8DD4-57A47A071648.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-help-ZH-Dark_0_F8A85295-D602-417B-A0DF-265A62F120AB.png",
+        "timestamp" : 1792735315.763
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "8B4747EE-5BCD-45C3-9F91-C35A2DA173B4.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-language-ZH-Dark_0_5481D249-7F54-4B2E-9C19-FD41C996C851.png",
+        "timestamp" : 1792735309.372
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "83C8014F-EEE1-4695-9D9E-6B519544BC23.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-notifications-ZH-Dark_0_9D48ACEC-2866-4FC4-AB7C-A0ED04A57011.png",
+        "timestamp" : 1792735303.072
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "99D8824A-D053-4618-9B2F-18A081D1DE0A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-privacy-ZH-Dark_0_0CD31A7C-0E9B-40BE-9C14-4D3C9D2503A9.png",
+        "timestamp" : 1792735295.648
+      }
+    ],
+    "testIdentifier" : "APP118SettingsUITests/testSettingsInteriorsChineseDark()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP118SettingsUITests/testSettingsInteriorsChineseDark"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "56E3CCD8-B336-45F8-A0A4-E4B837D7906D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-help-EN-Light_0_0E9B0410-E75C-4749-BE19-1B3CB4F0D8DC.png",
+        "timestamp" : 1792735348.953
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "874D2106-53FF-4845-8246-D273C1C6BD01.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-language-EN-Light_0_AA9308C6-D55A-4423-975F-C7675F41DC65.png",
+        "timestamp" : 1792735342.481
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "4B8C7298-ACE5-419C-9288-F859E1F8E99B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-notifications-EN-Light_0_99A6D386-0356-463B-B553-074E2729996D.png",
+        "timestamp" : 1792735336.172
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "CDEFAD6F-C90A-44A0-BE14-A35D5257D542.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP118-privacy-EN-Light_0_03898B77-C0F5-4BB7-A154-2F90553EDDAA.png",
+        "timestamp" : 1792735328.703
+      }
+    ],
+    "testIdentifier" : "APP118SettingsUITests/testSettingsInteriorsEnglishLight()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP118SettingsUITests/testSettingsInteriorsEnglishLight"
+  }
+]

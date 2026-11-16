@@ -1,0 +1,153 @@
+{
+  "kind": "read-only evidence readback, not root final acceptance",
+  "readAtUTC": "2026-10-29T12:28:08.606702+00:00",
+  "sourceDirectory": "/private/tmp/Nexleap1029Acceptance-Final2",
+  "copiedFiles": [
+    {
+      "name": "Unit-summary.json",
+      "bytes": 1121,
+      "sha256": "0e63755cdfd0e3d466d77da11435c91de12774898254e65ce361604488798247"
+    },
+    {
+      "name": "UI-summary.json",
+      "bytes": 1002,
+      "sha256": "26d9b7ebdc490d891b65cebdade57951a9c6d2a191dba5f015ead2d320b22a9a"
+    },
+    {
+      "name": "binary_identity.txt",
+      "bytes": 525,
+      "sha256": "2a0bc71d8235cc0597b4214ccb73a562408ec1e41a6f9da3ad224f6514bdb577"
+    },
+    {
+      "name": "input_commit.txt",
+      "bytes": 41,
+      "sha256": "3cfa1c3f9cdc1457b6fad5a87b7c0043c1529de1938267f4ffa8d7d0a7c84fef"
+    }
+  ],
+  "device": {
+    "architecture": "arm64",
+    "deviceId": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+    "deviceName": "iPhone 16 Pro",
+    "modelName": "iPhone 16 Pro",
+    "osBuildNumber": "22D8075",
+    "osVersion": "18.3.1",
+    "platform": "iOS Simulator"
+  },
+  "build": {
+    "marketingVersion": "1.1",
+    "buildNumber": "1029.1",
+    "bundleId": "com.nexleap.diaryone.internal",
+    "configuration": "DEBUG DIARY_ONE_INTERNAL NEXLEAP_FRONTEND_REVIEW",
+    "derivedData": "/private/tmp/Nexleap1029Derived",
+    "sourceBaseCommit": "9d0e000ead4b5193ce4de516c5d757197ea939cf",
+    "sourceIdentityCaveat": "Base commit plus working-tree edits, not an exact committed final release. input_changes.txt is diff-stat only and does not capture all untracked files."
+  },
+  "unit": {
+    "totalTestCount": 79,
+    "passedTests": 79,
+    "failedTests": 0,
+    "skippedTests": 0,
+    "runtimeWarnings": [],
+    "startTime": 1793276365.613,
+    "finishTime": 1793276367.549
+  },
+  "ui": {
+    "totalTestCount": 9,
+    "passedTests": 9,
+    "failedTests": 0,
+    "skippedTests": 0,
+    "runtimeWarnings": [],
+    "startTime": 1793276368.456,
+    "finishTime": 1793276503.425
+  },
+  "uiCases": [
+    {
+      "test": "DiaryOneUITests.Nexleap1029ChapterUITests testChapterStoryCanBeEditedAndPhotoActionsStayCompactInChinese",
+      "durationSeconds": 17.802
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029ChapterUITests testChapterVideoStaysInlineAndMomentActionsRemainCompact",
+      "durationSeconds": 22.236
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029NavigationUITests testCalendarEmptyDayAndReturnToLatestPreserveReadingContext",
+      "durationSeconds": 14.322
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029NavigationUITests testCapturedVideoExpandsOverContextAndClosesToSameGallery",
+      "durationSeconds": 13.006
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029NavigationUITests testLifestyleReturnsThroughAtlasRatherThanLosingItsOrigin",
+      "durationSeconds": 13.954
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029NavigationUITests testMemorySearchKeyboardDoesNotLiftTabsAndReturnsToMemory",
+      "durationSeconds": 14.473
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029SettingsUITests testDeviceHasCompactStorageAndFourSlotDialWithoutSettingsGear",
+      "durationSeconds": 9.965
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029SettingsUITests testPaidPlanShowsPreviewWithoutChangingEntitlement",
+      "durationSeconds": 11.778
+    },
+    {
+      "test": "DiaryOneUITests.Nexleap1029SettingsUITests testPreferencesChooseExistingInterestBeforeCustomText",
+      "durationSeconds": 15.937
+    }
+  ],
+  "selectionTests": [
+    {
+      "name": "failedSelectionRestoresReadableDayWithoutScrollingToMissingContent",
+      "passedLineFound": true
+    },
+    {
+      "name": "retryAfterFailureClearsFailureAndSelectsRecoveredDay",
+      "passedLineFound": true
+    },
+    {
+      "name": "olderSuccessfulResponseCannotReplaceNewerSelection",
+      "passedLineFound": true
+    },
+    {
+      "name": "staleFailureDoesNotCancelNewSelectionLoadingState",
+      "passedLineFound": true
+    },
+    {
+      "name": "newestFailureRestoresLastReadableDayNotAnotherPendingSelection",
+      "passedLineFound": true
+    },
+    {
+      "name": "returningToTodaySupersedesAnInFlightOlderDay",
+      "passedLineFound": true
+    },
+    {
+      "name": "failedRapidSelectionFromTodayRestoresTodayInsteadOfNil",
+      "passedLineFound": true
+    }
+  ],
+  "buildWarnings": {
+    "internal": {
+      "count": 2,
+      "messages": [
+        "Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    },
+    "runner": {
+      "count": 2,
+      "messages": [
+        "Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    }
+  },
+  "limits": [
+    "No new tests, simulator launch or install performed by this audit.",
+    "Runtime test summaries have no warnings; build logs contain AppIntents metadata skipped warnings.",
+    "Visual corrections after Final2 need separate verification, especially Hero status-bar appearance, explicit Captured poster and alpha watermark.",
+    "Passed UI cases prove exercised paths, not all screenshots/dimensions/languages, actual OS share completion, Photos save success, backend integration or a physical iPhone install.",
+    "Source result bundles remain local; copied summaries are not a replacement for full .xcresult.",
+    "Recorded binary hashes came from pre-test compare in the runner script; no post-test compare receipt in Final2."
+  ]
+}

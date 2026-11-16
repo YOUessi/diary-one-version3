@@ -1,0 +1,4569 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nexleap:frontend:1029:contract:draft:1",
+  "title": "Nexleap 1029 proposed frontend integration payloads",
+  "description": "Joint-review draft; not deployed transport, not production policy. Null and provenance are intentional. No UI list count caps. See BACKEND_ALGORITHM_HANDOFF_1029.md.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "kind",
+    "payload"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "nexleap.frontend.1029.draft.1"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "LocalImportBatch",
+        "UploadConsent",
+        "UploadSession",
+        "JobSnapshot",
+        "Media",
+        "Chapter",
+        "DayTimeline",
+        "CalendarPage",
+        "UserStoryMutation",
+        "UserStoryReceipt",
+        "StarMutation",
+        "InterestCatalog",
+        "PreferencesMutation",
+        "FeedbackSubmission",
+        "FeedbackReceipt",
+        "Session",
+        "EmailChallenge",
+        "DeviceSnapshot",
+        "DeviceCommand",
+        "DeviceAck",
+        "FirmwareUpdate",
+        "PlanCatalog",
+        "Entitlement",
+        "PurchaseReceipt",
+        "LifestyleCollection",
+        "ExportRequest",
+        "ExportReceipt",
+        "DeleteAppCopyRequest",
+        "DeleteAppCopyReceipt",
+        "DisplayPreferences"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "oneOf": [
+    {
+      "properties": {
+        "kind": {
+          "const": "LocalImportBatch"
+        },
+        "payload": {
+          "$ref": "#/$defs/LocalImportBatch"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "UploadConsent"
+        },
+        "payload": {
+          "$ref": "#/$defs/UploadConsent"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "UploadSession"
+        },
+        "payload": {
+          "$ref": "#/$defs/UploadSession"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "JobSnapshot"
+        },
+        "payload": {
+          "$ref": "#/$defs/JobSnapshot"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "Media"
+        },
+        "payload": {
+          "$ref": "#/$defs/Media"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "Chapter"
+        },
+        "payload": {
+          "$ref": "#/$defs/Chapter"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DayTimeline"
+        },
+        "payload": {
+          "$ref": "#/$defs/DayTimeline"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "CalendarPage"
+        },
+        "payload": {
+          "$ref": "#/$defs/CalendarPage"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "UserStoryMutation"
+        },
+        "payload": {
+          "$ref": "#/$defs/UserStoryMutation"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "UserStoryReceipt"
+        },
+        "payload": {
+          "$ref": "#/$defs/UserStoryReceipt"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "StarMutation"
+        },
+        "payload": {
+          "$ref": "#/$defs/StarMutation"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "InterestCatalog"
+        },
+        "payload": {
+          "$ref": "#/$defs/InterestCatalog"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "PreferencesMutation"
+        },
+        "payload": {
+          "$ref": "#/$defs/PreferencesMutation"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "FeedbackSubmission"
+        },
+        "payload": {
+          "$ref": "#/$defs/FeedbackSubmission"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "FeedbackReceipt"
+        },
+        "payload": {
+          "$ref": "#/$defs/FeedbackReceipt"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "Session"
+        },
+        "payload": {
+          "$ref": "#/$defs/Session"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "EmailChallenge"
+        },
+        "payload": {
+          "$ref": "#/$defs/EmailChallenge"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DeviceSnapshot"
+        },
+        "payload": {
+          "$ref": "#/$defs/DeviceSnapshot"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DeviceCommand"
+        },
+        "payload": {
+          "$ref": "#/$defs/DeviceCommand"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DeviceAck"
+        },
+        "payload": {
+          "$ref": "#/$defs/DeviceAck"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "FirmwareUpdate"
+        },
+        "payload": {
+          "$ref": "#/$defs/FirmwareUpdate"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "PlanCatalog"
+        },
+        "payload": {
+          "$ref": "#/$defs/PlanCatalog"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "Entitlement"
+        },
+        "payload": {
+          "$ref": "#/$defs/Entitlement"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "PurchaseReceipt"
+        },
+        "payload": {
+          "$ref": "#/$defs/PurchaseReceipt"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "LifestyleCollection"
+        },
+        "payload": {
+          "$ref": "#/$defs/LifestyleCollection"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "ExportRequest"
+        },
+        "payload": {
+          "$ref": "#/$defs/ExportRequest"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "ExportReceipt"
+        },
+        "payload": {
+          "$ref": "#/$defs/ExportReceipt"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DeleteAppCopyRequest"
+        },
+        "payload": {
+          "$ref": "#/$defs/DeleteAppCopyRequest"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DeleteAppCopyReceipt"
+        },
+        "payload": {
+          "$ref": "#/$defs/DeleteAppCopyReceipt"
+        }
+      }
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "DisplayPreferences"
+        },
+        "payload": {
+          "$ref": "#/$defs/DisplayPreferences"
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "UTCInstant": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$",
+      "description": "UTC ISO8601 instant, explicitly Z; not an unknown local wall clock."
+    },
+    "LocalDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "LocalDateTime": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?$",
+      "description": "Civil wall time with no fabricated offset."
+    },
+    "MemoryReference": {
+      "type": "object",
+      "description": "Stable content reference; never derive from display title or array index.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dayId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resultId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "chapterId": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "scopeId",
+        "dayId",
+        "resultId",
+        "revisionId",
+        "chapterId"
+      ],
+      "additionalProperties": false
+    },
+    "FieldEvidence": {
+      "type": "object",
+      "description": "Provenance for a specific field; confidence null means not provided, not zero. Evidence IDs are opaque; no Photos localIdentifier or filesystem path.",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "photos_asset",
+            "embedded_metadata",
+            "device_manifest",
+            "device_event",
+            "healthkit_authorized",
+            "user_entered",
+            "service_derived",
+            "authored_demo",
+            "unknown"
+          ]
+        },
+        "sourceEvidenceId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "observedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "source",
+        "sourceEvidenceId",
+        "observedAtUTC",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "CaptureMetadata": {
+      "type": "object",
+      "description": "Capture metadata only. importedAtUTC lives on ImportedAsset and is not a capture fallback.",
+      "properties": {
+        "capturedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Known absolute capture instant only. Import fallback and unzoned EXIF must be null.",
+          "x-source": "Photos asset date / zoned embedded metadata / verified device timestamp"
+        },
+        "capturedLocalDateTime": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LocalDateTime"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Original civil time, only when supported; cannot reverse-infer from current phone timezone.",
+          "x-source": "embedded/device source"
+        },
+        "captureUTCOffsetMinutes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": -840,
+              "maximum": 840
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Original known offset at capture; Photos absolute date alone does not prove offset.",
+          "x-source": "embedded offset/device evidence"
+        },
+        "timeZoneIdentifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "IANA zone when known, otherwise null; derived zone must retain distinct evidence.",
+          "x-source": "metadata or separately identified derivation"
+        },
+        "timeSource": {
+          "type": "string",
+          "enum": [
+            "photos_asset",
+            "embedded_zoned",
+            "embedded_unzoned",
+            "device_manifest",
+            "user_entered",
+            "unknown"
+          ]
+        },
+        "timeZoneSource": {
+          "type": "string",
+          "enum": [
+            "embedded_offset",
+            "device_manifest",
+            "location_derived",
+            "user_entered",
+            "unknown"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/FieldEvidence"
+        }
+      },
+      "required": [
+        "capturedAtUTC",
+        "capturedLocalDateTime",
+        "captureUTCOffsetMinutes",
+        "timeZoneIdentifier",
+        "timeSource",
+        "timeZoneSource",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "LocationMetadata": {
+      "type": "object",
+      "description": "Location from selected asset, not current phone location. Coordinate system null if not attested. Upload permission for location is independent of read permission.",
+      "properties": {
+        "latitude": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "altitudeMeters": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "horizontalAccuracyMeters": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coordinateSystem": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "WGS84",
+                "GCJ02",
+                "BD09",
+                "other"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/FieldEvidence"
+        }
+      },
+      "required": [
+        "latitude",
+        "longitude",
+        "altitudeMeters",
+        "horizontalAccuracyMeters",
+        "coordinateSystem",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "ImportedAsset": {
+      "type": "object",
+      "description": "Local metadata manifest. This data is not itself authorization to transmit. No local path, Photos identifier or real account credentials are allowed.",
+      "properties": {
+        "clientAssetId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "importBatchId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "importedAtUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        },
+        "importSource": {
+          "type": "string",
+          "enum": [
+            "photo_library",
+            "local_file",
+            "wearable_transfer",
+            "bundled_demo"
+          ],
+          "description": "How this asset reached the App. Never infer capture origin from a selection action.",
+          "x-source": "importer"
+        },
+        "captureOrigin": {
+          "type": "string",
+          "enum": [
+            "manual",
+            "automatic",
+            "unknown"
+          ],
+          "description": "Verified acquisition mode; photo-library and file imports default unknown without origin evidence.",
+          "x-source": "device provenance or explicit demo fixture"
+        },
+        "captureOriginEvidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FieldEvidence"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "capture": {
+          "$ref": "#/$defs/CaptureMetadata"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LocationMetadata"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mediaType": {
+          "type": "string",
+          "enum": [
+            "photo",
+            "video"
+          ]
+        },
+        "durationMs": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pixelWidth": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pixelHeight": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rotationDegrees": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "enum": [
+                0,
+                90,
+                180,
+                270
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "originalByteCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "contentSHA256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "selectionOrder": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "integrationStatus": {
+          "type": "string",
+          "enum": [
+            "not_integrated",
+            "upload_not_authorized",
+            "upload_authorized"
+          ]
+        }
+      },
+      "required": [
+        "clientAssetId",
+        "importBatchId",
+        "importedAtUTC",
+        "importSource",
+        "captureOrigin",
+        "captureOriginEvidence",
+        "capture",
+        "location",
+        "mediaType",
+        "durationMs",
+        "pixelWidth",
+        "pixelHeight",
+        "rotationDegrees",
+        "originalByteCount",
+        "contentSHA256",
+        "selectionOrder",
+        "integrationStatus"
+      ],
+      "additionalProperties": false,
+      "x-invariants": [
+        "Photos/File import does not imply captureOrigin=manual.",
+        "mediaType=photo requires durationMs=null.",
+        "captureOrigin!=unknown requires evidence.",
+        "Capture timezone/coordinate system unknowns remain null."
+      ]
+    },
+    "LocalImportBatch": {
+      "type": "object",
+      "description": "Local-only receipt; items have no UI count cap. Failed/cancelled selection must not publish partially committed items. Separate validation enforces receipt counters and hash consistency.",
+      "properties": {
+        "batchId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "selecting",
+            "validating",
+            "importing",
+            "stored",
+            "failed",
+            "cancelled"
+          ]
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ImportedAsset"
+          }
+        },
+        "completedItemCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totalItemCount": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "atomicCommit": {
+          "const": true
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "batchId",
+        "scopeId",
+        "clientOperationId",
+        "phase",
+        "items",
+        "completedItemCount",
+        "totalItemCount",
+        "atomicCommit",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "OperationError": {
+      "type": "object",
+      "description": "Stable machine error with localized UI mapping. Transport timeout is unknown outcome, never automatic success or fresh mutation.",
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "messageKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retryable": {
+          "type": "boolean"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "not_applied",
+            "applied",
+            "unknown"
+          ]
+        },
+        "retryAction": {
+          "type": "string",
+          "enum": [
+            "none",
+            "retry_same_operation",
+            "query_operation",
+            "reauthorize",
+            "reselect_resource",
+            "contact_support"
+          ]
+        },
+        "retryAfterUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "correlationId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "code",
+        "messageKey",
+        "retryable",
+        "outcome",
+        "retryAction",
+        "retryAfterUTC",
+        "correlationId"
+      ],
+      "additionalProperties": false
+    },
+    "UploadConsent": {
+      "type": "object",
+      "description": "Server-verifiable explicit scope; cannot be asserted by arbitrary client JSON. Picker selection alone creates no grant. Expiry/revocation policy requires product/service agreement.",
+      "properties": {
+        "grantId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "memory_generation"
+          ]
+        },
+        "allowedMetadata": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "capture_time",
+              "capture_location",
+              "dimensions_duration",
+              "capture_origin"
+            ]
+          }
+        },
+        "grantedAtUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        },
+        "expiresAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revokedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authority": {
+          "const": "verified_consent_service"
+        }
+      },
+      "required": [
+        "grantId",
+        "scopeId",
+        "clientAssetIds",
+        "purpose",
+        "allowedMetadata",
+        "grantedAtUTC",
+        "expiresAtUTC",
+        "revokedAtUTC",
+        "authority"
+      ],
+      "additionalProperties": false
+    },
+    "UploadSession": {
+      "type": "object",
+      "description": "Upload completion only after service integrity verification; not algorithm completion. Upload URLs/tokens must be supplied through a separate short-lived transport channel, not stored in design fixtures.",
+      "properties": {
+        "uploadId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grantId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "transferring",
+            "verified",
+            "failed",
+            "cancelled",
+            "outcome_unknown"
+          ]
+        },
+        "transferredBytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totalBytes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "serverAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "updatedAtUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "uploadId",
+        "scopeId",
+        "clientOperationId",
+        "grantId",
+        "clientAssetIds",
+        "phase",
+        "transferredBytes",
+        "totalBytes",
+        "serverAssetIds",
+        "version",
+        "updatedAtUTC",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "JobSnapshot": {
+      "type": "object",
+      "description": "Service-owned job, independent from import and upload. Retry uses original generation identity; no UI-generated new summary.",
+      "properties": {
+        "jobId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dayId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "queued",
+            "processing",
+            "publishing",
+            "succeeded",
+            "failed",
+            "cancelled"
+          ]
+        },
+        "progressFraction": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "progressSource": {
+          "type": "string",
+          "enum": [
+            "service_reported",
+            "not_available"
+          ]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "updatedAtUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        },
+        "retryAction": {
+          "type": "string",
+          "enum": [
+            "none",
+            "retry_same_generation",
+            "query_status",
+            "requires_product_decision"
+          ]
+        },
+        "resultRevisionId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "jobId",
+        "scopeId",
+        "generationId",
+        "clientOperationId",
+        "dayId",
+        "phase",
+        "progressFraction",
+        "progressSource",
+        "revision",
+        "updatedAtUTC",
+        "retryAction",
+        "resultRevisionId",
+        "error"
+      ],
+      "additionalProperties": false,
+      "x-invariants": [
+        "progressSource=not_available requires progressFraction=null.",
+        "A successful job is not a guarantee of nonempty chapters. Read the result publication state.",
+        "Revision must not move backwards within scope/job."
+      ]
+    },
+    "ResourceRef": {
+      "type": "object",
+      "description": "Role-specific resource; unavailable export does not invalidate readable poster or story.",
+      "properties": {
+        "resourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "poster",
+            "playback",
+            "export",
+            "thumbnail",
+            "original"
+          ]
+        },
+        "availability": {
+          "type": "string",
+          "enum": [
+            "available",
+            "pending",
+            "unavailable",
+            "deleted_app_copy",
+            "permission_required",
+            "expired"
+          ]
+        },
+        "locator": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Resolvable URI or short-lived HTTPS reference. Local paths never leave local adapters; expired signed URLs must be refreshed by resource ID.",
+          "x-source": "resource adapter"
+        },
+        "expiresAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mimeType": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "byteCount": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contentSHA256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "resourceId",
+        "revisionId",
+        "purpose",
+        "availability",
+        "locator",
+        "expiresAtUTC",
+        "mimeType",
+        "byteCount",
+        "contentSHA256"
+      ],
+      "additionalProperties": false
+    },
+    "Media": {
+      "type": "object",
+      "description": "Typed media presentation. 3:4 view crop is not an original rewrite; final wearable frame is 9:16. Durations are actual resources, not animation timers.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaType": {
+          "type": "string",
+          "enum": [
+            "photo",
+            "video"
+          ]
+        },
+        "presentationKind": {
+          "type": "string",
+          "enum": [
+            "photo",
+            "live",
+            "manual_video",
+            "hero_loop",
+            "recap"
+          ]
+        },
+        "captureOrigin": {
+          "type": "string",
+          "enum": [
+            "manual",
+            "automatic",
+            "unknown"
+          ]
+        },
+        "importSource": {
+          "type": "string",
+          "enum": [
+            "photo_library",
+            "local_file",
+            "wearable_transfer",
+            "bundled_demo"
+          ]
+        },
+        "capture": {
+          "$ref": "#/$defs/CaptureMetadata"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LocationMetadata"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "durationMs": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pixelWidth": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pixelHeight": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rotationDegrees": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "enum": [
+                0,
+                90,
+                180,
+                270
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hasAudioTrack": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "originalMediaId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "trimStartMs": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "trimEndMs": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "poster": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "playback": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "export": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceEvidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "isDemo": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "scopeId",
+        "mediaId",
+        "revisionId",
+        "mediaType",
+        "presentationKind",
+        "captureOrigin",
+        "importSource",
+        "capture",
+        "location",
+        "durationMs",
+        "pixelWidth",
+        "pixelHeight",
+        "rotationDegrees",
+        "hasAudioTrack",
+        "originalMediaId",
+        "trimStartMs",
+        "trimEndMs",
+        "poster",
+        "playback",
+        "export",
+        "sourceEvidenceIds",
+        "isDemo"
+      ],
+      "additionalProperties": false,
+      "x-invariants": [
+        "photo has durationMs=null, no playback controls.",
+        "hero_loop is a distinct 2000ms silent loop derivative.",
+        "live duration is 2000..5000ms and playback is silent.",
+        "manual_video preserves full actual duration; no demo 10s truncation.",
+        "recap duration is 30000ms for final eligible output; encoding tolerance to be agreed before integration.",
+        "Imported items with unknown origin do not enter Captured by me."
+      ]
+    },
+    "Tag": {
+      "type": "object",
+      "description": "Stable tag identity separate from translated display label.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "displayText": {
+          "type": "string"
+        },
+        "locale": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "displayText",
+        "locale"
+      ],
+      "additionalProperties": false
+    },
+    "Chapter": {
+      "type": "object",
+      "description": "No min/max chapter or material count. Hero excluded from materials. Service order is authoritative; authored user note is stored separately.",
+      "properties": {
+        "reference": {
+          "$ref": "#/$defs/MemoryReference"
+        },
+        "orderKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string"
+        },
+        "narrative": {
+          "type": "string"
+        },
+        "contentLocale": {
+          "type": "string"
+        },
+        "startAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "endAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timeLabelKey": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "locationLabel": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Tag"
+          }
+        },
+        "cover": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hero": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Media"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Existing 2000ms silent hero_loop can be used by both home preview and detail. Poster is the fallback. No extra derivative or body-material slot required."
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Media"
+          }
+        },
+        "sourceEvidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "isDemo": {
+          "type": "boolean"
+        },
+        "previewText": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional short home-feed teaser, localized using contentLocale. Distinct from full narrative. Fixture lengths are not product limits. Missing value uses existing narrative until an adapter policy is jointly agreed."
+        }
+      },
+      "required": [
+        "reference",
+        "orderKey",
+        "title",
+        "narrative",
+        "contentLocale",
+        "startAtUTC",
+        "endAtUTC",
+        "timeLabelKey",
+        "locationLabel",
+        "tags",
+        "cover",
+        "hero",
+        "materials",
+        "sourceEvidenceIds",
+        "isDemo"
+      ],
+      "additionalProperties": false
+    },
+    "Continuation": {
+      "type": "object",
+      "description": "Opaque stable pagination; null total means not known. Page size is transport control, not generation quota.",
+      "properties": {
+        "snapshotId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nextCursor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "completeness": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ]
+        },
+        "totalCount": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "snapshotId",
+        "nextCursor",
+        "completeness",
+        "totalCount"
+      ],
+      "additionalProperties": false
+    },
+    "Recap": {
+      "type": "object",
+      "description": "Conditional automatic 30-second result, not mandatory and no Generate again action. No hardcoded minimum chapter count.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recapId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dayId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "eligibility": {
+          "type": "string",
+          "enum": [
+            "eligible",
+            "ineligible",
+            "undetermined"
+          ]
+        },
+        "reasonCode": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publicationState": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "published",
+            "not_formed",
+            "failed"
+          ]
+        },
+        "media": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Media"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceChapterIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "sourceMediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "originalAudioAvailable": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "initialOriginalAudioEnabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "scopeId",
+        "recapId",
+        "dayId",
+        "revisionId",
+        "eligibility",
+        "reasonCode",
+        "publicationState",
+        "media",
+        "sourceChapterIds",
+        "sourceMediaIds",
+        "originalAudioAvailable",
+        "initialOriginalAudioEnabled"
+      ],
+      "additionalProperties": false
+    },
+    "DayTimeline": {
+      "type": "object",
+      "description": "Published can have zero chapters, but no-content must be explicit. Aha data may exist in storage but no active Aha UI in 1029.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dayId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "calendarDate": {
+          "$ref": "#/$defs/LocalDate"
+        },
+        "timeZoneIdentifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dayAssignmentSource": {
+          "type": "string",
+          "enum": [
+            "service_authoritative",
+            "local_preview_unconfirmed"
+          ]
+        },
+        "generationId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summaryState": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "pending",
+            "published",
+            "no_content",
+            "failed"
+          ]
+        },
+        "dayPresence": {
+          "type": "string",
+          "enum": [
+            "has_content",
+            "no_content",
+            "unknown"
+          ]
+        },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Chapter"
+          }
+        },
+        "recap": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Recap"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "continuation": {
+          "$ref": "#/$defs/Continuation"
+        },
+        "isDemo": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "scopeId",
+        "dayId",
+        "calendarDate",
+        "timeZoneIdentifier",
+        "dayAssignmentSource",
+        "generationId",
+        "revisionId",
+        "summaryState",
+        "dayPresence",
+        "chapters",
+        "recap",
+        "continuation",
+        "isDemo"
+      ],
+      "additionalProperties": false
+    },
+    "CalendarDay": {
+      "type": "object",
+      "description": "Unknown request/data state is not an empty day. Selected/future styling is client context, not media inference.",
+      "properties": {
+        "dayId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "calendarDate": {
+          "$ref": "#/$defs/LocalDate"
+        },
+        "dayPresence": {
+          "type": "string",
+          "enum": [
+            "has_content",
+            "no_content",
+            "unknown"
+          ]
+        },
+        "summaryState": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "pending",
+            "published",
+            "no_content",
+            "failed"
+          ]
+        }
+      },
+      "required": [
+        "dayId",
+        "calendarDate",
+        "dayPresence",
+        "summaryState"
+      ],
+      "additionalProperties": false
+    },
+    "CalendarPage": {
+      "type": "object",
+      "description": "Presence-only calendar response; uses same day identity as Life.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "days": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CalendarDay"
+          }
+        },
+        "continuation": {
+          "$ref": "#/$defs/Continuation"
+        }
+      },
+      "required": [
+        "scopeId",
+        "days",
+        "continuation"
+      ],
+      "additionalProperties": false
+    },
+    "UserStoryMutation": {
+      "type": "object",
+      "description": "Explicit upsert/delete for user-authored note. Native save rejects blank text; native remove is a separate action. Null expectedVersion is create-only, not unconditional overwrite.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference": {
+          "$ref": "#/$defs/MemoryReference"
+        },
+        "expectedVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "text": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "upsert requires non-whitespace text; delete requires explicit null and a non-null expected version. Empty string never implicitly deletes."
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "upsert",
+            "delete"
+          ]
+        }
+      },
+      "required": [
+        "scopeId",
+        "clientOperationId",
+        "reference",
+        "expectedVersion",
+        "text",
+        "action"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "action": {
+                "const": "upsert"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "action": {
+                "const": "delete"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "text": {
+                "type": "null"
+              },
+              "expectedVersion": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ],
+      "x-nativeAdapter": {
+        "target": "UserStoryStore",
+        "upsert": "save(text, reference, expectedVersion: nativeVersion)",
+        "delete": "remove(reference, expectedVersion: nativeVersion)",
+        "newRecord": "wire expectedVersion=null is create-only; native empty snapshot version=0 after checked absence",
+        "versions": "Remote version is opaque; preserve a remote/native mapping. Do not assume arbitrary remote strings parse as native Int."
+      }
+    },
+    "UserStoryReceipt": {
+      "type": "object",
+      "description": "Return success after durable storage. Conflict leaves local draft intact. Never replaces AI narrative.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference": {
+          "$ref": "#/$defs/MemoryReference"
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "saved",
+            "conflict",
+            "failed"
+          ]
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "savedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "scopeId",
+        "reference",
+        "clientOperationId",
+        "status",
+        "version",
+        "savedAtUTC",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "StarMutation": {
+      "type": "object",
+      "description": "Independent user preference, stable target ID. Historical Aha compatibility is separate; do not delete on suspension.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targetType": {
+          "type": "string",
+          "enum": [
+            "chapter",
+            "media",
+            "recap"
+          ]
+        },
+        "targetId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targetRevisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "isStarred": {
+          "type": "boolean"
+        },
+        "expectedVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "scopeId",
+        "clientOperationId",
+        "targetType",
+        "targetId",
+        "targetRevisionId",
+        "isStarred",
+        "expectedVersion"
+      ],
+      "additionalProperties": false
+    },
+    "Interest": {
+      "type": "object",
+      "description": "Catalog record. Deprecation must preserve previously selected values.",
+      "properties": {
+        "interestId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "labels": {
+          "type": "object",
+          "description": "UI labels; ID independent from language.",
+          "properties": {
+            "en": {
+              "type": "string"
+            },
+            "zh-Hans": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "en",
+            "zh-Hans"
+          ],
+          "additionalProperties": false
+        },
+        "isActive": {
+          "type": "boolean"
+        },
+        "replacementInterestId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "interestId",
+        "labels",
+        "isActive",
+        "replacementInterestId"
+      ],
+      "additionalProperties": false
+    },
+    "InterestCatalog": {
+      "type": "object",
+      "description": "Proposal for production vocabulary; current frontend catalog is a local sample, not a frozen algorithm taxonomy.",
+      "properties": {
+        "catalogVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Interest"
+          }
+        }
+      },
+      "required": [
+        "catalogVersion",
+        "interests"
+      ],
+      "additionalProperties": false
+    },
+    "PreferencesMutation": {
+      "type": "object",
+      "description": "Tag-first selection; free text follows unsuccessful search. Does not trigger regeneration or erase memories.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "catalogVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expectedVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "selectedInterestIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "customPreferences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "Preserves user language and existing custom entry.",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "sourceLocale": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "text",
+              "sourceLocale"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "scopeId",
+        "clientOperationId",
+        "catalogVersion",
+        "expectedVersion",
+        "selectedInterestIds",
+        "customPreferences"
+      ],
+      "additionalProperties": false
+    },
+    "FeedbackSubmission": {
+      "type": "object",
+      "description": "No automatic material/GPS/note attachments. Local save and server reception distinct. General support and chapter feedback are different purposes.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "chapter_content",
+            "general_support"
+          ]
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MemoryReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reasonCode": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "explicitAttachmentResourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "localSavedAtUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        }
+      },
+      "required": [
+        "scopeId",
+        "clientOperationId",
+        "kind",
+        "reference",
+        "reasonCode",
+        "note",
+        "explicitAttachmentResourceIds",
+        "localSavedAtUTC"
+      ],
+      "additionalProperties": false
+    },
+    "FeedbackReceipt": {
+      "type": "object",
+      "description": "Not a promise that AI result was corrected or a generation restarted.",
+      "properties": {
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "saved_locally",
+            "received_by_service",
+            "failed"
+          ]
+        },
+        "serviceFeedbackId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "receivedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "clientOperationId",
+        "status",
+        "serviceFeedbackId",
+        "receivedAtUTC",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "Session": {
+      "type": "object",
+      "description": "UI session summary only. No access tokens, refresh tokens, email codes or raw provider credentials. Server authenticates scope, never trusts caller-selected scope.",
+      "properties": {
+        "sessionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "demonstration",
+            "authenticated"
+          ]
+        },
+        "provider": {
+          "type": "string",
+          "enum": [
+            "demo",
+            "apple",
+            "google",
+            "email"
+          ]
+        },
+        "expiresAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "firstUseRequired": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "sessionId",
+        "scopeId",
+        "mode",
+        "provider",
+        "expiresAtUTC",
+        "firstUseRequired"
+      ],
+      "additionalProperties": false
+    },
+    "EmailChallenge": {
+      "type": "object",
+      "description": "Server timing replaces demo 30s/300s/123456 fixtures. Countdown does not validate the code or imply delivery.",
+      "properties": {
+        "challengeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "maskedDestination": {
+          "type": "string"
+        },
+        "expiresAtUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        },
+        "retryAfterUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        },
+        "deliveryState": {
+          "type": "string",
+          "enum": [
+            "accepted",
+            "sent",
+            "failed",
+            "unknown"
+          ]
+        },
+        "isDemo": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "challengeId",
+        "maskedDestination",
+        "expiresAtUTC",
+        "retryAfterUTC",
+        "deliveryState",
+        "isDemo"
+      ],
+      "additionalProperties": false
+    },
+    "StorageReading": {
+      "type": "object",
+      "description": "Unknown is null, never fabricated 0 or 64GB; over-quota is possible and cannot be hidden by clamping display text.",
+      "properties": {
+        "usedBytes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "totalBytes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reportedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "freshness": {
+          "type": "string",
+          "enum": [
+            "fresh",
+            "stale",
+            "unknown"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "device",
+            "cloud_entitlement_service",
+            "authored_demo"
+          ]
+        }
+      },
+      "required": [
+        "usedBytes",
+        "totalBytes",
+        "reportedAtUTC",
+        "freshness",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "DeviceSnapshot": {
+      "type": "object",
+      "description": "Device-reported actual values. Preview toggles cannot be wired to production status setters.",
+      "properties": {
+        "deviceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "connectionEpoch": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "snapshotVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "connectionState": {
+          "type": "string",
+          "enum": [
+            "disconnected",
+            "connecting",
+            "connected",
+            "failed",
+            "unknown"
+          ]
+        },
+        "batteryPercent": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "charging": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "deviceStorage": {
+          "$ref": "#/$defs/StorageReading"
+        },
+        "newRecordingsCount": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "firmwareVersion": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "automaticCaptureEnabled": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currentCaptureMode": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "photo",
+                "video_15s",
+                "video_30s",
+                "long_video"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "longVideoSeconds": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "enum": [
+                120,
+                300
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "configVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reportedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "freshness": {
+          "type": "string",
+          "enum": [
+            "fresh",
+            "stale",
+            "unknown"
+          ]
+        },
+        "isDemo": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "deviceId",
+        "connectionEpoch",
+        "snapshotVersion",
+        "connectionState",
+        "batteryPercent",
+        "charging",
+        "deviceStorage",
+        "newRecordingsCount",
+        "firmwareVersion",
+        "automaticCaptureEnabled",
+        "currentCaptureMode",
+        "longVideoSeconds",
+        "configVersion",
+        "reportedAtUTC",
+        "freshness",
+        "isDemo"
+      ],
+      "additionalProperties": false
+    },
+    "DeviceCommand": {
+      "type": "object",
+      "description": "Configuration proposal, not remote physical dial rotation.",
+      "properties": {
+        "commandId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deviceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "connectionEpoch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expectedConfigVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "set_automatic_capture",
+            "set_long_video_duration"
+          ]
+        },
+        "desiredAutomaticCapture": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "desiredLongVideoSeconds": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "enum": [
+                120,
+                300
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "commandId",
+        "deviceId",
+        "connectionEpoch",
+        "expectedConfigVersion",
+        "kind",
+        "desiredAutomaticCapture",
+        "desiredLongVideoSeconds"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "set_automatic_capture"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "desiredAutomaticCapture": {
+                "type": "boolean"
+              },
+              "desiredLongVideoSeconds": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "set_long_video_duration"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "desiredAutomaticCapture": {
+                "type": "null"
+              },
+              "desiredLongVideoSeconds": {
+                "type": "integer",
+                "enum": [
+                  120,
+                  300
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "DeviceAck": {
+      "type": "object",
+      "description": "accepted is receipt, not applied. Match current device/epoch/command/version; stale ACK cannot overwrite newer state.",
+      "properties": {
+        "commandId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deviceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "connectionEpoch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "accepted",
+            "applied",
+            "rejected",
+            "outcome_unknown"
+          ]
+        },
+        "appliedConfigVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reportedAutomaticCapture": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reportedLongVideoSeconds": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "enum": [
+                120,
+                300
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "acknowledgedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "commandId",
+        "deviceId",
+        "connectionEpoch",
+        "status",
+        "appliedConfigVersion",
+        "reportedAutomaticCapture",
+        "reportedLongVideoSeconds",
+        "acknowledgedAtUTC",
+        "error"
+      ],
+      "additionalProperties": false,
+      "x-invariants": [
+        "Only applied ACK or authoritative state readback changes reported value.",
+        "Unknown/timeout requires readback, not automatic duplicate command.",
+        "OTA and physical events require a separate agreed device protocol."
+      ]
+    },
+    "FirmwareUpdate": {
+      "type": "object",
+      "description": "Illustrative OTA state interface only. Gates, signature, battery threshold, rollback and recovery not approved by this draft.",
+      "properties": {
+        "deviceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "currentVersion": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "targetVersion": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "update_available",
+            "downloading",
+            "installing",
+            "rebooting",
+            "reconnecting",
+            "confirmed",
+            "failed",
+            "cancelled"
+          ]
+        },
+        "progressFraction": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reportedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "deviceId",
+        "operationId",
+        "currentVersion",
+        "targetVersion",
+        "phase",
+        "progressFraction",
+        "reportedAtUTC",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "Plan": {
+      "type": "object",
+      "description": "Confirmed display prices; provider product mapping/region/taxes/terms remain to be agreed. Capacity bytes supplied with actual entitlement.",
+      "properties": {
+        "planId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "capacityDisplay": {
+          "type": "string"
+        },
+        "priceMinorUnits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "currency": {
+          "const": "USD"
+        },
+        "billingPeriod": {
+          "type": "string",
+          "enum": [
+            "free",
+            "month"
+          ]
+        },
+        "isAvailable": {
+          "type": "boolean"
+        },
+        "providerProductId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "planId",
+        "capacityDisplay",
+        "priceMinorUnits",
+        "currency",
+        "billingPeriod",
+        "isAvailable",
+        "providerProductId"
+      ],
+      "additionalProperties": false
+    },
+    "PlanCatalog": {
+      "type": "object",
+      "description": "Plans: free60GB, monthly500GB US$5, monthly1TB US$8. No invented renewal/refund/downgrade terms.",
+      "properties": {
+        "catalogVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "plans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Plan"
+          }
+        }
+      },
+      "required": [
+        "catalogVersion",
+        "plans"
+      ],
+      "additionalProperties": false
+    },
+    "Entitlement": {
+      "type": "object",
+      "description": "Selecting/reviewing/paying does not alone change entitlement; trusted verification required. Byte-unit mapping is pending agreement.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entitlementVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "currentPlanId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "active",
+            "pending",
+            "expired",
+            "unknown"
+          ]
+        },
+        "storage": {
+          "$ref": "#/$defs/StorageReading"
+        },
+        "verifiedAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authority": {
+          "type": "string",
+          "enum": [
+            "entitlement_service",
+            "authored_demo"
+          ]
+        }
+      },
+      "required": [
+        "scopeId",
+        "entitlementVersion",
+        "currentPlanId",
+        "status",
+        "storage",
+        "verifiedAtUTC",
+        "authority"
+      ],
+      "additionalProperties": false
+    },
+    "PurchaseReceipt": {
+      "type": "object",
+      "description": "Checkout provider is not chosen by this frontend; verified service result alone may change current plan.",
+      "properties": {
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selectedPlanId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "handoff_pending",
+            "pending",
+            "cancelled",
+            "failed",
+            "verified"
+          ]
+        },
+        "entitlement": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Entitlement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "clientOperationId",
+        "selectedPlanId",
+        "status",
+        "entitlement",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "LifestyleMetric": {
+      "type": "object",
+      "description": "Optional evidence-backed statistic. Unknown is not zero; HealthKit requires explicit authorization; activity count is not asset count.",
+      "properties": {
+        "metricId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "labelKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": [
+                "number",
+                "string"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coverageStartUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coverageEndUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/FieldEvidence"
+        }
+      },
+      "required": [
+        "metricId",
+        "labelKey",
+        "value",
+        "unit",
+        "coverageStartUTC",
+        "coverageEndUTC",
+        "evidenceIds",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "LifestyleEvent": {
+      "type": "object",
+      "description": "Deduplicated activity identity even if multiple chapters/materials document one outing.",
+      "properties": {
+        "activityId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dayId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string"
+        },
+        "occurredAtUTC": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UTCInstant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "chapterReferences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/MemoryReference"
+          }
+        },
+        "mediaIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "activityId",
+        "dayId",
+        "title",
+        "occurredAtUTC",
+        "chapterReferences",
+        "mediaIds",
+        "evidenceIds"
+      ],
+      "additionalProperties": false
+    },
+    "LifestyleCollection": {
+      "type": "object",
+      "description": "Longitudinal lifestyle, not tag frequencies. No fixed activity threshold or KPI count; all statistics require provenance.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "collectionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domainId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "formationState": {
+          "type": "string",
+          "enum": [
+            "formed",
+            "not_formed",
+            "undetermined"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contentLocale": {
+          "type": "string"
+        },
+        "cover": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "activityCount": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "metrics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LifestyleMetric"
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LifestyleEvent"
+          }
+        },
+        "continuation": {
+          "$ref": "#/$defs/Continuation"
+        },
+        "updatedAtUTC": {
+          "$ref": "#/$defs/UTCInstant"
+        },
+        "isDemo": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "scopeId",
+        "collectionId",
+        "revisionId",
+        "domainId",
+        "formationState",
+        "title",
+        "subtitle",
+        "contentLocale",
+        "cover",
+        "activityCount",
+        "metrics",
+        "events",
+        "continuation",
+        "updatedAtUTC",
+        "isDemo"
+      ],
+      "additionalProperties": false
+    },
+    "ExportRequest": {
+      "type": "object",
+      "description": "Preview and export share audio choice. Undefined watermark production default/scope cannot be silently resolved by this request.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "share",
+            "save_to_photos"
+          ]
+        },
+        "originalAudioEnabled": {
+          "type": "boolean"
+        },
+        "cropPolicy": {
+          "type": "string",
+          "enum": [
+            "preserve_original",
+            "explicit_user_crop"
+          ]
+        },
+        "watermarkChoice": {
+          "type": "string",
+          "enum": [
+            "off",
+            "on",
+            "not_decided"
+          ]
+        },
+        "watermarkPolicyVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "scopeId",
+        "clientOperationId",
+        "mediaId",
+        "revisionId",
+        "purpose",
+        "originalAudioEnabled",
+        "cropPolicy",
+        "watermarkChoice",
+        "watermarkPolicyVersion"
+      ],
+      "additionalProperties": false
+    },
+    "ExportReceipt": {
+      "type": "object",
+      "description": "Artifact ready or system sheet opened is not saved/shared success. Photo has no duration/audio controls; no repeated export on double tap.",
+      "properties": {
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "preparing",
+            "artifact_ready",
+            "system_handoff",
+            "completed",
+            "cancelled",
+            "failed"
+          ]
+        },
+        "artifact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "actualPixelWidth": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "actualPixelHeight": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "actualDurationMs": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "actualAudioIncluded": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "actualWatermarkApplied": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "completedBy": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "photos_library_callback",
+                "activity_controller_callback"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "clientOperationId",
+        "phase",
+        "artifact",
+        "actualPixelWidth",
+        "actualPixelHeight",
+        "actualDurationMs",
+        "actualAudioIncluded",
+        "actualWatermarkApplied",
+        "completedBy",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "DeleteAppCopyRequest": {
+      "type": "object",
+      "description": "Does not delete Photos library, device or cloud original, or generated chapter/note/star. No recently-deleted area.",
+      "properties": {
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revisionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confirmedPermanentDeletion": {
+          "const": true
+        },
+        "deletionScope": {
+          "const": "app_original_copy_only"
+        }
+      },
+      "required": [
+        "scopeId",
+        "clientOperationId",
+        "mediaId",
+        "revisionId",
+        "confirmedPermanentDeletion",
+        "deletionScope"
+      ],
+      "additionalProperties": false
+    },
+    "DeleteAppCopyReceipt": {
+      "type": "object",
+      "description": "Idempotent local-resource operation. Missing original updates availability, not removal of generated story.",
+      "properties": {
+        "clientOperationId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "deleted",
+            "already_deleted",
+            "failed"
+          ]
+        },
+        "generatedMemoriesPreserved": {
+          "const": true
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OperationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "clientOperationId",
+        "mediaId",
+        "status",
+        "generatedMemoriesPreserved",
+        "error"
+      ],
+      "additionalProperties": false
+    },
+    "DisplayPreferences": {
+      "type": "object",
+      "description": "System UI translations only; local preference does not imply notification permission/delivery or a production watermark default.",
+      "properties": {
+        "locale": {
+          "type": "string",
+          "enum": [
+            "en",
+            "zh-Hans"
+          ]
+        },
+        "appearance": {
+          "type": "string",
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "photoWatermarkPreviewEnabled": {
+          "type": "boolean"
+        },
+        "watermarkPolicyState": {
+          "const": "production_scope_unconfirmed"
+        },
+        "notificationsPreferred": {
+          "type": "boolean"
+        },
+        "systemNotificationPermission": {
+          "type": "string",
+          "enum": [
+            "not_determined",
+            "denied",
+            "authorized",
+            "provisional",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "locale",
+        "appearance",
+        "photoWatermarkPreviewEnabled",
+        "watermarkPolicyState",
+        "notificationsPreferred",
+        "systemNotificationPermission"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "x-status": {
+    "productRules": "confirmed_in_UI_DEV_057_and_user_decisions",
+    "wireContract": "proposal_not_jointly_frozen",
+    "implementation": "local_demo_and_adapters_in_progress",
+    "realBackendIntegration": false,
+    "automaticUploadAllowed": false,
+    "updatedOn": "2026-10-29"
+  },
+  "x-crossCuttingRules": [
+    "Use actual authenticated scope, never trust caller-supplied scopeId as authorization.",
+    "All nullable fields are required to preserve explicit unknown versus omitted schema fields.",
+    "User selecting local media is not permission to enumerate or upload all Photos assets.",
+    "importSource and captureOrigin are independent; unknown origin stays unknown.",
+    "No maxItems/minItems generation quotas; page size, fixture count and transport limits are not content limits.",
+    "No production endpoints, credentials, payment providers or algorithm thresholds are specified here.",
+    "Application decoder must tolerate unsupported future values through explicit unknown/unavailable UI; draft validation rejects them to surface integration incompatibility.",
+    "Validate cross-field semantics in adapters and contract tests in addition to JSON Schema."
+  ],
+  "x-prohibitedWireFields": [
+    "Photos.localIdentifier",
+    "sourceAssetIdentifier",
+    "absoluteFilesystemPath",
+    "relativeMediaPath",
+    "modelAPIKey",
+    "accessTokenInViewModel",
+    "refreshTokenInViewModel"
+  ],
+  "x-operations": [
+    {
+      "operationId": "identity.restore",
+      "owner": "identity_service",
+      "effect": "read",
+      "requestSchema": null,
+      "responseSchema": "Session",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "account_isolation_verified",
+      "idempotency": "not_applicable",
+      "notes": "No token in UI; invalid/expired -> signed out, no data deletion."
+    },
+    {
+      "operationId": "identity.requestEmailCode",
+      "owner": "identity_service",
+      "effect": "mutation",
+      "requestSchema": "email request via identity adapter; not stored in schema examples",
+      "responseSchema": "EmailChallenge",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "provider_and_policy_confirmed",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Demo code/durations never become backend policy."
+    },
+    {
+      "operationId": "identity.signInOrVerify",
+      "owner": "identity_service",
+      "effect": "mutation",
+      "requestSchema": "provider credential/challenge secret stays inside secure adapter",
+      "responseSchema": "Session",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "provider_and_scope_verified",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Cancellation and late results require request generation checking."
+    },
+    {
+      "operationId": "identity.signOut",
+      "owner": "identity_service",
+      "effect": "mutation",
+      "requestSchema": "session identifier through authenticated adapter",
+      "responseSchema": "OperationError or signed-out receipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "logout_data_policy_confirmed",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Current demo logout keeps local material/profile/stories; no implicit remote wipe."
+    },
+    {
+      "operationId": "importSelectedMedia",
+      "owner": "ios_importer",
+      "effect": "mutation",
+      "requestSchema": "explicit picker selection",
+      "responseSchema": "LocalImportBatch",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "local_permissions_and_atomic_commit",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Local-only; no network side effect."
+    },
+    {
+      "operationId": "authorizeSelectedUpload",
+      "owner": "consent_service",
+      "effect": "mutation",
+      "requestSchema": "explicit selected assets, purpose and metadata categories",
+      "responseSchema": "UploadConsent",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "consent_copy_and_service_enforcement",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "No auto-upload on import/login/startup."
+    },
+    {
+      "operationId": "createOrResumeUpload",
+      "owner": "upload_service",
+      "effect": "mutation",
+      "requestSchema": "UploadConsent + authorized asset manifest",
+      "responseSchema": "UploadSession",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "explicit_valid_grant",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Integrity check before verified; no local path transmitted."
+    },
+    {
+      "operationId": "readUpload",
+      "owner": "upload_service",
+      "effect": "read",
+      "requestSchema": "uploadId",
+      "responseSchema": "UploadSession",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "authenticated_scope",
+      "idempotency": "not_applicable",
+      "notes": "Recover unknown outcomes without duplicating upload."
+    },
+    {
+      "operationId": "cancelUpload",
+      "owner": "upload_service",
+      "effect": "mutation",
+      "requestSchema": "uploadId + clientOperationId",
+      "responseSchema": "UploadSession",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "revocation_inflight_policy",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Closing UI alone is not cancellation ACK."
+    },
+    {
+      "operationId": "readJob",
+      "owner": "job_service",
+      "effect": "read",
+      "requestSchema": "jobId",
+      "responseSchema": "JobSnapshot",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "authenticated_scope",
+      "idempotency": "not_applicable",
+      "notes": "No polling across logout; service revisions monotonic."
+    },
+    {
+      "operationId": "retrySameGeneration",
+      "owner": "job_service",
+      "effect": "mutation",
+      "requestSchema": "original generationId + jobId + clientOperationId",
+      "responseSchema": "JobSnapshot",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "approved_failure_recovery_policy",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Not user regeneration; do not create a second day summary."
+    },
+    {
+      "operationId": "readDay",
+      "owner": "content_service",
+      "effect": "read",
+      "requestSchema": "dayId + cursor/snapshot",
+      "responseSchema": "DayTimeline",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "published_identity_and_day_policy",
+      "idempotency": "not_applicable",
+      "notes": "Render ordered arrays, do not truncate to demo count."
+    },
+    {
+      "operationId": "readChapter",
+      "owner": "content_service",
+      "effect": "read",
+      "requestSchema": "MemoryReference",
+      "responseSchema": "Chapter",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "revision_access_valid",
+      "idempotency": "not_applicable",
+      "notes": "Do not replace user notes with generated narrative."
+    },
+    {
+      "operationId": "readCalendar",
+      "owner": "content_service",
+      "effect": "read",
+      "requestSchema": "date range + cursor",
+      "responseSchema": "CalendarPage",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "presence_semantics_confirmed",
+      "idempotency": "not_applicable",
+      "notes": "Unknown remains different from no content."
+    },
+    {
+      "operationId": "readCaptured",
+      "owner": "content_service_or_local_index",
+      "effect": "read",
+      "requestSchema": "manual capture filter + photo/video filter + cursor",
+      "responseSchema": "paginated Media[]",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "capture_provenance_confirmed",
+      "idempotency": "not_applicable",
+      "notes": "Only captureOrigin manual; importSource irrelevant to membership."
+    },
+    {
+      "operationId": "readLifestyle",
+      "owner": "lifestyle_service",
+      "effect": "read",
+      "requestSchema": "collectionId + cursor",
+      "responseSchema": "LifestyleCollection",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "formation_and_metric_evidence_confirmed",
+      "idempotency": "not_applicable",
+      "notes": "No client tag-count clustering."
+    },
+    {
+      "operationId": "mutateMyStory",
+      "owner": "user_content_store",
+      "effect": "mutation",
+      "requestSchema": "UserStoryMutation",
+      "responseSchema": "UserStoryReceipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "separate_user_content_scope",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Explicit action upsert routes to native save with nonblank text; action delete routes to native remove. No empty-string deletion. Current storage local; remote migration separately authorized."
+    },
+    {
+      "operationId": "setStar",
+      "owner": "user_content_store",
+      "effect": "mutation",
+      "requestSchema": "StarMutation",
+      "responseSchema": "versioned mutation receipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "stable_target_identity",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Preserve source list/filter/scroll."
+    },
+    {
+      "operationId": "readInterestCatalog",
+      "owner": "preference_service",
+      "effect": "read",
+      "requestSchema": null,
+      "responseSchema": "InterestCatalog",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "taxonomy_version_agreed",
+      "idempotency": "not_applicable",
+      "notes": "Local sample IDs are not automatically production vocabulary."
+    },
+    {
+      "operationId": "savePreferences",
+      "owner": "preference_service",
+      "effect": "mutation",
+      "requestSchema": "PreferencesMutation",
+      "responseSchema": "versioned mutation receipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "algorithm_application_scope_confirmed",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "No implicit regeneration."
+    },
+    {
+      "operationId": "submitFeedback",
+      "owner": "feedback_service",
+      "effect": "mutation",
+      "requestSchema": "FeedbackSubmission",
+      "responseSchema": "FeedbackReceipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "purpose_and_attachments_authorized",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Local save != service received; do not auto-correct AI or regenerate."
+    },
+    {
+      "operationId": "readDevice",
+      "owner": "device_adapter",
+      "effect": "read",
+      "requestSchema": null,
+      "responseSchema": "DeviceSnapshot",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "validated_hardware_adapter",
+      "idempotency": "not_applicable",
+      "notes": "SDK diagnostics are not a substitute for formal integration evidence."
+    },
+    {
+      "operationId": "applyDeviceConfiguration",
+      "owner": "device_adapter",
+      "effect": "mutation",
+      "requestSchema": "DeviceCommand",
+      "responseSchema": "DeviceAck",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "protocol_ack_and_order_agreed",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Report/draft/pending separate; no fake connected state."
+    },
+    {
+      "operationId": "readFirmwareUpdate",
+      "owner": "device_adapter",
+      "effect": "read",
+      "requestSchema": "deviceId",
+      "responseSchema": "FirmwareUpdate",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "ota_protocol_agreed",
+      "idempotency": "not_applicable",
+      "notes": "Prompt only from actual update state."
+    },
+    {
+      "operationId": "readPlans",
+      "owner": "billing_service",
+      "effect": "read",
+      "requestSchema": null,
+      "responseSchema": "PlanCatalog",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "commercial_policy_and_region_mapping",
+      "idempotency": "not_applicable",
+      "notes": "Only confirmed displayed prices; no invented terms."
+    },
+    {
+      "operationId": "readEntitlement",
+      "owner": "billing_service",
+      "effect": "read",
+      "requestSchema": null,
+      "responseSchema": "Entitlement",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "authenticated_service_receipt",
+      "idempotency": "not_applicable",
+      "notes": "Device storage UI reads cloud usage, cannot buy there."
+    },
+    {
+      "operationId": "beginPurchase",
+      "owner": "billing_provider_adapter",
+      "effect": "mutation",
+      "requestSchema": "selected planId + clientOperationId",
+      "responseSchema": "PurchaseReceipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "provider_terms_and_entitlement_verification",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "No current-plan change on selection."
+    },
+    {
+      "operationId": "exportMedia",
+      "owner": "media_exporter",
+      "effect": "mutation",
+      "requestSchema": "ExportRequest",
+      "responseSchema": "ExportReceipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "resource_available_and_scope_options_defined",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Verify actual output; system completion callback only."
+    },
+    {
+      "operationId": "deleteAppCopy",
+      "owner": "local_resource_store",
+      "effect": "mutation",
+      "requestSchema": "DeleteAppCopyRequest",
+      "responseSchema": "DeleteAppCopyReceipt",
+      "productionEnabledInThisBuild": false,
+      "activationGate": "explicit_permanent_confirmation",
+      "idempotency": "stable_clientOperationId_and_same_payload",
+      "notes": "Never delete Photos/device/cloud/generated memory."
+    }
+  ],
+  "x-ackRules": {
+    "identity": "Reject stale request generations after cancellation, logout or account change. UI session restoration is not data isolation.",
+    "device": "accepted != applied; compare deviceId/epoch/commandId/configVersion before changing confirmed values. On timeout query authoritative state.",
+    "purchase": "Only trusted verified entitlement updates current plan. Selection/cancel/error does not.",
+    "upload": "Transferred bytes != verified receipt != processing success != published content.",
+    "export": "Artifact ready != system sheet shown != completion callback. Cancellation is not success.",
+    "userEdit": "Persisted saved receipt plus matching expectedVersion updates visible state; failure/conflict keeps draft."
+  },
+  "x-recoveryCases": [
+    {
+      "case": "upload_timeout",
+      "action": "Query same uploadId/clientOperationId; reuse idempotency key for retry; do not create fresh day generation."
+    },
+    {
+      "case": "local_import_cancel",
+      "action": "Cancel pending selection and clean staging; no partial ledger publication."
+    },
+    {
+      "case": "unknown_capture_time",
+      "action": "Use explicit unknown/time provenance; never substitute importedAtUTC as capture."
+    },
+    {
+      "case": "device_ack_from_previous_connection",
+      "action": "Ignore for current state, keep audit correlation, read current device snapshot."
+    },
+    {
+      "case": "app_background_or_share",
+      "action": "Pause playback; retain source/scroll and previous play state; restore only if still visible."
+    },
+    {
+      "case": "late_auth_or_job_result",
+      "action": "Check active scope and request generation; do not mutate next session."
+    },
+    {
+      "case": "expired_resource_locator",
+      "action": "Refresh resourceId/revision via service; do not rewrite media identity or fabricate availability."
+    },
+    {
+      "case": "failed_day_processing",
+      "action": "Use approved retry_same_generation or service resolution; no Run again UI."
+    },
+    {
+      "case": "user_edit_conflict",
+      "action": "Keep draft, fetch current version, resolve before resubmit."
+    },
+    {
+      "case": "missing_app_original",
+      "action": "Mark copy unavailable; preserve generated story and independent derivatives."
+    }
+  ],
+  "x-unresolvedDefinitions": [
+    "day_boundary_trigger_once_summary_late_assets",
+    "chapter_recap_eligibility_ranking_duration_tolerance",
+    "lifestyle_formation_merge_statistics_health_authorization",
+    "real_account_guest_migration_logout_cache",
+    "billing_provider_taxes_renewal_refunds_downgrades_overquota_byte_units",
+    "device_protocol_persistence_capture_mode_event_order",
+    "ota_signature_thresholds_recovery",
+    "watermark_default_view_export_photo_video_live_scope",
+    "notification_events_frequency_defaults",
+    "upload_consent_expiry_revocation_retention",
+    "interest_taxonomy_version_algorithm_application",
+    "historical_aha_compatibility_and_result_revision_policy"
+  ],
+  "x-examples": [
+    {
+      "name": "local_import_is_not_manual_capture",
+      "notes": "Synthetic fixture and placeholder hash; no network, no GPS, not Captured by me, not real footage.",
+      "document": {
+        "schemaVersion": "nexleap.frontend.1029.draft.1",
+        "kind": "LocalImportBatch",
+        "payload": {
+          "batchId": "demo-import-001",
+          "scopeId": "demo-local",
+          "clientOperationId": "demo-op-import-001",
+          "phase": "stored",
+          "items": [
+            {
+              "clientAssetId": "demo-local-asset-001",
+              "importBatchId": "demo-import-001",
+              "importedAtUTC": "2026-10-29T06:00:00Z",
+              "importSource": "photo_library",
+              "captureOrigin": "unknown",
+              "captureOriginEvidence": null,
+              "capture": {
+                "capturedAtUTC": null,
+                "capturedLocalDateTime": null,
+                "captureUTCOffsetMinutes": null,
+                "timeZoneIdentifier": null,
+                "timeSource": "unknown",
+                "timeZoneSource": "unknown",
+                "evidence": {
+                  "source": "unknown",
+                  "sourceEvidenceId": null,
+                  "observedAtUTC": null,
+                  "confidence": null
+                }
+              },
+              "location": null,
+              "mediaType": "video",
+              "durationMs": 10000,
+              "pixelWidth": 720,
+              "pixelHeight": 1280,
+              "rotationDegrees": 0,
+              "originalByteCount": 1048576,
+              "contentSHA256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "selectionOrder": 0,
+              "integrationStatus": "not_integrated"
+            }
+          ],
+          "completedItemCount": 1,
+          "totalItemCount": 1,
+          "atomicCommit": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "name": "empty_day_is_explicit",
+      "notes": "Authored empty UI case, not algorithm judgement or frozen day timezone policy.",
+      "document": {
+        "schemaVersion": "nexleap.frontend.1029.draft.1",
+        "kind": "DayTimeline",
+        "payload": {
+          "scopeId": "demo-local",
+          "dayId": "demo-day-20261028",
+          "calendarDate": "2026-10-28",
+          "timeZoneIdentifier": null,
+          "dayAssignmentSource": "local_preview_unconfirmed",
+          "generationId": null,
+          "revisionId": "demo-day-rev1",
+          "summaryState": "no_content",
+          "dayPresence": "no_content",
+          "chapters": [],
+          "recap": null,
+          "continuation": {
+            "snapshotId": "demo-snapshot1",
+            "nextCursor": null,
+            "completeness": "complete",
+            "totalCount": 0
+          },
+          "isDemo": true
+        }
+      }
+    },
+    {
+      "name": "device_received_not_applied",
+      "notes": "Do not update reported configuration yet. Match current connection before accepting later ACK.",
+      "document": {
+        "schemaVersion": "nexleap.frontend.1029.draft.1",
+        "kind": "DeviceAck",
+        "payload": {
+          "commandId": "demo-command1",
+          "deviceId": "demo-device1",
+          "connectionEpoch": "demo-epoch1",
+          "status": "accepted",
+          "appliedConfigVersion": null,
+          "reportedAutomaticCapture": null,
+          "reportedLongVideoSeconds": null,
+          "acknowledgedAtUTC": "2026-10-29T06:01:00Z",
+          "error": null
+        }
+      }
+    },
+    {
+      "name": "configured_plan_display_prices",
+      "notes": "Display-only; no payment provider or signed entitlement; purchase remains disconnected.",
+      "document": {
+        "schemaVersion": "nexleap.frontend.1029.draft.1",
+        "kind": "PlanCatalog",
+        "payload": {
+          "catalogVersion": "confirmed-display-20261028",
+          "plans": [
+            {
+              "planId": "free_60gb",
+              "capacityDisplay": "60 GB",
+              "priceMinorUnits": 0,
+              "currency": "USD",
+              "billingPeriod": "free",
+              "isAvailable": true,
+              "providerProductId": null
+            },
+            {
+              "planId": "monthly_500gb",
+              "capacityDisplay": "500 GB",
+              "priceMinorUnits": 500,
+              "currency": "USD",
+              "billingPeriod": "month",
+              "isAvailable": true,
+              "providerProductId": null
+            },
+            {
+              "planId": "monthly_1tb",
+              "capacityDisplay": "1 TB",
+              "priceMinorUnits": 800,
+              "currency": "USD",
+              "billingPeriod": "month",
+              "isAvailable": true,
+              "providerProductId": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "service_failure_retries_original_generation",
+      "notes": "Synthetic service failure allowing approved recovery of original generation. A local transport timeout must not replace the server phase; query original operation first.",
+      "document": {
+        "schemaVersion": "nexleap.frontend.1029.draft.1",
+        "kind": "JobSnapshot",
+        "payload": {
+          "jobId": "demo-job1",
+          "scopeId": "demo-local",
+          "generationId": "demo-generation1",
+          "clientOperationId": "demo-generate-op1",
+          "dayId": "demo-day-20261028",
+          "phase": "failed",
+          "progressFraction": null,
+          "progressSource": "not_available",
+          "revision": 2,
+          "updatedAtUTC": "2026-10-29T06:02:00Z",
+          "retryAction": "retry_same_generation",
+          "resultRevisionId": null,
+          "error": {
+            "code": "temporary_processing_failure",
+            "messageKey": "processing.temporarilyFailed",
+            "retryable": true,
+            "outcome": "not_applied",
+            "retryAction": "retry_same_operation",
+            "retryAfterUTC": null,
+            "correlationId": "demo-request1"
+          }
+        }
+      }
+    },
+    {
+      "name": "explicit_note_upsert",
+      "notes": "Synthetic user-content operation; no remote request. Native dispatch uses save or remove explicitly.",
+      "document": {
+        "schemaVersion": "nexleap.frontend.1029.draft.1",
+        "kind": "UserStoryMutation",
+        "payload": {
+          "scopeId": "demo-local",
+          "clientOperationId": "demo-upsert-note-op1",
+          "reference": {
+            "scopeId": "demo-local",
+            "dayId": "demo-day-20261028",
+            "resultId": "demo-result1",
+            "revisionId": "demo-revision1",
+            "chapterId": "demo-chapter1"
+          },
+          "expectedVersion": null,
+          "text": "A small moment I want to keep.",
+          "action": "upsert"
+        }
+      }
+    },
+    {
+      "name": "explicit_note_delete",
+      "notes": "Synthetic user-content operation; no remote request. Native dispatch uses save or remove explicitly.",
+      "document": {
+        "schemaVersion": "nexleap.frontend.1029.draft.1",
+        "kind": "UserStoryMutation",
+        "payload": {
+          "scopeId": "demo-local",
+          "clientOperationId": "demo-delete-note-op1",
+          "reference": {
+            "scopeId": "demo-local",
+            "dayId": "demo-day-20261028",
+            "resultId": "demo-result1",
+            "revisionId": "demo-revision1",
+            "chapterId": "demo-chapter1"
+          },
+          "expectedVersion": "demo-note-version1",
+          "text": null,
+          "action": "delete"
+        }
+      }
+    }
+  ],
+  "x-nativeAdapterMap": [
+    {
+      "wire": "Media.presentationKind=manual_video",
+      "native": "MemoryMediaPresentationKind.video",
+      "rule": "Map by explicit role. Native .video denotes click-to-play presentation; capturedByYou remains a separately proven origin value."
+    },
+    {
+      "wire": "Media.presentationKind=hero_loop / recap",
+      "native": "MemoryDetailVM.heroLoopURL / DailyRecapVM",
+      "rule": "Separate presentation roles; do not append hero to body material count or infer recap eligibility in client."
+    },
+    {
+      "wire": "durationMs:Int?",
+      "native": "durationSeconds:Double?",
+      "rule": "Divide by 1000 on ingest; use explicit documented rounding on export. Preserve null; validate finite nonnegative values. Do not confuse 2000ms with 2000s."
+    },
+    {
+      "wire": "StorageReading.usedBytes/totalBytes",
+      "native": "NexleapStorageReading.usedGB/totalGB",
+      "rule": "Convert using service-agreed byte-unit policy; GB/TB quota base remains unresolved. Current display fixtures are not a wire-unit contract. Keep null and exact over-quota text."
+    },
+    {
+      "wire": "MemoryReference.scopeId and resource IDs",
+      "native": "MemoryReference(dayID,resultID,revisionID,chapterID) + scoped repository/store namespace",
+      "rule": "Server verifies account scope; native type has no scope field. All storage/cache/search/job dependencies require isolated namespaces before real account integration. Navigation .id(session.id) alone is insufficient."
+    },
+    {
+      "wire": "UserStoryMutation.action upsert/delete; expectedVersion opaque string|null",
+      "native": "UserStoryStore.save/remove; expectedVersion Int; UserStorySnapshot.version",
+      "rule": "Dispatch explicit action. Empty string is not deletion. New record maps null to local version0 only after absence check; maintain an explicit remote/local version mapping."
+    },
+    {
+      "wire": "Media.captureOrigin + importSource",
+      "native": "RawAssetSource legacy enum / capturedByYou Boolean",
+      "rule": "PHOTO_LIBRARY_TEST and LOCAL_FILE_TEST map origin unknown. Only reliable DIARY_ONE_MANUAL or explicitly labelled demo origin maps manual; false must not be interpreted as proven automatic."
+    },
+    {
+      "wire": "Media ResourceRef availability/locator",
+      "native": "local URL + optional posterURL / LocalAVVideoDriver",
+      "rule": "Current playback only accepts local files. Backend adapter must authenticate/download/cache resource by identity and preserve availability; do not pass remote URL directly or overwrite identity on refresh."
+    },
+    {
+      "wire": "InterestCatalog catalogVersion + IDs",
+      "native": "NexleapInterest.catalog and LocalMemoryPreferencesStore schema2 interestIDs",
+      "rule": "Current native store rejects unknown IDs. Before service catalog integration, add versioned catalog/deprecation migration that preserves old selections; do not declare old records corrupt after vocabulary changes."
+    },
+    {
+      "wire": "CaptureMetadata nullable values and evidence",
+      "native": "RawAsset legacy metadata + ImportMetadataPreview conservative conversion",
+      "rule": "IMPORT_TIME_FALLBACK never becomes capturedAtUTC. Photos instant alone does not prove capture UTC offset. Unknown coordinate system stays null."
+    },
+    {
+      "wire": "LifestyleCollection data and demo provenance",
+      "native": "LifestyleSeriesVM.isIllustrative + DemoLifestyleFixtures",
+      "rule": "isIllustrative is a local design-fixture flag, not a new service field or a statistic inferred from media. Only the demo collection injects authored sample counts; real repository outputs must include metric provenance, coverage and evidence. Never upload these fixture activities as real user events."
+    }
+  ]
+}

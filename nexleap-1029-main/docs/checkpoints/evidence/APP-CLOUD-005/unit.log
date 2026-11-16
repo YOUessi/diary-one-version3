@@ -1,0 +1,10 @@
+Writing result bundle at path:
+	/private/tmp/DiaryOneJobRecovery-Gate.5HfbVc/Unit.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, id:5533BC47-F129-4D4B-9187-8301DF2AEC4D, OS:18.3.1, name:iPhone 16 Pro }
+{ platform:iOS Simulator, id:5533BC47-F129-4D4B-9187-8301DF2AEC4D, OS:18.3.1, name:iPhone 16 Pro }
+2026-09-10 19:59:15.551 xcodebuild[31741:2016843] [MT] IDETestOperationsObserverDebug: 38.546 elapsed -- Testing started completed.
+2026-09-10 19:59:15.551 xcodebuild[31741:2016843] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-09-10 19:59:15.551 xcodebuild[31741:2016843] [MT] IDETestOperationsObserverDebug: 38.546 sec, +38.546 sec -- end
+Testing started

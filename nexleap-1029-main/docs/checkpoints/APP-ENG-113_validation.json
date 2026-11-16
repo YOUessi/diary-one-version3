@@ -1,0 +1,168 @@
+{
+  "app": {
+    "branch": "codex/app-job-recovery",
+    "implementation_commit": "de912a0dadcd9173b9bea383f25cdcc22b2c72f8",
+    "implementation_parent": "19f74f50ded9ff7fcc85a854dd8784a0da533406",
+    "implementation_tree": "442de4be8a5c1b2d986b8012110472680f235b7b",
+    "production_files_changed": [
+      "DiaryOneProductIntegration/JobServiceClient.swift"
+    ],
+    "test_files_added": [
+      "DiaryOneTests/APP113V02AdmissionStateMachineTests.swift"
+    ],
+    "xcode_project_changed": false
+  },
+  "artifact_kind": "APP113_V02_INJECTED_RESPONSE_STATE_MACHINE_ACCEPTANCE_V1",
+  "backend_202_proven": false,
+  "backend_response_used": false,
+  "claim_scope": "APP_INJECTED_RESPONSE_STATE_MACHINE_PASS / BACKEND_202_NOT_PROVEN",
+  "complete": true,
+  "complete_scope": "APP_CLIENT_AND_DURABLE_RECOVERY_OFFLINE_ONLY",
+  "contract": {
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "authorized_origin": "https://app113-injected.invalid",
+    "contract_id": "diary_one_jobs_draft_v0.2",
+    "deployment_id": "app113-injected-deployment-001",
+    "principal_id": "app113-injected-principal-001",
+    "processing_profile_id": "app113_v02_r2_injected_state_fixture_v1",
+    "profile_max_result_bytes": 1000000,
+    "result_schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+    "service_scope_id": "app113-injected-scope-001"
+  },
+  "explicit_exclusions": [
+    "BACKEND_HTTP_202_OR_REAL_JOB_ADMISSION",
+    "BACKEND_PARSER_OR_POLICY_ACCEPTANCE",
+    "WORKER_OR_R2_EXECUTION",
+    "RESULT_RETRIEVAL_OR_DIARY_PUBLICATION",
+    "LIVE_HTTP_TLS_AUTH_CLOUD_OR_NETWORK_LISTENER",
+    "REAL_MEDIA_PHONE_PHOTOS_APP_CONTAINER_OR_DESKTOP_MEDIA",
+    "UI_FIGMA_COMPOSITION_SDK_FIRMWARE_OR_PROMPT_CHANGES",
+    "MODEL_PROVIDER_QUALITY_COST_OR_PRODUCTION_READINESS",
+    "DEVICE_POWER_LOSS_DURABILITY_OR_COMPLETE_BETA_ACCEPTANCE"
+  ],
+  "failure_history": [
+    {
+      "effect": "BUILD_STOPPED_BEFORE_ANY_TEST_EXECUTED",
+      "evidence_directory": "/private/tmp/DiaryOneAPP113Selected-20260905-0511",
+      "reason": "TEST_ONLY_ACTOR_PROPERTY_AWAIT_INSIDE_SWIFT_TESTING_AUTOCLOSURE",
+      "resolution": "CAPTURE_ACTOR_VALUES_BEFORE_ASSERTION_AUTOCLOSURES"
+    },
+    {
+      "effect": "SELECTED_TESTS_PASSED_WITH_ONE_TEST_ONLY_WARNING",
+      "evidence_directory": "/private/tmp/DiaryOneAPP113Selected-20260905-0513",
+      "reason": "UNNECESSARY_AWAIT_ON_SENDABLE_IMMUTABLE_ACTOR_LET",
+      "resolution": "REMOVED_REDUNDANT_AWAIT_AND_RERAN_SELECTED_AND_FULL_GATES"
+    }
+  ],
+  "full_regression": {
+    "be004_provenance": "PASS_38_ORIGINAL_JSON_RESOURCES",
+    "be005_provenance": "PASS_126_ORIGINAL_JSON_RESOURCES",
+    "clean_committed_input": true,
+    "consumer_release": "PASS",
+    "evidence_directory": "/private/tmp/DiaryOneJobRecovery-Gate.YVmIW8",
+    "expanded_cases": 822,
+    "expected_failures": 0,
+    "failed": 0,
+    "input_commit": "de912a0dadcd9173b9bea383f25cdcc22b2c72f8",
+    "input_worktree_bytes": 0,
+    "project_guard": "PASS",
+    "simulator_id": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+    "simulator_name": "iPhone 16 Pro",
+    "simulator_os": "18.3.1",
+    "skipped": 0,
+    "test_methods": 355,
+    "unit_summary_sha256": "21719b888294977428f7e1e1edf9b24070ab179d4f367977b52ee030a43ba1b4"
+  },
+  "input_checkpoint": {
+    "commit": "19f74f50ded9ff7fcc85a854dd8784a0da533406",
+    "document": "docs/checkpoints/APP-ENG-113_v02_admission_state_machine_input.md",
+    "document_sha256": "f07b5e8812cbd119070633fec897637adf55e9793657f900970003c93711dbc4",
+    "local_annotated_tag": "app-v02-admission-state-input-20260905",
+    "local_tag_object": "6cb3f448efc7fa645e7091e9ff978d6c2aa25738",
+    "remote_branch_readback": "19f74f50ded9ff7fcc85a854dd8784a0da533406",
+    "remote_tag_readback": "PENDING_FINAL_PUBLICATION_STEP"
+  },
+  "post_response_fabricated": true,
+  "production_behavior": {
+    "http_200": "REQUIRES_REPLAYED_TRUE_AND_MAY_RETURN_A_VALID_LATER_BOUND_JOB_STATE",
+    "http_202": "V02_ONLY_REQUIRES_REPLAYED_FALSE_REVISION_1_QUEUED_NOT_STARTED_NULL_RESULT_NO_CANCEL_NO_ERROR",
+    "malformed_or_refused_response": "KEEPS_PREPOST_RECEIPT_DISPATCH_GUARD_AND_SCHEMA2_JOURNAL",
+    "reopen": "GET_ONLY_ORIGINAL_ATTEMPT_AND_JOB_NEVER_SECOND_POST",
+    "v01_behavior_changed": false
+  },
+  "publication": {
+    "acceptance_commit": "BOUND_AFTER_THIS_NON_RECURSIVE_RECORD",
+    "annotated_tag": "app-v02-injected-state-machine-20260905",
+    "annotated_tag_object": "BOUND_AFTER_THIS_NON_RECURSIVE_RECORD",
+    "branch_exact_readback": "PENDING_FINAL_PUBLICATION_STEP",
+    "final_binding": "PROJECT_APP113_PUBLICATION_CHECKPOINT",
+    "private_remote_repository": "Nexleap-Tech/diary-one-ios-0901",
+    "publication_complete": false,
+    "tag_exact_readback": "PENDING_FINAL_PUBLICATION_STEP"
+  },
+  "recorded_at": "2026-09-05T05:22:36+08:00",
+  "response_origin": "APP_TEST_INJECTED",
+  "review": {
+    "evidence_independently_checked": true,
+    "implementation_review": "GO",
+    "input_review": "GO",
+    "remaining_known_p0_p1_p2": 0,
+    "reviewers": 2
+  },
+  "rollback": {
+    "code_rollback_cancels_remote_effects": false,
+    "delete_user_data": false,
+    "method": "SEPARATE_CHECKOUT_OF_PRIOR_TAG_OR_APPEND_SCOPED_REVERT",
+    "move_existing_tags": false,
+    "input_provenance_tag": "app-v02-admission-state-input-20260905",
+    "prior_accepted_rollback_authority": "app-v02-multipart-parser-gate-20260905",
+    "reset_shared_worktree": false
+  },
+  "selected_gate": {
+    "evidence_directory": "/private/tmp/DiaryOneAPP113Selected-20260905-0515",
+    "expected_failures": 0,
+    "failed": 0,
+    "passed": 5,
+    "response_origin": "APP_TEST_INJECTED",
+    "skipped": 0,
+    "suite": "APP113V02AdmissionStateMachineTests",
+    "total": 5
+  },
+  "source_sha256": {
+    "APP113V02AdmissionStateMachineTests.swift": "442d513175b07be8300e4a47dd566d86397b084cc97af65ef2cefb0f5d530f4e",
+    "DiaryOne.xcodeproj/project.pbxproj": "1368c052d19bc3342b895368154975f7bfbbc6ff9e752f8dceadd49c2eb3933e",
+    "JobRecoveryCoordinator.swift": "eb2f70888e848a62f2e3888b888f8d8eecc46a80be4f7e818a66dd59c9a2e2f8",
+    "JobRecoveryState.swift": "f4835e9e716b3c38621f77076d1b305c606a5cef42906f8dc91a8b2004316d77",
+    "JobServiceClient.swift": "522c6cfea356c199f8f8d5c4a63e2081ac0a2095c234c1e7e77749694858c996",
+    "JobServiceWire.swift": "f6bc3d524be2973cc40455c6e8c2942c40c9bedf475cea6cb57fc182e8eaa089",
+    "test_job_recovery_simulator.sh": "bcdc597f66c9b76471557305fca443d5eac26c80fb36eda30bcf7997ddf77a46"
+  },
+  "status": "APP_INJECTED_RESPONSE_STATE_MACHINE_PASS / BACKEND_202_NOT_PROVEN",
+  "test_evidence_sha256": {
+    "be004_provenance.log": "0e10b143411ad9d9ffd7611896f15e27b431fab6f52974f68b1160caba711262",
+    "be005_provenance.log": "352e6b45bc2505b76fed7ab18ef6fce83f2d4ca4b20f1f3107935802004002f5",
+    "input_commit.txt": "c62f0e0274b7685dba20331b85c8146e8131cb781854557fbf5fff8e3fa04701",
+    "input_worktree.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "project_guard.txt": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+    "release.log": "1d575244822c2d73c6883f099d72494b9bd0fd31753104f37c71e3c59eff7932",
+    "schemes.log": "bf7767d3737e0771cca9252b539ea1febd87437f3d615fa62a2ab2b89022daf2",
+    "unit.log": "fef1bbb64f12ffcb42a4bd673655c0ecb7431dea28ae00fb311e07aa5fd0424e",
+    "Unit-summary.json": "21719b888294977428f7e1e1edf9b24070ab179d4f367977b52ee030a43ba1b4"
+  },
+  "toolchain": {
+    "xcode_build": "16C5032a",
+    "xcode_version": "16.2",
+    "xcresulttool_format": "3.53",
+    "xcresulttool_version": "23500"
+  },
+  "transient_raw_logs": {
+    "durable": false,
+    "reason": "TEMPORARY_DIAGNOSTIC_DIRECTORIES_ARE_NOT_LONG_TERM_AUTHORITY",
+    "retained_durable_evidence": [
+      "docs/checkpoints/APP-ENG-113_unit_summary.json",
+      "docs/checkpoints/APP-ENG-113_validation.json",
+      "docs/checkpoints/APP-ENG-113_v02_admission_state_machine_acceptance.md"
+    ]
+  },
+  "user_media_used": false
+}

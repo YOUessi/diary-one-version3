@@ -1,0 +1,982 @@
+[
+  {
+    "path": "Configurations/NexleapLaunch.xcconfig",
+    "sha256": "6858160883280ea3515939dea3bba8d30866bb33cf153fc5832c4f61242e75f1"
+  },
+  {
+    "path": "Configurations/NexleapLaunchInfo.plist",
+    "sha256": "d0bdaae300e5758a13324695687ecc4431e1b996e32233ca4a77b2585435e1ea"
+  },
+  {
+    "path": "DiaryOne.xcodeproj/project.pbxproj",
+    "sha256": "fb49828304491f1d3c1b01500593c731a1df017a4e681ca3f3fb97513e86dcce"
+  },
+  {
+    "path": "DiaryOne.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+    "sha256": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f"
+  },
+  {
+    "path": "DiaryOne.xcodeproj/xcshareddata/xcschemes/DiaryOneInternal.xcscheme",
+    "sha256": "b7ec9862bc2775dcbca069af1d0de358aeda61aefa395e89960c0a59d6f1925b"
+  },
+  {
+    "path": "DiaryOne/App/DiaryOneAppModel.swift",
+    "sha256": "59c82b6a1e3013e7a64a873546709799679ea9a8f0f6b798d0c87fbb902a2a6f"
+  },
+  {
+    "path": "DiaryOne/Assets.xcassets/AccentColor.colorset/Contents.json",
+    "sha256": "9af65086fa30b49252fae1a1225731691de794f7775af74d71befeb507d12b7c"
+  },
+  {
+    "path": "DiaryOne/Assets.xcassets/AppIcon.appiconset/Contents.json",
+    "sha256": "7b44665a3520e52741a6e9ad7a46bade6b81c6e4b109afd2645c8801f5dfcbd5"
+  },
+  {
+    "path": "DiaryOne/Assets.xcassets/AppIcon.appiconset/NexleapAppIcon.png",
+    "sha256": "366485649a1d3c13908a606e838fc52a242a60f22f0879b8c7a0e286ab2a21cd"
+  },
+  {
+    "path": "DiaryOne/Assets.xcassets/Contents.json",
+    "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b"
+  },
+  {
+    "path": "DiaryOne/ContentView.swift",
+    "sha256": "4585783b495266301d2a1bfcaca18ea4a0722a112abb6f27ea02b9f2d4e8a5b7"
+  },
+  {
+    "path": "DiaryOne/Data/FileDiaryArchive.swift",
+    "sha256": "59f975948d56b0eb4b83b15a77bda44e719ff714e15e6268f5d9b8a71477c4ca"
+  },
+  {
+    "path": "DiaryOne/Data/FileRawAssetStore.swift",
+    "sha256": "751a97c74369670d7cfdd582f52e453317653ed71c0d1960e42cd94496a8e54c"
+  },
+  {
+    "path": "DiaryOne/DiaryOneApp.swift",
+    "sha256": "f0466a92d0991916d3ae4787b2f043a59ad82b009def0c6eb59e61763fdea556"
+  },
+  {
+    "path": "DiaryOne/Domain/DiaryModels.swift",
+    "sha256": "a650455b47500802ea0589843bf41e4e55bf338d32c39da7d9a9494a1eb6d780"
+  },
+  {
+    "path": "DiaryOne/Domain/EvidenceModels.swift",
+    "sha256": "fb3a78efff0b8432b675845de42e3c3fd2548efbf3af20c007e4cb47aedb0a0b"
+  },
+  {
+    "path": "DiaryOne/Domain/LocalDay.swift",
+    "sha256": "ea24bd7ad4bac5bdb2193ef5510531484a3a089f7806546ca1531ef7e1ecbaf0"
+  },
+  {
+    "path": "DiaryOne/Domain/RawAsset.swift",
+    "sha256": "25947f1ba3276b157e534c1e3f03acec13d1e0ff69446c87813e8601838bfd1c"
+  },
+  {
+    "path": "DiaryOne/Infrastructure/Evidence/AppLibraryEvidenceBuilder.swift",
+    "sha256": "826017783845d30669ee2c251cb4729f816e0b5d69bf97d398d5086105b92eca"
+  },
+  {
+    "path": "DiaryOne/Infrastructure/PhotoLibrary/PhotoLibraryImportService.swift",
+    "sha256": "211e4fdb3bf3c4d5d1debe80c5c6b2a21337f5e4510ec0c4473f0eab0111550d"
+  },
+  {
+    "path": "DiaryOne/Infrastructure/Pipeline/LocalInteractionPreviewPipeline.swift",
+    "sha256": "d2cb2f669565c73d8ee45ae7f0fc4984665799a278696234219abc207be69217"
+  },
+  {
+    "path": "DiaryOne/Infrastructure/Pipeline/X01ResearchPipelineClient.swift",
+    "sha256": "8ff54aa9d253c8bc683b8c430389fcdd26fd06d527921eead50c657060e51e56"
+  },
+  {
+    "path": "DiaryOne/Infrastructure/Pipeline/X02StagedPipelineClient.swift",
+    "sha256": "69a7f2eb0ca112bd354f72a5a3a5b157459c194254f9f8c78852b5b49a9ec5d8"
+  },
+  {
+    "path": "DiaryOne/Preview Content/Preview Assets.xcassets/Contents.json",
+    "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b"
+  },
+  {
+    "path": "DiaryOneInternal/APP116ImportUITestHost.swift",
+    "sha256": "8e86506084ae5d479f6dbdb1599cfb1a3cdf2ab505880dfc5db6476bc2054778"
+  },
+  {
+    "path": "DiaryOneInternal/APP117DevicePreviewHost.swift",
+    "sha256": "c88911e24f669013ef9f8f107dc25461f633edfb8025b515aa21d62b220bf95b"
+  },
+  {
+    "path": "DiaryOneInternal/APP118ImportStatusUITestHost.swift",
+    "sha256": "e09e1a052a9a3165c909ac37b126e1a23f43140726950e1095a4c71d98b8a0ef"
+  },
+  {
+    "path": "DiaryOneInternal/APP120DemoUITestHost.swift",
+    "sha256": "581bc3ab298f3602d7418d857f1bf5670205a1238f375ad3f68574178e1a3a2c"
+  },
+  {
+    "path": "DiaryOneInternal/Build2BUITestHost.swift",
+    "sha256": "e9dc47bc1e339c8a6e22eb05129fb2a170b4dfc077ae1a8a965b7413688128d6"
+  },
+  {
+    "path": "DiaryOneInternal/DiaryOneInternalApp.swift",
+    "sha256": "5c84771581d9c898aa006aa467efad8341afea14b2ecb986b4af81e54ce09185"
+  },
+  {
+    "path": "DiaryOneInternal/ImportMetadataPreview.swift",
+    "sha256": "9683ad77d7e964e232ba507a15a9fb9a3d389ac4acf11f0b0f5bd0360bbf51e1"
+  },
+  {
+    "path": "DiaryOneInternal/InternalCloudJobController.swift",
+    "sha256": "49ea275c5920cb96add8df829c79ab07c39f417b53b52dc694837681757ca36f"
+  },
+  {
+    "path": "DiaryOneInternal/InternalDayResultView.swift",
+    "sha256": "0e25e97593c95f13c2df11151614b12dee8392aea163b27387d47b2a76443b72"
+  },
+  {
+    "path": "DiaryOneInternal/InternalMaterialImportView.swift",
+    "sha256": "e28a50039cbfe1a104cba5c74efda7ca23cd1406a673316734f6e5e2eb601ac9"
+  },
+  {
+    "path": "DiaryOneInternal/InternalPipelineRootView.swift",
+    "sha256": "56114bad1b57bb3fe50c5bec24f179cf62f2555f87e0a2337eda985dbc498f08"
+  },
+  {
+    "path": "DiaryOneInternal/LifeImportStatus+Internal.swift",
+    "sha256": "1ffec13cb1e7c053da1402023c90128e0bf92cebd4d7e59e22968778a42ff884"
+  },
+  {
+    "path": "DiaryOneInternal/LocalProfileUITestHost.swift",
+    "sha256": "259c56db6ce1dabd495e8b90da98a5f4263e151e4d716fda1b07a70aef0131d5"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ArchiveChapterSearchSource.swift",
+    "sha256": "3c852869997258c648b393435f631cf0052f755e6b073e36ea8bc8b2fed7af62"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ArchiveDiaryRepository.swift",
+    "sha256": "38e8176a6c73da76ae5ac00afb220ee577a60b0faa6f58e767d089d95c87ea77"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ArchiveMemoryDetailRepository.swift",
+    "sha256": "26bb1218e65e358ecb963bf5e3143af6d59bddfffae656df0c17b89ec650b891"
+  },
+  {
+    "path": "DiaryOneProductIntegration/BasicChapterSearchService.swift",
+    "sha256": "1937e0ec41a9efe74c943349a8d70d1bf569095e991f3da46e76bd7d057cc68e"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ChapterSearchContract.swift",
+    "sha256": "491594806623aed73ec911bf4ab74b99cc3c6c9ac63c5e3a833ca6b2b78ecf64"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ChapterSearchSession.swift",
+    "sha256": "d0b7b52a2dc2e19bf0eb2c8bf1ffda9efa634353f3f354ef5f298040eea992d2"
+  },
+  {
+    "path": "DiaryOneProductIntegration/DiaryResultSelection.swift",
+    "sha256": "09f82978c6f21ddbfff51e4554384fb96fea7dd5221630be0199c5e9b33f65cc"
+  },
+  {
+    "path": "DiaryOneProductIntegration/FileJobRecoveryStore.swift",
+    "sha256": "f76c4cd27dcffe3dc5b1ac4e56d1e64cc26a8e37306a3f11a7823f8b084ce000"
+  },
+  {
+    "path": "DiaryOneProductIntegration/FileLocalProfileStore.swift",
+    "sha256": "56aea4d713f93fad012649197515008dd0f81443dc6ce0d45dd6baa2dfac52e7"
+  },
+  {
+    "path": "DiaryOneProductIntegration/FileResearchAttemptStore.swift",
+    "sha256": "9d02693513c7d16569ed9108c0707a85f239237b334b5446a3f4157badc8decd"
+  },
+  {
+    "path": "DiaryOneProductIntegration/FileResearchDispatchStore.swift",
+    "sha256": "a91e6d623345dc90f6df3d2ee3b0ae214be9515e484a10b3cd478378e462a958"
+  },
+  {
+    "path": "DiaryOneProductIntegration/FileResearchEvidenceReceiptStore.swift",
+    "sha256": "44645925cadeda960918ed0a765890066d16d1a778905189ebbd60e2154716fb"
+  },
+  {
+    "path": "DiaryOneProductIntegration/FileUserStoryStore.swift",
+    "sha256": "c009000ea687ded1857d01616bf7546adbf6ff15a73ad1cb719e1cbc7b87d66d"
+  },
+  {
+    "path": "DiaryOneProductIntegration/InternalCloudConnectionStore.swift",
+    "sha256": "4cdef9cef703d052e30560955fcd3a0b5fe095bf8d61a6414c9e177afde6c8d7"
+  },
+  {
+    "path": "DiaryOneProductIntegration/InternalCloudJobPipeline.swift",
+    "sha256": "417e6c7c739ffeb642fcd5cf23bbec666de9bbd812647dc296af91cdde5b0584"
+  },
+  {
+    "path": "DiaryOneProductIntegration/JobRecoveryCoordinator.swift",
+    "sha256": "1fcd5a55a5b32640c4d05a91f7a38e5d16718f11df6dbe99ed3ad0c772c061d8"
+  },
+  {
+    "path": "DiaryOneProductIntegration/JobRecoveryState.swift",
+    "sha256": "f4835e9e716b3c38621f77076d1b305c606a5cef42906f8dc91a8b2004316d77"
+  },
+  {
+    "path": "DiaryOneProductIntegration/JobServiceClient.swift",
+    "sha256": "522c6cfea356c199f8f8d5c4a63e2081ac0a2095c234c1e7e77749694858c996"
+  },
+  {
+    "path": "DiaryOneProductIntegration/JobServiceWire.swift",
+    "sha256": "f6bc3d524be2973cc40455c6e8c2942c40c9bedf475cea6cb57fc182e8eaa089"
+  },
+  {
+    "path": "DiaryOneProductIntegration/PinnedResearchSchema.swift",
+    "sha256": "1cf1ace4cee1f7c971ac44001a84a21baa318ed0e8f61f483a729583fc149815"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ProductIntegrationMarker.swift",
+    "sha256": "1e60753da432b339e8cb42abf6f11710ed1945f16a85ef2a2d2446f6ae56efec"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchAlgorithmRevision.swift",
+    "sha256": "d4d9fc457c8842ff1ad9f565bc4858c7cca95dfab1376c3a745751a9fcf62ad6"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchContracts/.gitattributes",
+    "sha256": "e51346eb4ab51be0ca3437372e3090f1bcb930a41f6fff66c21eeaece9c368cb"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchContracts/X02R2InputSchema.json",
+    "sha256": "217eae77733df52bf50505525a70a9e0cf754f69c59d68055afb471a81d99726"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchContracts/X02R2ResultSchema.json",
+    "sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchContracts/X02V041InputSchema.json",
+    "sha256": "b2b6772a617d21a1f570b7c875203e947e4b0c0720e04b2b9839f4ff9cc7340f"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchContracts/X02V041ResultSchema.json",
+    "sha256": "8ac32d76ec0a62170407a377fc46532c0cfc584e747a79178109e0724996d2b8"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchDiaryPublisher.swift",
+    "sha256": "924aa137a19e61fc51b094c3b4d4ac49641257c0737ef88765391b4c42ea22a1"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchEvidenceIO.swift",
+    "sha256": "e6ca1e270702a49eeff3f87e74fe0766b0a78b2db836e648ce837922822aaab3"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchEvidencePackageBuilder.swift",
+    "sha256": "6edefc9a0d73c58f8db15c4ff617db8e813ffac8c1bace279b57afe4e7bb461a"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchEvidenceRenderer.swift",
+    "sha256": "b43688db109517ef919f79d14d6d9d4ebafc345b87fb9af04b1da6fac1152229"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchHTTPTransport.swift",
+    "sha256": "7292960d5e7dc71ed0d6a723dd0c94f485be38c8ab648bd1adc57f24b15c8d73"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchJSONValue.swift",
+    "sha256": "524f8cce4cf596c4cd7a538bf98d93b3263395b394644f4fd1cabcb58341c51e"
+  },
+  {
+    "path": "DiaryOneProductIntegration/ResearchSubmissionClient.swift",
+    "sha256": "afc927501d951f13160e3c5609706cabc7a77f3ae97855ab7f74db64c6c005f5"
+  },
+  {
+    "path": "DiaryOneProductIntegration/X02V041ResearchAdapter.swift",
+    "sha256": "e748688b86439a6f4ba53966711076725d1b4dc561a7053ec85d7da11ba4fb04"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/AppTabBar.swift",
+    "sha256": "202c6b93d8c21f635c4137d24c76003862e3853a3ac1ddade39bcb471c300e0c"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/ChapterBlock.swift",
+    "sha256": "6c99a07acb057801b33445e8db629b9cf5bce5762c85563f9135ec09ca94f1ec"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/ChapterFeedbackSheet.swift",
+    "sha256": "9118242751408f35cb37a5fe384c73d10f910d0b233b6d0be0c2bd071f167dab"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/CollapsibleStoryText.swift",
+    "sha256": "5324969ba5f0d21e1f8aac9cbb71c2fca35d0f49a1f69ab2e2c8d91db3caf348"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/D1KeyboardVisibilityObserver.swift",
+    "sha256": "e160a623a4e862d2734aa183324828c710ddae70dce9b28d408ab786b2769f95"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/D1SettingsSurface.swift",
+    "sha256": "d280fa9f51d59c823cf0130e6971c586c3d078efd83bee818601134c2264317a"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/DemoEditorialTimeline.swift",
+    "sha256": "6b18071c1e331048728010bd18bbbaf281ee76f4cbb8c2f7c385666a74344a1d"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/DemoLoopingClip.swift",
+    "sha256": "b97a99e58ab689ac3e0243c7a7247afa9e74fcdf0a50d2e004847064685870a4"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/DemoSharing.swift",
+    "sha256": "ebb5552d7da33e705fc03df0079805019359b04587e0c8669dacf9d7ec136d1b"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/DeviceIdentityStatusRow.swift",
+    "sha256": "da005445c6e14ef66562b6fa26f31e27bec1193f8e03b51533ca2ead55026c42"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/InlineMemoryVideo.swift",
+    "sha256": "06f511e37f60778553bbc24e1e83997b7160d41e45e25f3a55b927dca8abe26f"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/LifeImportStatusBanner.swift",
+    "sha256": "7a87b9b726efc49dfb9bff70a0298660d56628d28b0f3a4f7f64fa7f65cb55d5"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/LocalAVVideoDriver.swift",
+    "sha256": "31a9c5f50355cf8dd90b551bd124b380e16dc2fec828959503441dff286f8438"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/LocalMediaThumbnail.swift",
+    "sha256": "5653f3c47fd5733531c8e2ae82dfdb3254d8f6667d8c74d67ab060c3b0c5f634"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/LocalProfileAvatarView.swift",
+    "sha256": "2427cc16ffcb00b09809b826560d920a3389014234c6c9bdb3e84fc0eb0af320"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/LocalVideoAsset.swift",
+    "sha256": "d3bc7e070e08aebf7e87dfb1729f0fdfbe36720bbda55361502155cbb5cf4a33"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/MemoryCalendar.swift",
+    "sha256": "95062922b48a1874096640d39c1a472f838c387c16189a326fd97f40cd5a13d8"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/MemoryTag.swift",
+    "sha256": "027a1e15d8fcc41a8e4ed2ddf134aeb1dd947ebc4b525b65047bbe20f9043168"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/NexleapLaunchSplash.swift",
+    "sha256": "063ff4b2e58041c08c296c4c8fb455ea79271be62d5112a01a0d295bbd1969c3"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/NexleapLogoutSheet.swift",
+    "sha256": "b20f7bd1e0a17afaeb052f5ab4762e6bc67ea8d11df4df640e11bb11ae8486c3"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/NexleapMediaOverlay.swift",
+    "sha256": "78ac083227ddb2a834853734b3dfd730cafe80ca395d67bb254eb0dc12c6d033"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/NexleapOneMark.swift",
+    "sha256": "1ddf803975100b464aa03ef3f5768ef57675f7474695967d0e603dd5a10a7ac2"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/NexleapWordmarkView.swift",
+    "sha256": "77653524e72654f6586585c7a14b68bb129b8dec88c21a1a7d2b6cb79ac867cc"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/SmallMemory.swift",
+    "sha256": "258a59c8ca690865a81d61bd90a9c576ccf6eb647b4d9a6d624fdbbcec1f1fb4"
+  },
+  {
+    "path": "DiaryOneProductUI/Components/YourStoryEditor.swift",
+    "sha256": "e56d8e0e974c2b382b339f0d5d4110310682b6f434e1190423b1f4fae98ee650"
+  },
+  {
+    "path": "DiaryOneProductUI/DesignSystem/D1DesignTokens.swift",
+    "sha256": "096c8a33612717169ba04b73e597f55a7db4196de888b8f8858247fec528a130"
+  },
+  {
+    "path": "DiaryOneProductUI/DesignSystem/D1NavigationPreferences.swift",
+    "sha256": "06ea7c60dc082b2330e58fe534c61e7450307d5864807842cacf729835a34f3f"
+  },
+  {
+    "path": "DiaryOneProductUI/Fixtures/Build1Fixtures.swift",
+    "sha256": "4606146a49a9a647de68202a94aca4f961a5fc8017ffcd396b243bf3f5b9cf63"
+  },
+  {
+    "path": "DiaryOneProductUI/Fixtures/DemoLibrarySession.swift",
+    "sha256": "2ee0c14e44c8e0c04298ede44fb1e0e630660f63ced5e483ef7b3a6fdc48abaa"
+  },
+  {
+    "path": "DiaryOneProductUI/Fixtures/NexleapDemoCatalog.swift",
+    "sha256": "2558a0120a49b9ed224dc8ad3cfa199dd431a046be5fda3fb9c2b4ff782d37d0"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/ChapterFeedback.swift",
+    "sha256": "beada74ed534c6721ea61916f7a2446974fd50bc433acf18289953bd2396b4a6"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/ChapterLoopCoordinator.swift",
+    "sha256": "72815488718d8a92b88cfbc74ea0e734b1644231fa0de885fbc787cd61f50f00"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/DemoLayoutMetrics.swift",
+    "sha256": "e5e31577b494970558595ddbb396dff54ffce9258c1f2d19c139ae29bc77d813"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/DeviceIdentityPresentation.swift",
+    "sha256": "59b66089245662e86c098f84b2cbd322f0e61ff6886e0063f76ff16ecfba21f4"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/DevicePreviewController.swift",
+    "sha256": "5083905b195206dcec6284d8e5aa6c13712c0e1b08d6e58a9df60689f65bc200"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/DiaryPresentationStore.swift",
+    "sha256": "0aa49ee623641ad93598f770108506af825d7df9b3d06b8821df3b5dab1fc554"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/DiaryReadingPosition.swift",
+    "sha256": "8f8051e78def318dfc547375c6bda82d0aac6b83a451b02ab017be64337b21ea"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/FrontendReviewBuild.swift",
+    "sha256": "6b826b012c69e8401bb477a75676cc420fea9f33e6884e5fa798b9c1080c379d"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/InlinePlaybackController.swift",
+    "sha256": "7e8fa64f0875eaf9b515d67ec9c88a96465a61daf011f717486bbc4bbb2f66e2"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LifeImportStatus.swift",
+    "sha256": "b56c8df2e4136dfaff867b47ccc6fca50534c346ddafa7815e477a9621739225"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LifestyleSeriesVM.swift",
+    "sha256": "e583c725903e4c4dfe9cbc47d6c39b16e78ea480e6c1c8f014e18dcf0961649d"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalDevicePreferences.swift",
+    "sha256": "b290f5f13b541ebe6fbf63969599f0719b2db62f7cb6365aa9625fae93492736"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalDisplayPreferencesStore.swift",
+    "sha256": "cff044e01499d0851ba182b067c068d07db6b7420c4ac7e93edead60ed0cebb6"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalMemoryPreferencesStore.swift",
+    "sha256": "6fd8cc0a2e9dbf97e63f896fccb229e274d97b79eed79db2e3a6a8a7ea4d3f96"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalNotificationPreferencesStore.swift",
+    "sha256": "070fa8b0ea98882b79e746881d3b8cb87e52a3c871aa60b832ae2edce3a22a4d"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalProfile.swift",
+    "sha256": "0055e26d7707d6b79a72be440927bfb89e883d6a87181095892595f2538874fc"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalProfileAvatar.swift",
+    "sha256": "cf7e0cd7410ca3e37eec19e1bec23f291286f75fa1ea83fb88ea6194719b6a4a"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalProfileEditorModel.swift",
+    "sha256": "2567d0254eaa647fde2c9ef0658012c110758c56205d2fc99fad5ab5c96b7f73"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/LocalProfilePresentationStore.swift",
+    "sha256": "ac88443c12624fb413a6958a3bf31066b4883b646b375c2e4bf1ea121cf72ab4"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/MemoryDetailModels.swift",
+    "sha256": "8c5705b26367950a01a7f2267ef1f58ef79c6588e156616b33c727589235c7b6"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/MemorySearchPresentationStore.swift",
+    "sha256": "4ecf457599f34734359e3926bf68f529b71f00c799dac6c803c7a2e64096d86f"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/Nexleap1029Settings.swift",
+    "sha256": "5b34a3d097b18e0cc4f2ab289b21c38076e99752d6ada118998a4aec895699f0"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/NexleapIdentity.swift",
+    "sha256": "9bfe180a6cfbd55499c96dd5d42982ef6e0847cb8775435ef245229084b3c627"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/ProductViewModels.swift",
+    "sha256": "08aac057cb9d62e63ef0466351af3af4a3b17d8ffeced965712af1568e6d1349"
+  },
+  {
+    "path": "DiaryOneProductUI/Models/UserStoryEditorModel.swift",
+    "sha256": "ed16d751514a9e41a250aa71740607029ebc67cf8ba92b00483918ac5bed5db3"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/Contents.json",
+    "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1AccentFill.colorset/Contents.json",
+    "sha256": "aeebec375d4f5a99e79d369625d6da44764204a5cc52e9260c01bdff53fc9a3f"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1AccentSubtle.colorset/Contents.json",
+    "sha256": "704545ca07aaea169d866b495fe0be8d4bc06dadffa7baaf616b9d84679ffc8e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1AccountGlyph.imageset/Contents.json",
+    "sha256": "e11df025191575b450ddcb65370947a8d5036fdd53d671f75bb06556612c8ada"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1AccountGlyph.imageset/D1AccountGlyph.svg",
+    "sha256": "27312ad5e371861870cc0fe105586355a07d1645680f3d3f7c22fc924317a214"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1BackgroundBase.colorset/Contents.json",
+    "sha256": "067d7f21dfac7169e3284c6349bfcf161e57b63082c68388ddadd3804a023994"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1BackgroundElevated.colorset/Contents.json",
+    "sha256": "04545e8d363b413a79ef83465fb9551bd314338544aa2c782d8d28501f4267d5"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1BackgroundSubtle.colorset/Contents.json",
+    "sha256": "7b38c2c90a492226062b1023cfb149ad0c0a5b33c8f80446a67f8b3620399f9f"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1BorderSubtle.colorset/Contents.json",
+    "sha256": "b995d0b9f4742b3e856846dabb0017013ad02815a44b148710d28aa8b0ef62a1"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1ButtonInk.colorset/Contents.json",
+    "sha256": "e7060524cced4ae8d29810ab2d4de04ef12cd56ee5116130c5eaf5c1f7a61de6"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1CapturedPlaceholder.imageset/Contents.json",
+    "sha256": "8e8b7ce316e7f8b846853201431f66b71ad55a3ead4f5cb8a8e56df1c40cb7ca"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1CapturedPlaceholder.imageset/D1CapturedPlaceholder.svg",
+    "sha256": "3611e49d601051759fd473c05a255cc39ed2ed9d2f0b044d3ece54326ebf4ec5"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1ChapterCircle.imageset/Contents.json",
+    "sha256": "96958fb0ff72e2af5df5d070d2a97ada3c5f9a99d1898576fe4ccb63a2c7e71e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1ChapterCircle.imageset/D1ChapterCircle.svg",
+    "sha256": "03610718d07d503e1960c79b24444016355b2c230bbf6da08a974b7b363fc558"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1ChapterEllipse.imageset/Contents.json",
+    "sha256": "755cb7ef7c5114f76f97bd40b29d99035792fc3bc7e669430aa53cd96ea61744"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1ChapterEllipse.imageset/D1ChapterEllipse.svg",
+    "sha256": "0d237393025ff8c223d0a303296011282533e99de2eac7293c92b3e2825bf97d"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1ConnectionBroken.imageset/Contents.json",
+    "sha256": "e6990c53a62b35de984a053a3d983e7c788a2412bfba3d4cf5e0b8881f453c21"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1ConnectionBroken.imageset/broken-link.svg",
+    "sha256": "0bdc3fcf09af777d778a5a9b8aa24d2efbad13ad324fe50b179042feb8ac071e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceGlyph.imageset/Contents.json",
+    "sha256": "20f2728d7590309b770361da86a7d3c0cd3377cdbcd02d28d38823ad33b05a64"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceGlyph.imageset/D1DeviceGlyph.svg",
+    "sha256": "8b07b7fd227f6e4e3e24a5f72b1ae88b24f7252e3190f1c607dba22cef39cd54"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceSettingsGlyph.imageset/Contents.json",
+    "sha256": "04fd13078fbefd5dfb56c807c91cbdd743f25a4c9625d17ebf86a5054939dd06"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceSettingsGlyph.imageset/device-settings.svg",
+    "sha256": "2ed807566fa7fc00c06ef377ab0e65e81c18dfe41a09ff1a3b3c3e4bfc32760e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceTabB.imageset/Contents.json",
+    "sha256": "959681b871d2bb161f4ea2b4c3fbfaa54f7f3d98997cceb24412c196af687bc8"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceTabB.imageset/D1DeviceTabB.svg",
+    "sha256": "d1c011c20c6d9e1de757529f05e0c8fd298515f63eda33d4af7e8c428d5f47c2"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceTabBSelected.imageset/Contents.json",
+    "sha256": "9ac1f1389961e7f97f0506791ac0bf74d570a00e7673e581b1acc698a5e31ed7"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DeviceTabBSelected.imageset/D1DeviceTabBSelected.svg",
+    "sha256": "c4d45dafecb596fd2093ef064c1ca3d330302e84abcaf59518621f92d4011c4d"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DiarySearch.imageset/Contents.json",
+    "sha256": "3df60641dd50ceda5baaa1a7835627d0d489a62dff5436bf8c118908b34c7be3"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DiarySearch.imageset/D1DiarySearch.svg",
+    "sha256": "293f44e3fb4731e0607ad5b7b28d0f33bf6587f5483a9b04d196a5de5c201738"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DisconnectedProduct.imageset/Contents.json",
+    "sha256": "3a915e5e211f908fda6dbf375e30f51b806db2dd932ab6809dff48e1bd7b2996"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1DisconnectedProduct.imageset/D1DisconnectedProduct.svg",
+    "sha256": "5da889bd538414b4875fba3154cba082a9d8e992b498e07282f7e681dcec0d5b"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1LifeTabB.imageset/Contents.json",
+    "sha256": "7a651c62c4c51b97c4061ed5162e50a0857eedfe42003e6a3a56dabea73c770c"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1LifeTabB.imageset/D1LifeTabB.svg",
+    "sha256": "a447cfa22758e5c74ae4e36167bd767f6654565627e10d354ccbcc46e6056cb3"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1LifeTabBSelected.imageset/Contents.json",
+    "sha256": "93d8caa1dd011c37ae4739c8e3d93278d353dfca3b6907d547ca8d40bc7424c4"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1LifeTabBSelected.imageset/D1LifeTabBSelected.svg",
+    "sha256": "3f057894330bad8de3a971d2c7ce1f3b4452a694eef442bc82f81bde695d2f80"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MediaPlay.imageset/Contents.json",
+    "sha256": "ded0739b955ac5b4f6a372faabaa83c4d02f9efde95d40a3a1969b7f2716940c"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MediaPlay.imageset/D1MediaPlay.svg",
+    "sha256": "e5ba9a795d76752db769f349155494de7cc8d5e1ae90a48c14b4a956f334f0df"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MemorySearch.imageset/Contents.json",
+    "sha256": "e7d9bd0ccdf0925710c416b7d7b757618c8b7a55e472a7febf684ef507a3364c"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MemorySearch.imageset/D1MemorySearch.svg",
+    "sha256": "0e058dbebd379d5852446a92bfd0f1a4a9c7b6088ec716e06c82be72c2eef7b1"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MemoryTabB.imageset/Contents.json",
+    "sha256": "6c215f513b5ecbca783c383841ad7d7879fb8f3efd8dee5ef9ee45f897ca1a13"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MemoryTabB.imageset/D1MemoryTabB.svg",
+    "sha256": "64a3ee6a11d7bc5491d2bf2d5bb47f1617519fa0420ba3bc0073c158ed3f6474"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MemoryTabBSelected.imageset/Contents.json",
+    "sha256": "c15bd70bbaf1e3dd4806aac28644cf905f05f75ef27b997b9fe714cf406151e6"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1MemoryTabBSelected.imageset/D1MemoryTabBSelected.svg",
+    "sha256": "aeec7d0e83478c6c39561d500364b90b62c7a10c8754e0d81578d9b9331bef41"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1NexleapDevice.imageset/Contents.json",
+    "sha256": "ca481ac8b8059b607c0721c7cb957ea52a0b279875b9b081f5e473a31f787178"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1NexleapDevice.imageset/nexleap-one.png",
+    "sha256": "46bbb9f1211510dff755bdacffff07b0f3079ffd1ab7bf0e70043216dfbae65e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1SettingsChevron.imageset/Contents.json",
+    "sha256": "dca21b51d4ba0c97b0480ce5b9d5f0abdfb8e3590f6a7a243596e80d7167b2cf"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1SettingsChevron.imageset/settings-chevron.svg",
+    "sha256": "347bb636145035d3f46c85b15e131ceb2a6bcb37a26048f167370693fc537cd7"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1StatusDanger.colorset/Contents.json",
+    "sha256": "51de8181c2d7fccf9a84bef138d360a8c0eacc2598f89b7ecc314c3d077702bd"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1StatusSuccess.colorset/Contents.json",
+    "sha256": "d85760344302da1eb167ff98547d5bafe488b4ac376aa1a6a115ce5cbf27efa4"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1StatusWarning.colorset/Contents.json",
+    "sha256": "a040b983de7897240266befa37b44429f882df01e2d323cedbf8f32ea2727566"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1TextPrimary.colorset/Contents.json",
+    "sha256": "eaeb215fd1e688696f2a3e577906cb6671c865c4ef5d2f515239570a0e9237f2"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1TextSecondary.colorset/Contents.json",
+    "sha256": "0b698c43db77078c2c2906518402a4c28b86f062f1406d52dd7c09dbfd4afa78"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/D1TextTertiary.colorset/Contents.json",
+    "sha256": "0476f3258605c98e26b90a16aff29a9d691104820e592779e8a21b4ba301bd64"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapAppIcon.appiconset/Contents.json",
+    "sha256": "322f1cd44b4ec8676e7130bb50d23b7a787eb4dec234856438761054a16ef5ab"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapAppIcon.appiconset/NexleapAppIcon.png",
+    "sha256": "366485649a1d3c13908a606e838fc52a242a60f22f0879b8c7a0e286ab2a21cd"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapCloudStorageIcon.imageset/Contents.json",
+    "sha256": "324b14f65e0df7dd81b827885576cfd8762cb5c59a55fd4bfce4a3916090b851"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapCloudStorageIcon.imageset/icon.svg",
+    "sha256": "b42c7ac298eaf95dbcfda2efd8163916ab1afacdfca45c36cc1a1977f7c3d844"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapDeviceStorageIcon.imageset/Contents.json",
+    "sha256": "324b14f65e0df7dd81b827885576cfd8762cb5c59a55fd4bfce4a3916090b851"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapDeviceStorageIcon.imageset/icon.svg",
+    "sha256": "685894dba9248cd632cc8c8b0d7c3b6ea3e10986e22ad364e7a9f7f0999bc4ec"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapLaunchBackground.colorset/Contents.json",
+    "sha256": "007ba2909380b6bc9481187281d4efe22349f96dc88979af51da1458588fb6c4"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapOneMark.imageset/Contents.json",
+    "sha256": "811f0f47f6fb8371eb0b7cb2cc4f4df7edcd1f482ec541ec229d7a41d359b203"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapOneMark.imageset/black.png",
+    "sha256": "f9d1bc49821b4ad36a49e50d046d9efd1c2b5d1d1cc7755fbd677a242a17944e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapOneMark.imageset/white.png",
+    "sha256": "d88ec76961dab6952ef3fc08d56552ee6a3aa8168015ea2e3bca50ae97a78f2a"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapVideoPlay1029.imageset/Contents.json",
+    "sha256": "808811ec8b280921b33f4d98a6480eb787c874962911abf71cd6c515c1c49701"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapVideoPlay1029.imageset/play.svg",
+    "sha256": "eb9327bf2bb65a9c62bb253fc2299f59a74364c9cb4eb14aea4a4e6abfcb96c2"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapWordmark.imageset/Contents.json",
+    "sha256": "e6b5b96cfa2dbcce479d550d84388d26fd6b257813443c5beab7d2f8ca957c0a"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/D1ProductAssets.xcassets/NexleapWordmark.imageset/NexleapWordmark.png",
+    "sha256": "3013d569f7065bb52756e26cfa7c434aeedccb24258555dad4169aedec72ef8d"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/hero-poster.jpg",
+    "sha256": "6849192831397f83837d05bf4189665932fad8b17a07cc7252a1e48ba13e8f4f"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/hero.mp4",
+    "sha256": "e194509d0fb9c2ed97ed261680ebc0faba3bfbfb1361b3348a49434325e4cd45"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/live-01-poster.jpg",
+    "sha256": "fc937b6339f761a69d29557c0a134410db159bb256a1e4e180f84d477e02f2e0"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/live-01.mp4",
+    "sha256": "a8b860498ca8583d6ddbef6345c30f0b3b07172f950c7baf61c135df402ccc25"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/live-02-poster.jpg",
+    "sha256": "ba9bdfe80237648404878d107ef31cee4c5189ae2bb1154df88c54654214900e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/live-02.mp4",
+    "sha256": "f90bd2888aae7b44756a7ecae31b39c6a16b1585e8294c13cf047dc5c4f5987b"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/photo-01.jpg",
+    "sha256": "c09ba62b565d4f99b948379e4d089d28b2ee33c621e4a63cb87a5460f2472017"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/photo-02.jpg",
+    "sha256": "a67d1615dc9e6ac5be17871051cd56c69c29970ebed8cd0ccbe71e5b0069abc5"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/video-01-poster.jpg",
+    "sha256": "89c436baca47e3d0522a0771e49be0177850c11ddb8102180f124d5a88007b25"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/video-01.mp4",
+    "sha256": "9672a31e4bbebcc992e20db1c0ca233ad5422ec5981664eeafbe59c3ade032d0"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/hero-poster.jpg",
+    "sha256": "04e39e96df84c4f53cdd27ab37fa9a92ab4d197729621ec01ddba29942c86989"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/hero.mp4",
+    "sha256": "0849850040cd239e04d7d2d3a5786c561e28435e9266e7ef41119c37632ccbdd"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/live-01-poster.jpg",
+    "sha256": "87c49793aa5c4040bc19739479764a08c8ffa44c93eafca0917456abcd7f9cff"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/live-01.mp4",
+    "sha256": "cfed18f0983102246164b9711d9d9b1dd1e91130cb93e3d9e08b0a3a69a0b315"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/live-02-poster.jpg",
+    "sha256": "aad767f790f4c6e039646c7a588ae7b7f92fb97d3708319c0937f81cbdb68d82"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/live-02.mp4",
+    "sha256": "596136d184dab1d993179fff6860058be612769a507ecb8ece6f59f1db32b0fc"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/photo-01.jpg",
+    "sha256": "de1927e34a8ba3a96eb25d4973cd46faf4ba3945122aff8bccebfd57441c6a7a"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/photo-02.jpg",
+    "sha256": "c8067a21adf8ff18e83515e3511663e733c05a8f966783f032fb730eb24b0d4e"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/video-01-poster.jpg",
+    "sha256": "538dbd6823145c69a29dfaf988ba72d009eb5ada0032c04c0158c4096964f6c8"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/video-01.mp4",
+    "sha256": "5166e7101b1dfd30f0aa133e978100aa6a535afda15bcb307fff7be6c3920e3d"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/hero-poster.jpg",
+    "sha256": "bc4b197502c0a09b051bafe1a2deba437ce806628aeab395162b154006f59050"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/hero.mp4",
+    "sha256": "7e05bb2e536fb24c1d69a6ccf02e8c1768f471c438a03571f9f9341c7dba45e3"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/live-01-poster.jpg",
+    "sha256": "d0aaa3b949775515d217565a1483e810f819f1bbf4277b4378b347fa07b1b71a"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/live-01.mp4",
+    "sha256": "b7cfb1e27f5cc44484a5fdbae2d70db4275c9490def7c54c0ded15c0ecb9b9d8"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/live-02-poster.jpg",
+    "sha256": "9fc16e9cf84186bf3c8cb79ac0b8587f7fbe97760ae2a66eb73c40a5e97cd521"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/live-02.mp4",
+    "sha256": "0aa2af7439d9f8a60ae593d0023ad4afd54a78221d0a46af9d8f1518d959d923"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/photo-01.jpg",
+    "sha256": "3ab36576b422894666cf3da18907c58422de7d8a8cb71455b214ddc0cb2c00b8"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/photo-02.jpg",
+    "sha256": "db314330b4fd99004dfbf07ab72cb7d299cf044fd301656dc81d8eea2f95b693"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/video-01-poster.jpg",
+    "sha256": "05720095b0b125b589a077554101cefee8570489b66364f802370a0e03ac4935"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/video-01.mp4",
+    "sha256": "ba05d8719736f94ab4938cb9f074efab839e621aeb4a00eab6e08f17acadd4af"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/chapter-manifest.json",
+    "sha256": "0ea828830089be2c39ec0d5c46d78f384e783c76b1769abf23e9866b6cc04651"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/recap.mp4",
+    "sha256": "e04def1dba4b422d368fa443f7e39ce7aa8bedc595f122cf5cdc0ea82b50cbf5"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/en.lproj/Localizable.strings",
+    "sha256": "2ee09be814dc84056eb509ed77c042b81ae9df3b9e53ca73e1433387e8b87803"
+  },
+  {
+    "path": "DiaryOneProductUI/Resources/zh-Hans.lproj/Localizable.strings",
+    "sha256": "a97cdcb63e9a835738d1914595b9f3cf8cca7d4572f1764b61fa82919eafe70f"
+  },
+  {
+    "path": "DiaryOneProductUI/Root/DiaryOneProductRootView.swift",
+    "sha256": "b6cb5c9936322015f932a1769f1d47cd5e40511499f709c304d773d20f01e3cb"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/AccountDisplaySettingsViews.swift",
+    "sha256": "aea18b445fa4617a2604f04654bda2df9d64aab00e3bd4c7067634617e72bd87"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/AccountHomeView.swift",
+    "sha256": "dd28658707af2692eb353d709144dbf686249f51fce8d739044d9dba921334a0"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/AccountLocalSettingsViews.swift",
+    "sha256": "297746195acb043d6d3203a85789e0b8385e8022bf02ca6c87a546cbff16b888"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/DemoMemoryCollection.swift",
+    "sha256": "8e3351aaf6faa516a8f0c4038edddb33237f8bb5a26c36ee083360201b6e3db8"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/DemoMemoryDetailView.swift",
+    "sha256": "aa869bd735e1e68a96efcd877db8533a2eed70628cb203ca4c479b3e79bb0a0b"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/DeviceDisconnectedView.swift",
+    "sha256": "7d1572b621d08202a3ab98b476b4f67e2b2c538e6bc320a349b22cb1ccc81810"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/DeviceSettingsView.swift",
+    "sha256": "4f4df729176b11dc2fd3052e3349bf3518268f68c6bc72a1d0df06b4fc3d8ed6"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/DiaryHomeView.swift",
+    "sha256": "a1d02d0d36d4cabb2b846206363642ebba7c2c5e28d4d219871ce02d929da596"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/LifestyleAtlasViews.swift",
+    "sha256": "f1569fd5e0cef2c64eb34b89e9c79117b698d8ccbd0f1f42a7f0b7e400c0b5fe"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/LocalProfileEditorView.swift",
+    "sha256": "b4e35d54a445c0d14799f0e04f850f6a2448d707e4fae433442674ad76f4d39d"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/MemoryDetailView.swift",
+    "sha256": "c116d4ac39fa9f1ad078311356e251b0e2c87176bd00c9b2945eaea99f86074e"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/MemoryHomeView.swift",
+    "sha256": "b71017710a1bda47d1105572623c9bc2008c69b30426dc6476a8b6530e4a9aac"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/MemorySearchView.swift",
+    "sha256": "8b526d34a8ba5e797bb92b30dd46695a58fe9dad7ea7dc89533c92fce923bf33"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/Nexleap1029SettingsViews.swift",
+    "sha256": "7635e48f20eb2017f7f27dc3be2fe86b4d9a7e257df748ea5c38c49b9012a85e"
+  },
+  {
+    "path": "DiaryOneProductUI/Screens/NexleapEntryView.swift",
+    "sha256": "abc410497a2edfd622c336de14598f95badedf829d84ad6f89a821f76e3ae332"
+  },
+  {
+    "path": "ProjectGuard/README.md",
+    "sha256": "df1cc0a40c2ec87545fbcec7ae6529d64e37c40e2aa9435b7c3117b20e772cd3"
+  },
+  {
+    "path": "ProjectGuard/accepted_project_state.sha256",
+    "sha256": "68bc17e766b94be5bbbaa00563ad4eb73642fcee67b3c03b1c7e53b2bf34508f"
+  }
+]

@@ -1,0 +1,106 @@
+const imgChoosePhoto = "https://www.figma.com/api/mcp/asset/3ae9ac90-b9e6-43a3-b443-a29f29a0329a.svg";
+const imgFrame = "https://www.figma.com/api/mcp/asset/a1ec1d75-acfa-42b1-9b36-38f879d12cae.svg";
+
+export default function LightEditProfileEn() {
+  return (
+    <div className="bg-[var(--base,#faf9f6)] relative size-full" data-node-id="2541:16309" data-name="Light / Edit Profile / EN">
+      <div className="absolute bg-[var(--base,#faf9f6)] h-[44px] left-0 overflow-clip top-0 w-[393px]" data-node-id="2541:16310" data-name="iOS Status Bar">
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[17px] left-[24px] text-[12px] text-[color:var(--ink,#171717)] top-[14px] w-[50px]" data-node-id="2541:16311" style={{ fontVariationSettings: '"wdth" 100' }}>
+          9:41
+        </p>
+      </div>
+      <div className="absolute h-[748px] left-[20px] overflow-x-clip overflow-y-auto top-[64px] w-[353px]" data-node-id="2541:16312" data-name="Scroll viewport">
+        <div className="absolute content-stretch flex flex-col gap-[var(--d1-layout-content-gap,16px)] items-start left-0 overflow-clip top-0 w-[353px]" data-node-id="2541:16313" data-name="Screen content">
+          <div className="content-stretch flex h-[44px] items-center justify-between overflow-clip relative shrink-0 w-[353px]" data-node-id="2541:16314" data-name="Navigation">
+            <button className="block cursor-pointer overflow-clip relative shrink-0 size-[44px]" data-node-id="2541:16315" data-name="Back · 44pt target">
+              <div className="absolute left-[10px] size-[24px] top-[10px]" data-node-id="2541:16316" data-name="Back">
+                <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Medium'] font-[510] justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--ink,#171717)] text-center top-[12px]" data-node-id="I2541:16316;2303:3531" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  <SFSymbol>{`Image(systemName: "chevron.left")`}</SFSymbol>
+                </div>
+              </div>
+            </button>
+            <p className="[word-break:break-word] flex-[1_0_0] font-['SF_Pro:Semibold'] font-[590] h-[24px] leading-[24px] min-w-px relative text-[17px] text-[color:var(--ink,#171717)]" data-node-id="2541:16317" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Edit Profile
+            </p>
+          </div>
+          <div className="overflow-clip relative shrink-0 size-[88px]" data-node-id="2541:16318" data-name="Avatar preview">
+            <div className="absolute left-0 size-[88px] top-0" data-node-id="2541:16319" data-name="Choose photo">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChoosePhoto} />
+            </div>
+            <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[33px] left-[44px] text-[26px] text-[color:var(--ink,#171717)] text-center top-[27px] tracking-[-0.2px] w-[88px]" data-node-id="2541:16320" style={{ fontVariationSettings: '"wdth" 100' }}>
+              G
+            </p>
+          </div>
+          <div className="content-stretch flex gap-[var(--d1-layout-content-gap,16px)] h-[60px] items-center relative shrink-0 w-full" data-node-id="2541:16321" data-name="Nexleap/Settings row">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['SF_Pro:Regular'] font-normal leading-[24px] min-w-px relative text-[17px] text-[color:var(--ink,#171717)]" data-node-id="I2541:16321;2480:5" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Change photo
+            </p>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] whitespace-nowrap" data-node-id="I2541:16321;2480:6" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ​
+            </p>
+            <div className="relative shrink-0 size-[16px]" data-node-id="I2541:16321;2480:7" data-name="Frame">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame} />
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[var(--d1-layout-content-gap,16px)] h-[60px] items-center relative shrink-0 w-full" data-node-id="2541:16322" data-name="Nexleap/Settings row">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['SF_Pro:Regular'] font-normal leading-[24px] min-w-px relative text-[17px] text-[color:var(--ink,#171717)]" data-node-id="I2541:16322;2480:5" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Remove photo
+            </p>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] whitespace-nowrap" data-node-id="I2541:16322;2480:6" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ​
+            </p>
+            <div className="relative shrink-0 size-[16px]" data-node-id="I2541:16322;2480:7" data-name="Frame">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame} />
+            </div>
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[17px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:16323" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Display name
+          </p>
+          <div className="bg-[var(--surface,white)] content-stretch flex flex-col gap-[var(--d1-layout-content-gap,16px)] items-start overflow-clip p-[16px] relative rounded-[var(--d1-radius-card,12px)] shrink-0 w-[353px]" data-node-id="2541:16324" data-name="Name input">
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[25px] relative shrink-0 text-[17px] text-[color:var(--ink,#171717)] w-[321px]" data-node-id="2541:16325" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Gordon
+            </p>
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[20px] relative shrink-0 text-[14px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:16326" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Your profile stays on this phone. Changes apply only after Save.
+          </p>
+          <div className="bg-[var(--ink,#171717)] content-stretch flex h-[48px] items-center justify-center relative rounded-[var(--d1-radius-card,12px)] shrink-0 w-[353px]" data-node-id="2541:16327" data-name="Nexleap/Primary action">
+            <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--button-ink,white)] whitespace-nowrap" data-node-id="I2541:16327;2480:3" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Save
+            </p>
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[20px] relative shrink-0 text-[14px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="2541:16328" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Leaving with changes asks before discarding.
+          </p>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--ink,#171717)] h-[5px] left-[129.5px] rounded-[3px] top-[837px] w-[134px]" data-node-id="2541:16329" data-name="Home Indicator" />
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / Metadata / 12–17 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 17, letterSpacing: 0), Nexleap / Chapter / 26–33 Semibold: Font(family: "SF Pro", style: Semibold, size: 26, weight: 590, lineHeight: 33, letterSpacing: -0.20000000298023224), Nexleap / Body/Story / 17–24 Regular: Font(family: "SF Pro", style: Regular, size: 17, weight: 400, lineHeight: 24, letterSpacing: 0), Nexleap / Caption/Primary / 13–18 Regular: Font(family: "SF Pro", style: Regular, size: 13, weight: 400, lineHeight: 18, letterSpacing: 0), Nexleap / Body EN / 17–25 Regular: Font(family: "SF Pro", style: Regular, size: 17, weight: 400, lineHeight: 25, letterSpacing: 0), Nexleap / Description / 14–20 Regular: Font(family: "SF Pro", style: Regular, size: 14, weight: 400, lineHeight: 20, letterSpacing: 0), Nexleap / Label/Action / 15–20 Semibold: Font(family: "SF Pro", style: Semibold, size: 15, weight: 590, lineHeight: 20, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Nexleap/Icon/Back
+**Node ID:** 2303:3530
+
+UI-REV-027. Canonical SF Symbol chevron.left. 24 pt visual slot; use within existing 44 pt action target. Product routing is owned by the parent, not this icon.
+
+## Nexleap/Settings row
+**Node ID:** 2480:4
+
+Settings row; 60pt target, native editable label/value, chevron 16pt.
+
+## Nexleap/Primary action
+**Node ID:** 2480:2
+
+Primary action, minimum 48pt height. Label exposed; one primary action per section.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,75 @@
+{
+  "schema_version": "DIARY_ONE_R31_VERIFICATION_STATUS_V1",
+  "release": "20261114_R31",
+  "release_status": "SOURCE_HANDOFF_READY_WITH_KNOWN_UPSTREAM_TEST_FIXTURE_OMISSION",
+  "frontend": {
+    "baseline": "nexleap-1029-main",
+    "source_files": 982,
+    "packaged_files": 982,
+    "missing": 0,
+    "extra": 0,
+    "changed_sha256": 0,
+    "modified": false
+  },
+  "packaging_entry": {
+    "directory": "nexleap-native-integrated",
+    "files": 837,
+    "changed_from_r30": 0,
+    "scheme": "DiaryOneNativeIntegrated",
+    "target": "DiaryOneInternal"
+  },
+  "product_contract": {
+    "default_mode": "native_v08",
+    "schema": "DIARY_ONE_X02_PRODUCT_PREVIEW_V01",
+    "policy": "EXPERIENCE_HIGHLIGHTS_NATURAL_COPY_V08",
+    "revision": "REGION_ACTIVITY_THEME_GROUPS_V08_R6_06",
+    "direct_vlm": "explicit_optional_mode"
+  },
+  "verified": [
+    {"suite": "BFF full", "passed": 696, "skipped": 7, "failed": 0},
+    {"suite": "Direct VLM + capacity + Sydney pre-cut", "passed": 55, "skipped": 0, "failed": 0},
+    {"suite": "checkpoint store Windows", "passed": 31, "skipped": 2, "failed": 0},
+    {"suite": "native helper scripts", "passed": 17, "subtests_passed": 24, "failed": 0},
+    {"suite": "native package static preflight", "checks_passed": 9, "checks_failed": 0},
+    {"suite": "frontend SHA-256 parity", "files": 982, "missing": 0, "extra": 0, "changed_sha256": 0},
+    {"suite": "Naisheng algorithms-only checksum", "files": 60, "mismatches": 0},
+    {"suite": "Naisheng algorithms-only offline smoke", "passed": 1, "failed": 0},
+    {"suite": "Naisheng OneCall service-source mapping", "source_files": 415, "missing": 0},
+    {"suite": "Naisheng OneCall interface documentation", "files": 8, "missing": 0},
+    {"suite": "Naisheng full-directory exact snapshot", "files": 787, "bytes": 10184815, "missing": 0, "changed_sha256": 0, "extra": 0}
+  ],
+  "algorithm_full_suite": {
+    "passed": 1449,
+    "skipped": 28,
+    "failed": 10,
+    "subtests_passed": 176,
+    "runtime_function_failures": 0,
+    "status": "UPSTREAM_TEST_FIXTURE_INCOMPLETE",
+    "shared_failure": "FileNotFoundError: tests/fixtures/product_phase10_media_boundary_r518.json",
+    "affected_test_file": "tests/test_product_chapter_media_coverage.py",
+    "source_evidence": "The referenced fixture is absent from E:/AI耳机/乃胜, its CHECKSUMS.sha256, SOURCE_MANIFEST.json, all local delivery ZIP files, and the wider E: workspace search. The test file is retained and the missing recorded data was not fabricated."
+  },
+  "r31_backend_delta": {
+    "changed_files_from_r30": 8,
+    "added_files_from_r30": 1,
+    "missing_files_from_r30": 0,
+    "scope": [
+      "chapter anchors and bounded final-copy evidence",
+      "batched V05 frame observation with legacy replay compatibility",
+      "transient transport retry without retrying permanent failures",
+      "V05 global chapter planning input",
+      "explicit empty-copy tombstones and S14 relation recovery",
+      "static temporal transition guard",
+      "dynamic chapter and staged-preview budget contracts",
+      "curated scene-library review asset"
+    ]
+  },
+  "not_verified": [
+    "macOS Xcode compilation",
+    "CocoaPods installation on the recipient Mac",
+    "Apple signing and archive validation",
+    "live production cloud deployment",
+    "real SMTP/OAuth/PostgreSQL/Redis/MinIO/Qwen end-to-end",
+    "real-device media quality and TestFlight publication"
+  ]
+}

@@ -1,0 +1,4 @@
+# Machine acceptance evidence retains the original serialized bytes.
+*.json -text
+*.multipart -text
+content_type.txt -text

@@ -1,0 +1,78 @@
+/* UI-DEV-052 — a field-guide shelf, subordinate to captured media. */
+.phone .atlas-module .section-head{margin-bottom:0;align-items:center}
+.phone .atlas-module .section-head h3{font-size:18px;line-height:24px;font-weight:600;letter-spacing:-.2px}
+.phone .atlas-see-all{font-size:13px;line-height:18px;color:var(--secondary);padding:8px 0 8px 12px;min-height:36px}
+.phone .atlas-intro{font-size:13px;line-height:19px;color:var(--secondary);margin:1px 0 14px}
+.phone .atlas-shelf{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-right:-20px;padding:0 20px 6px 0;overscroll-behavior-x:contain}
+.phone .atlas-shelf::-webkit-scrollbar{display:none}
+.phone .atlas-card{flex:0 0 158px;min-width:0;width:158px;padding:0;border:1px solid var(--border);border-radius:9px;overflow:hidden;text-align:left;background:var(--surface);scroll-snap-align:start;display:flex;flex-direction:column;box-shadow:none}
+.phone .atlas-card-image{position:relative;display:block;aspect-ratio:5/4;width:100%;padding:7px 7px 0;background:var(--surface)}
+.phone .atlas-card-image>img{display:block;width:100%;height:100%;object-fit:cover;border-radius:4px 4px 1px 1px;filter:saturate(.8)}
+.phone .atlas-index{position:absolute;left:13px;top:13px;display:grid;place-items:center;width:22px;height:22px;color:#fff;border:1px solid #ffffff9c;border-radius:50%;background:#0003;font-size:10px;font-weight:600;line-height:14px;font-variant-numeric:tabular-nums}
+.phone .atlas-card-copy{padding:12px 13px 11px;display:grid;gap:4px;min-width:0;flex:1}
+.phone .atlas-card-copy>small{font-size:11px;line-height:15px;color:var(--secondary);font-weight:500}
+.phone .atlas-card-copy>strong{font-size:17px;line-height:23px;letter-spacing:-.2px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone .atlas-card-foot{display:flex;align-items:center;justify-content:space-between;padding-top:7px;font-size:12px;line-height:17px;color:var(--secondary)}
+.phone .atlas-card-foot .icon,.phone .atlas-card-foot svg{width:13px;height:13px}
+.phone .atlas-library-intro{font-size:15px;line-height:23px;color:var(--secondary);margin:10px 0 24px;max-width:31ch}
+.phone .atlas-library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+.phone .atlas-library-grid .atlas-card{width:100%;min-width:0}
+.phone .atlas-library-grid+.atlas-caption{margin-top:20px}
+.phone .atlas-detail,.phone .atlas-library{padding-bottom:120px}
+.phone .atlas-detail .subnav{margin-bottom:10px}
+.phone .atlas-detail-cover{height:218px;position:relative;overflow:hidden;border-radius:10px}
+.phone .atlas-detail-cover>img{width:100%;height:100%;object-fit:cover}
+.phone .atlas-detail-cover:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#0007);pointer-events:none}
+.phone .atlas-detail-label{position:absolute;bottom:14px;left:16px;color:white;font-size:12px;line-height:18px;letter-spacing:.8px;z-index:1}
+.phone .atlas-detail-heading{padding:24px 0 22px}
+.phone .atlas-detail-heading>p{font-size:12px;line-height:17px;letter-spacing:.1px;color:var(--secondary);margin:0 0 8px}
+.phone .atlas-detail-heading>h1{font-size:28px;line-height:35px;letter-spacing:-.4px;font-weight:600;margin:0 0 12px}
+.phone .atlas-summary{font-size:15px;line-height:24px;color:var(--secondary);max-width:37ch}
+.phone .atlas-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:16px 0}
+.phone .atlas-stat{display:flex;flex-direction:column;gap:4px;align-items:flex-start;padding:0 12px;min-height:49px;text-align:left}
+.phone .atlas-stat:first-child{padding-left:0}
+.phone .atlas-stat+.atlas-stat{border-left:1px solid var(--border)}
+.phone .atlas-stat strong{font-size:25px;line-height:31px;font-weight:500;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+.phone .atlas-stat>span{font-size:12px;line-height:17px;color:var(--secondary);font-weight:400}
+.phone .atlas-section{margin-top:30px}
+.phone .atlas-section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;min-height:28px}
+.phone .atlas-section-head h3{font-size:17px;line-height:23px;font-weight:600;letter-spacing:-.2px;margin:0}
+.phone .atlas-section-head>small{font-size:11px;line-height:16px;color:var(--secondary);white-space:nowrap}
+.phone .atlas-section-head>.text-button{font-size:13px;line-height:18px;min-height:32px;padding:4px 0 4px 8px;color:var(--secondary)}
+.phone .atlas-species{display:grid;gap:0}
+.phone .atlas-species-item{display:flex;align-items:center;width:100%;gap:12px;padding:12px 0;min-height:66px;text-align:left;border-top:1px solid var(--border)}
+.phone .atlas-species-mark{width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;font-size:11px;line-height:16px;color:var(--secondary);flex-shrink:0}
+.phone .atlas-species-item>span:nth-child(2){flex:1;display:grid;gap:4px}
+.phone .atlas-species-item strong{font-size:15px;line-height:20px;font-weight:500}
+.phone .atlas-species-item small{font-size:12px;line-height:17px;color:var(--secondary)}
+.phone .atlas-caption{font-size:12px;line-height:19px;color:var(--secondary);margin-top:10px}
+.phone .atlas-place-list{display:grid}
+.phone .atlas-place{display:flex;align-items:center;gap:12px;min-height:48px;width:100%;text-align:left;padding:10px 0;border-bottom:1px solid var(--border)}
+.phone .atlas-place-index{font-size:11px;line-height:16px;font-variant-numeric:tabular-nums;color:var(--secondary);width:18px;flex-shrink:0}
+.phone .atlas-place>span:nth-child(2){flex:1;font-size:14px;line-height:20px}
+.phone .atlas-place>small{font-size:12px;line-height:17px;color:var(--secondary)}
+.phone .atlas-place .icon,.phone .atlas-place svg,.phone .atlas-species-item .icon,.phone .atlas-species-item svg{width:14px;height:14px;color:var(--secondary);flex-shrink:0}
+.phone .atlas-geography-line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--secondary);font-size:14px;line-height:22px}
+.phone .atlas-geography-line>span:last-child{font-size:12px}
+.phone .atlas-health-copy{font-size:14px;line-height:22px;color:var(--secondary);margin:0 0 10px}
+.phone .atlas-health-link{display:flex;align-items:center;gap:5px;min-height:44px;padding:8px 0;font-size:14px;line-height:20px;text-align:left;font-weight:500}
+.phone .atlas-health-link .icon,.phone .atlas-health-link svg{width:14px;height:14px}
+.phone .atlas-event-list,.phone .atlas-sheet-events{display:grid;gap:12px}
+.phone .atlas-event{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:0;min-width:0;background:none;border-radius:0}
+.phone .atlas-event>img{width:66px;height:78px;object-fit:cover;border-radius:6px;flex:none}
+.phone .atlas-event>span{flex:1;min-width:0;display:grid;gap:5px}
+.phone .atlas-event strong{font-size:14px;line-height:20px;font-weight:500;white-space:normal}
+.phone .atlas-event small{font-size:12px;line-height:18px;color:var(--secondary)}
+.phone .atlas-event>.icon,.phone .atlas-event>svg{width:16px;height:16px;color:var(--secondary);flex:none}
+.phone .atlas-about{min-height:44px;font-size:12px;line-height:18px;color:var(--secondary);padding:10px 0;margin-top:22px;text-decoration:underline;text-decoration-thickness:.5px;text-underline-offset:3px}
+.phone .atlas-sheet .modal-panel{max-height:70%;min-height:0}
+.phone .atlas-sheet .modal-heading h2{font-size:18px;line-height:25px}
+.phone .atlas-sheet .modal-content{display:grid;gap:16px}
+.phone .atlas-sheet .atlas-section{margin-top:0}
+.phone .atlas-evidence>img{height:180px;width:100%;object-fit:cover;border-radius:8px;margin-bottom:16px}
+.phone .atlas-evidence h3{font-size:17px;line-height:23px;margin:0 0 6px}
+.phone .atlas-evidence>p{font-size:14px;line-height:21px;color:var(--secondary)}
+.phone .atlas-health-sheet,.phone .atlas-about-copy{display:grid;gap:14px;font-size:14px;line-height:22px;color:var(--secondary)}
+.phone .atlas-city-list>p{font-size:16px;line-height:24px;padding:14px 0;border-bottom:1px solid var(--border)}
+@media(max-width:374px){.phone .atlas-card{flex-basis:148px;width:148px}.phone .atlas-card-copy{padding-inline:11px}.phone .atlas-section-head{gap:8px}}
+@media(prefers-reduced-motion:no-preference){.phone .atlas-card{transition:transform 170ms ease}.phone .atlas-card:active{transform:scale(.985)}}

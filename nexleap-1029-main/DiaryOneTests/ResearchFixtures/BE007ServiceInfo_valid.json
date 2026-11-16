@@ -1,0 +1,22 @@
+{
+  "contract_id": "diary_one_jobs_draft_v0.2",
+  "principal_id": "be007-app112-synthetic-principal-001",
+  "service_scope_id": "be007-app112-admission-scope-001",
+  "deployment_id": "be007-app112-offline-admission-001",
+  "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+  "accepted_profile_ids": [
+    "be007_app112_synthetic_admission_v1"
+  ],
+  "accepting_jobs": true,
+  "limits": {
+    "max_request_bytes": 327680,
+    "max_request_context_bytes": 8192,
+    "max_manifest_bytes": 2550,
+    "max_input_bytes": 29712,
+    "max_result_bytes": 1048576,
+    "max_assets": 2,
+    "max_frames": 2,
+    "max_queued_jobs": 1,
+    "max_active_attempts": 1
+  }
+}

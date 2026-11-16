@@ -1,0 +1,2 @@
+# Exact producer bytes are part of the Cloud 005 compatibility evidence.
+DiaryOneTests/ResearchFixtures/Cloud005_*.json -text

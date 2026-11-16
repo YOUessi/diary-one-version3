@@ -1,0 +1,104 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "1DA53F63-F9AE-41BB-805B-8811EA3C9D54.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Half-ZH-Dark_0_3A100B69-9142-48EA-A836-B5BC99FE575E.png",
+        "timestamp" : 1792740566.628
+      }
+    ],
+    "testIdentifier" : "APP119PresentationUITests/testChineseDarkHalfSheet()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP119PresentationUITests/testChineseDarkHalfSheet"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "11A2AD7B-86A5-4AAB-AE2A-CF69EB27B542.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Editor-Keyboard_0_678B4ACB-3104-4F2C-8971-F44ADDC79168.png",
+        "timestamp" : 1792740582.586
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "7EDF94C3-2DF7-4364-AC89-F9E0FBD91C54.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Half-EN_0_09D500D3-ADBD-4CF0-890A-55AC1B63DD19.png",
+        "timestamp" : 1792740578.391
+      }
+    ],
+    "testIdentifier" : "APP119PresentationUITests/testHalfSheetKeyboardDraftAndSave()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP119PresentationUITests/testHalfSheetKeyboardDraftAndSave"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "EB070756-36DE-48DC-9AD1-9A51175B29F9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Large-Type_0_39D51BA9-987D-41C1-88C8-FF836F46F8F7.png",
+        "timestamp" : 1792740596.588
+      }
+    ],
+    "testIdentifier" : "APP119PresentationUITests/testLargeTypeActionsReachable()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP119PresentationUITests/testLargeTypeActionsReachable"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "CB48109D-1B00-454D-B438-0C91A6C48A30.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Search-Restored-true_0_3D4BB58E-8ECF-45D8-8213-C4CC4C025972.png",
+        "timestamp" : 1792740609.43
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "8F11739A-39F9-4B91-85D8-C714FD7739B6.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Search-Keyboard-true_0_79C0ACC9-85F3-493B-AEFF-912D0C8EA370.png",
+        "timestamp" : 1792740607.114
+      }
+    ],
+    "testIdentifier" : "APP119PresentationUITests/testSearchChineseDark()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP119PresentationUITests/testSearchChineseDark"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "495E3C41-89D7-4F86-82E7-6FB20D2AF907.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Search-Restored-false_0_D9E14C94-0691-40C1-8F7D-495B4FD50A74.png",
+        "timestamp" : 1792740625.052
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "EE545A19-B21C-4238-B843-264197946C38.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "APP119-Search-Keyboard-false_0_3BC47DD4-0B38-4ABD-8F0C-0D36D2FA71D0.png",
+        "timestamp" : 1792740622.737
+      }
+    ],
+    "testIdentifier" : "APP119PresentationUITests/testSearchEnglish()",
+    "testIdentifierURL" : "test://com.apple.xcode/DiaryOne/DiaryOneUITests/APP119PresentationUITests/testSearchEnglish"
+  }
+]

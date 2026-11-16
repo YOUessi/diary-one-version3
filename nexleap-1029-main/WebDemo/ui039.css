@@ -1,0 +1,16 @@
+/* 039 is scoped to the preference editor and focus/keyboard presentation.
+ * Focus is a browser proxy, not proof of an iOS keyboard transition. */
+.phone .preference-sheet .modal-panel{height:50%;min-height:340px;max-height:calc(100% - 52px);padding:28px 20px max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column;overflow:hidden;background:var(--surface);color:var(--ink);transition:height 220ms cubic-bezier(.2,.7,.2,1)}
+.phone .preference-sheet .modal-heading{flex-shrink:0;margin-bottom:16px}
+.phone .preference-sheet .modal-heading h2{font-size:22px;line-height:28px;padding-right:40px}
+.phone .preference-sheet .modal-content{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;padding:0 0 4px;gap:16px;scrollbar-width:thin}
+.phone .preference-sheet .modal-field{flex-shrink:0}
+.phone .preference-sheet textarea{min-height:96px;max-height:200px;resize:vertical}
+.phone .preference-sheet .preference-actions{flex-shrink:0;align-items:center;gap:12px;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
+.phone .preference-sheet .preference-actions button{min-height:44px}
+.phone .preference-sheet.is-expanded .modal-panel{height:82%}
+.phone.input-focused>.tabbar{display:none!important}
+.phone .subpage:has(#search-input){padding-bottom:125px}
+@media(max-height:650px){.phone .preference-sheet .modal-panel{height:82%;min-height:0;max-height:calc(100% - 28px)}}
+@media(max-width:350px){.phone .preference-sheet .modal-panel{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){.phone .preference-sheet .modal-panel{transition:none}}

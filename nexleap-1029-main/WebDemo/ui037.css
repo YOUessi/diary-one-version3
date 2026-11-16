@@ -1,0 +1,44 @@
+/* 037 targeted corrections. Calendar, timeline and chapter composition unchanged. */
+:root{--connection-ok:var(--success-ink);--connection-off:var(--danger)}
+.semantic-tab,.semantic-tab .icon,.semantic-tab .icon svg{width:24px;height:24px;display:block;background:none;border:0;border-radius:0}
+.tabbar button .semantic-tab svg{stroke-width:1.7}
+.tabbar button[aria-current="page"] .semantic-tab svg{stroke-width:2}
+.device-page .product-hero{gap:0;padding-bottom:24px}
+.device-page .product-render{margin:8px auto 12px}
+.device-status-row{display:flex;align-items:center;justify-content:center;gap:4px;min-height:44px;margin:0 auto 2px;max-width:100%;font-size:13px;line-height:18px;color:var(--secondary)}
+.device-status-row button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 6px;border:0;background:transparent;white-space:nowrap;line-height:18px;font-size:13px;font-weight:400;border-radius:10px;transition:color 180ms ease}
+.connection-control{width:136px;color:var(--connection-off)}
+.connection-control.connected{color:var(--connection-ok)}
+.connection-control.connecting{color:var(--warning-ink)}
+.device-status-row .icon,.device-status-row .icon svg{width:17px;height:17px;flex:none}
+.connection-control.connecting .icon{animation:connection-turn 1400ms linear infinite}
+.connection-control span:last-child{animation:status-appear 180ms ease-out}
+.device-status-divider{width:1px;height:12px;background:var(--border)}
+.device-status-row .battery-control{width:81px;gap:6px;color:var(--secondary)}
+.battery-control.low{color:var(--warning-ink)}
+.battery-control.charging{color:var(--connection-ok)}
+.battery-control:disabled{opacity:1;color:var(--tertiary)}
+.battery-glyph,.battery-glyph svg{width:26px;height:18px;display:block;flex:none}
+.battery-value{min-width:31px;text-align:left;font-variant-numeric:tabular-nums}
+.device-page .product-name{display:block;margin:0;text-align:center}
+.device-page .product-name h2{font-size:23px;line-height:30px;font-weight:600;letter-spacing:-.25px;overflow-wrap:anywhere}
+.device-page .sync-card{margin-top:0}
+/* Common one-line subpage title. Chevron keeps its 44-point independent target. */
+.subnav,.subnav.left,.device-settings-page .subnav{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:6px;min-height:56px;margin-inline:0}
+.subnav .icon-button{display:flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;padding:11px;margin-left:-11px}
+.subnav h2,.subnav.left h2,.device-settings-page .subnav h2,html[lang="zh-CN"] .subnav h2,html[lang="zh-CN"] .subnav.left h2{min-width:0;flex:1;margin:0;text-align:left;font-size:17px;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overflow-wrap:normal}
+.subnav .icon,.subnav .icon svg{width:20px;height:20px}
+.lifestyle-list{display:grid;gap:10px}
+.lifestyle-row{display:flex;align-items:center;gap:12px;min-height:84px;padding:8px;background:var(--surface);border-radius:12px;text-align:left;width:100%;color:var(--ink)}
+.lifestyle-row>img{width:68px;height:68px;flex:0 0 68px;border-radius:8px;object-fit:cover}
+.lifestyle-row>span:not(.icon){display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.lifestyle-row strong{font-size:16px;line-height:22px;font-weight:550;letter-spacing:-.1px}
+.lifestyle-row small{font-size:12px;line-height:17px;color:var(--secondary)}
+.lifestyle-row>.icon,.lifestyle-row>.icon svg{width:16px;height:16px;flex:none;color:var(--tertiary)}
+.lifestyle-description{margin:4px 0 20px}
+.lifestyle-page>.search-results{margin-top:12px}
+:lang(zh-CN) .subnav h2{letter-spacing:0}
+@keyframes connection-turn{to{transform:rotate(360deg)}}
+@keyframes status-appear{from{opacity:.55}to{opacity:1}}
+@media(max-width:360px){.memory-home [data-memory-module="lifestyle"] .section-head{gap:6px}.memory-home [data-memory-module="lifestyle"] .section-head h3{font-size:19px}.lifestyle-row strong{font-size:15px;line-height:21px}}
+@media(prefers-reduced-motion:reduce){.device-status-row button{transition:none}.connection-control .icon,.connection-control span:last-child{animation:none}}

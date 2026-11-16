@@ -1,0 +1,36 @@
+/* 034: presentation-only motion. Home, chapter and tab geometry stay inherited. */
+.motion-backdrop{position:absolute;inset:0;z-index:19;background:rgba(24,22,18,.15);pointer-events:none;opacity:0}
+.phone.motion-modal-active .motion-backdrop{opacity:1}
+.phone.motion-modal-active>.screen,.phone.motion-modal-active>.tabbar{filter:blur(4px)}
+.phone .modal-layer,.phone .modal-layer+.modal-layer{background:transparent}
+.phone .modal-layer{padding:0;isolation:isolate}
+.phone .modal-layer.motion-underlay .modal-panel{opacity:.82}
+.phone .modal-layer[data-motion-kind="info"],.phone .modal-layer[data-motion-kind="confirm"]{align-items:center;padding:24px}
+.phone .modal-layer[data-motion-kind="info"] .modal-panel,.phone .modal-layer[data-motion-kind="confirm"] .modal-panel{border-radius:22px;padding:26px 20px 22px;max-height:calc(100% - 48px);box-shadow:0 14px 45px #211d181a}
+.phone .modal-layer[data-motion-kind="info"] .modal-panel:before,.phone .modal-layer[data-motion-kind="confirm"] .modal-panel:before,.phone .calendar-sheet .modal-panel:before,.phone .aha-viewer .modal-panel:before{display:none}
+.phone .modal-layer[data-motion-kind="info"] .modal-heading h2,.phone .modal-layer[data-motion-kind="confirm"] .modal-heading h2{font-size:23px;line-height:30px;padding-right:34px}
+.phone .modal-layer[data-motion-kind="info"] .modal-heading,.phone .modal-layer[data-motion-kind="confirm"] .modal-heading{margin-bottom:18px}
+.phone .aha-viewer{align-items:center;padding:16px}
+.phone .aha-viewer .modal-panel{border-radius:24px;max-height:calc(100% - 32px);padding:22px 18px 24px;box-shadow:0 16px 50px #211d1820}
+.phone .aha-viewer .modal-heading h2{font-size:18px;line-height:26px;padding-right:36px}
+.phone .aha-viewer .modal-heading{margin-bottom:18px}
+.phone .aha-viewer .modal-copy{font-size:19px;line-height:27px;margin:18px 0 8px}
+.phone .aha-viewer .subtext{font-size:12px;line-height:19px;margin-bottom:18px}
+.phone .calendar-sheet{display:block;padding:0}
+.phone .calendar-sheet .modal-panel{position:absolute;left:16px;top:var(--calendar-top,132px);width:calc(100% - 32px);max-height:calc(100% - var(--calendar-top,132px) - 16px);padding:22px 12px 16px;border-radius:20px;box-shadow:0 14px 45px #211d1820}
+.phone .calendar-sheet .modal-heading{padding:0 8px;margin-bottom:12px}
+.phone .calendar-sheet .modal-heading h2{font-size:22px;line-height:30px;padding-right:38px}
+.phone .calendar-sheet .modal-close{top:12px;right:12px}
+.phone .calendar-sheet .calendar-grid{gap:0;grid-template-columns:repeat(7,minmax(0,1fr));margin:8px 0}
+.phone .calendar-sheet .modal-content{gap:4px}
+.phone .calendar-sheet .calendar-grid button{min-width:0;min-height:44px;width:100%}
+.phone .calendar-sheet .calendar-legend{font-size:11px;line-height:16px;margin:8px 6px 0}
+.motion-shell{position:absolute;overflow:hidden;background:var(--base);border-radius:24px;box-shadow:0 16px 50px #211d1820;will-change:left,top,width,height;pointer-events:auto}
+.phone .motion-shell>.modal-panel{position:absolute;inset:0 auto auto 0;margin:0;max-height:none;border-radius:0;box-shadow:none}
+.motion-source-image{position:absolute;object-fit:cover;z-index:2;pointer-events:none;max-width:none;max-height:none;will-change:left,top,width,height}
+.phone .modal-layer[data-motion-state="closing"]{pointer-events:auto}
+.phone .modal-layer[data-motion-state="closing"] *{pointer-events:none!important}
+.phone .modal-layer[data-motion-state="closing"] .modal-panel{overflow:hidden}
+.phone .modal-layer:focus{outline:none}
+@media(max-width:350px){.phone .calendar-sheet .modal-panel{left:6px;width:calc(100% - 12px);padding-inline:0}.phone .calendar-sheet .modal-heading{padding-inline:14px}.phone .aha-viewer{padding:12px}.phone .aha-viewer .modal-panel{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){.motion-shell{will-change:opacity}.phone.motion-modal-active>.screen,.phone.motion-modal-active>.tabbar{filter:blur(3px)}}

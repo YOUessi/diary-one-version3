@@ -1,0 +1,20 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local configuration and credentials never enter source control.
+Config/Local.xcconfig
+*.p12
+*.mobileprovision
+
+# Imported media, evidence, run traces, and user data are runtime-only.
+RuntimeData/
+Fixtures/Private/
+
+# Local QA result bundles and screenshots are not source inputs.
+artifacts/
+
+# APP120: private user-authorized presentation media, assembled locally only.
+DiaryOneInternal/Resources/NexleapDemoMedia.bundle/

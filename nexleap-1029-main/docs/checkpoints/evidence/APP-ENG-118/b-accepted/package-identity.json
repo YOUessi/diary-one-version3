@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-23",
+  "status": "Final B plus non-actionable import-status copy fix; simulator verified",
+  "bundle_id": "com.nexleap.diaryone.internal",
+  "display_name": "Nexleap",
+  "version": "1.1",
+  "build": "1023",
+  "derived_data": "/private/tmp/Nexleap038LaunchDerived",
+  "built_app": "/private/tmp/Nexleap038LaunchDerived/Build/Products/Debug-iphonesimulator/DiaryOneInternal.app",
+  "flags": [
+    "DEBUG",
+    "DIARY_ONE_INTERNAL",
+    "NEXLEAP_FRONTEND_REVIEW"
+  ],
+  "simulator": {
+    "udid": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+    "name": "iPhone 16 Pro",
+    "os": "iOS 18.3.1"
+  },
+  "installed_before_testing": "/Users/gordonhsing/Library/Developer/CoreSimulator/Devices/5533BC47-F129-4D4B-9187-8301DF2AEC4D/data/Containers/Bundle/Application/1E8E2828-2F44-4804-B99C-AB3B78843A9F/DiaryOneInternal.app",
+  "installed_after_testing": "/Users/gordonhsing/Library/Developer/CoreSimulator/Devices/5533BC47-F129-4D4B-9187-8301DF2AEC4D/data/Containers/Bundle/Application/99FCC95E-C4AD-44DF-999D-A7369BA33424/DiaryOneInternal.app",
+  "explicit_install_command": "xcrun simctl install 5533BC47-F129-4D4B-9187-8301DF2AEC4D /private/tmp/Nexleap038LaunchDerived/Build/Products/Debug-iphonesimulator/DiaryOneInternal.app",
+  "built_installed_before_installed_after_hashes_identical": true,
+  "sha256": {
+    "DiaryOneInternal": "845ccb5b2819797b1a6f2873f41c8bd93511e7fa03408e0e0ab060412b1108e8",
+    "DiaryOneInternal.debug.dylib": "489b6d128ed234c4d69dc0100886799b0ff33cb65e8e05b778ee68b851aa4fb3",
+    "Info.plist": "2b412ce27df2547b69d9793f208da8c84f9c24de8da1f013570cb21726c61025",
+    "Assets.car": "373ad25586db314f19548122a973602c3a8be8692973fca545fb3cf88b81b086"
+  },
+  "system_launch_color_name": "NexleapLaunchBackground",
+  "local_simulator_archive": "artifacts/APP-ENG-118/b-accepted/packages/Nexleap-1.1-1023-B-Accepted-Simulator-Debug.zip",
+  "archive_sha256": "50a16311889242e70e3801b48da253b137359fc0c8984e9075eeadcad06dfa7a",
+  "notes": [
+    "UI runner and final Internal app share one DerivedData. XCTest may reinstall its neighboring Internal package; the changed container UUID did not change executable, Swift code, Info or asset identities.",
+    "The final Internal action must be build-for-testing for unit validation. A preceding ordinary build removed the embedded test plugin; that packaging failure is retained and its retry passed.",
+    "This is a simulator archive, not an IPA or physical iPhone installation. Parent independently reported GD iPhone unavailable; no real-phone installation was attempted by this task.",
+    "No library import, media upload, backend or algorithm invocation was performed by these isolated UUID fixture tests."
+  ]
+}

@@ -1,0 +1,7 @@
+// Shared base configuration for both app targets. Keep this input outside
+// synchronized source folders so the input plist is not copied as a resource.
+GENERATE_INFOPLIST_FILE = YES
+INFOPLIST_FILE = $(SRCROOT)/Configurations/NexleapLaunchInfo.plist
+INFOPLIST_KEY_UILaunchScreen_Generation = NO
+// Internal target inherits this; consumer keeps its AppIcon target override.
+ASSETCATALOG_COMPILER_APPICON_NAME = NexleapAppIcon

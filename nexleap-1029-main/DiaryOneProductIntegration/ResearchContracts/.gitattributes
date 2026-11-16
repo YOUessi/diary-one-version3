@@ -1,0 +1,2 @@
+# Algorithm schemas are pinned by original-byte SHA256; never normalize their text.
+*.json -text

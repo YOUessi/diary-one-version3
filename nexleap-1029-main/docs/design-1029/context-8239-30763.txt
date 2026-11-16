@@ -1,0 +1,282 @@
+const imgStateOff = "https://www.figma.com/api/mcp/asset/ce397f81-e357-4e3a-b5c0-1e9f508630b3.svg";
+const imgNexleapOneCleanProductRender = "https://www.figma.com/api/mcp/asset/f0d80976-ef3b-4569-9c2a-5702468bb9dc.png";
+const imgVectorIcon = "https://www.figma.com/api/mcp/asset/af418a84-1259-4d91-a857-26da9ef69769.svg";
+const imgFrame = "https://www.figma.com/api/mcp/asset/0902a95a-c4a4-4a31-88d7-46f8a2de46d1.svg";
+const imgStorageIconLeadingEdge = "https://www.figma.com/api/mcp/asset/bff1e21e-bc1f-4f69-b88c-284a969f4e37.svg";
+const imgStorageIconLeadingEdge1 = "https://www.figma.com/api/mcp/asset/b0637e0f-fa5d-4382-b428-04fa2c9b7228.svg";
+const imgBLifeRest = "https://www.figma.com/api/mcp/asset/e781b5ba-ac07-4735-a306-feb589501571.svg";
+const imgBMemoryRest = "https://www.figma.com/api/mcp/asset/80da10b4-41a5-40a1-a433-6b5ca638b971.svg";
+const imgBDeviceSelected = "https://www.figma.com/api/mcp/asset/ffd90dfc-dfbe-4afc-9e58-1ebd79afab49.svg";
+const imgIcon = "https://www.figma.com/api/mcp/asset/59885841-8233-46cd-bfe7-c47526761678.svg";
+
+type NexleapAutomaticCaptureToggleProps = {
+  className?: string;
+  state?: boolean;
+};
+
+function NexleapAutomaticCaptureToggle({ className, state = false }: NexleapAutomaticCaptureToggleProps) {
+  return (
+    <button className={className || "block relative size-[44px]"} data-node-id="2480:9">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateOff} />
+    </button>
+  );
+}
+
+export default function LightCaptureModeSheetEn2Min() {
+  return (
+    <div className="bg-[var(--base,#faf9f6)] relative size-full" data-node-id="8239:30763" data-annotations="Confirmed physical control only. 20°/step, cyclic four slots. Default Photo is not a reboot/reset rule. Only long slot is configurable. Save requires device acknowledgment; no remote recording trigger implied." data-name="Light / Capture mode sheet / EN / 2 min">
+      <div className="absolute bg-[var(--base,#faf9f6)] blur-[3.5px] h-[852px] left-0 overflow-clip top-0 w-[393px]" data-node-id="8348:24729" data-annotations="演示允许点击切换状态；量产只能显示真实设备事实。状态、电量、同步、开关下发需设备回执，见 D16。" data-name="053 / Blurred original Device">
+        <div className="absolute bg-[var(--base,#faf9f6)] h-[44px] left-0 overflow-clip top-0 w-[393px]" data-node-id="8348:24730" data-name="iOS Status Bar">
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[17px] left-[24px] text-[12px] text-[color:var(--ink,#171717)] top-[14px] w-[50px]" data-node-id="8348:24731" style={{ fontVariationSettings: '"wdth" 100' }}>
+            9:41
+          </p>
+        </div>
+        <div className="absolute h-[698px] left-[20px] overflow-x-clip overflow-y-auto top-[44px] w-[353px]" data-node-id="8348:24732" data-name="Scroll viewport">
+          <div className="absolute h-[750px] left-0 overflow-clip top-0 w-[353px]" data-node-id="8348:24733" data-name="1029 / Device composition">
+            <p className="[word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[38px] left-0 text-[30px] text-[color:var(--ink,#171717)] top-0 w-[353px]" data-node-id="8348:24734" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Device
+            </p>
+            <div className="absolute h-[72px] left-0 overflow-clip top-[248px] w-[353px]" data-node-id="8348:24735" data-name="Connection and product name">
+              <div className="absolute content-stretch flex gap-[8px] h-[44px] items-center justify-center left-0 top-0 w-[353px]" data-node-id="8348:24736" data-name="052 / Connection and battery icons">
+                <div className="relative shrink-0 size-[16px]" data-node-id="8352:23539" data-name="Vector icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVectorIcon} />
+                </div>
+                <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[20px] relative shrink-0 text-[13px] text-[color:var(--success-ink,#455b3e)] whitespace-nowrap" data-node-id="8348:24738" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Connected
+                </p>
+                <div className="h-[16px] relative shrink-0 w-[5px]" data-node-id="8348:24739" data-name="Gap" />
+                <div className="h-[12px] relative shrink-0 w-[20px]" data-node-id="8348:24740" data-name="Frame">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame} />
+                </div>
+                <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[28px]" data-node-id="8348:24744" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  82%
+                </p>
+              </div>
+              <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[28px] left-[176.5px] text-[22px] text-[color:var(--ink,#171717)] text-center top-[44px] w-[353px]" data-node-id="8348:24745" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Nexleap One
+              </p>
+            </div>
+            <div className="absolute bg-[var(--raised,#eeece7)] content-stretch flex flex-col gap-[10px] items-start left-0 overflow-clip p-[16px] rounded-[14px] top-[340px] w-[353px]" data-node-id="8348:24746" data-name="053 / Recordings connection card">
+              <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[22px] relative shrink-0 text-[17px] text-[color:var(--ink,#171717)] w-[321px]" data-node-id="8348:24747" style={{ fontVariationSettings: '"wdth" 100' }}>
+                12 new recordings
+              </p>
+              <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[21px] relative shrink-0 text-[14px] text-[color:var(--secondary,#625f59)] w-[321px]" data-node-id="8348:24748" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Bring these moments onto your phone.
+              </p>
+              <div className="bg-[var(--button-bg,#171717)] h-[44px] overflow-clip relative rounded-[10px] shrink-0 w-[321px]" data-node-id="8348:24749" data-name="Connection / sync action">
+                <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Medium'] font-[510] leading-[20px] left-[160.5px] text-[14px] text-[color:var(--button-ink,white)] text-center top-[12px] w-[321px]" data-node-id="8348:24750" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Sync
+                </p>
+              </div>
+            </div>
+            <div className="absolute h-[48px] left-[16px] overflow-clip top-[560px] w-[321px]" data-node-id="8348:24752" data-name="Automatic capture">
+              <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[20px] left-0 text-[14px] text-[color:var(--ink,#171717)] top-[14px] w-[260px]" data-node-id="8348:24753" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Automatic capture
+              </p>
+              <NexleapAutomaticCaptureToggle className="absolute left-[277px] size-[44px] top-[2px]" />
+            </div>
+            <div className="absolute bg-[var(--border,#e3dfd7)] h-[0.5px] left-[16px] top-[608px] w-[321px]" data-node-id="8348:24755" data-name="Divider" />
+            <div className="[word-break:break-word] absolute h-[48px] leading-[20px] left-[16px] overflow-clip top-[608px] w-[321px]" data-node-id="8348:24756" data-name="053 / Left Dial">
+              <p className="absolute font-['SF_Pro:Regular'] font-normal left-0 text-[14px] text-[color:var(--ink,#171717)] top-[14px] w-[260px]" data-node-id="8348:24757" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Left Dial
+              </p>
+              <p className="absolute font-['SF_Pro:Semibold'] font-[590] left-[301px] text-[16px] text-[color:var(--secondary,#625f59)] top-[14px] w-[20px]" data-node-id="8348:24758" style={{ fontVariationSettings: '"wdth" 100' }}>
+                ›
+              </p>
+            </div>
+            <div className="absolute h-[44px] left-0 overflow-clip top-[664px] w-[353px]" data-node-id="8348:24759" data-name="Internal material import">
+              <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[18px] left-[176.5px] text-[12px] text-[color:var(--secondary,#625f59)] text-center top-[13px] w-[353px]" data-node-id="8348:24760" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Import media (test)
+              </p>
+            </div>
+            <div className="absolute h-[190px] left-0 top-[52px] w-[353px]" data-node-id="8348:24761" data-name="Nexleap One · clean product render">
+              <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgNexleapOneCleanProductRender} />
+            </div>
+            <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-[176.5px] text-[11px] text-[color:var(--secondary,#625f59)] text-center top-[714px] w-[353px] whitespace-pre-wrap" data-node-id="8348:24762" style={{ fontVariationSettings: '"wdth" 100' }}>{`Firmware  1.0.3`}</p>
+            <div className="absolute content-stretch flex gap-[var(--d1-space-24,24px)] items-center left-[16px] top-[495px] w-[321px]" data-node-id="10005:28329" data-name="1029 / Storage status · aligned icons">
+              <div className="content-stretch flex flex-col gap-[3px] items-start overflow-clip relative shrink-0 w-[148.5px]" data-node-id="10005:28330" data-name="Device">
+                <div className="content-stretch flex gap-[var(--d1-space-4,4px)] items-center relative shrink-0 w-[148.5px]" data-node-id="10005:28331" data-name="Icon and label">
+                  <div className="relative shrink-0 size-[12px]" data-node-id="10005:28332" data-name="Storage icon · leading edge">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStorageIconLeadingEdge} />
+                  </div>
+                  <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[132.5px]" data-node-id="10005:28334" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    Device
+                  </p>
+                </div>
+                <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[20px] relative shrink-0 text-[14px] text-[color:var(--ink,#171717)] w-[148.5px]" data-node-id="10005:28335" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  24.3 / 64 GB
+                </p>
+                <div className="bg-[var(--border,#e3dfd7)] h-[2px] overflow-clip relative shrink-0 w-[148.5px]" data-node-id="10005:28336" data-name="Capacity track">
+                  <div className="absolute bg-[var(--secondary,#625f59)] h-[2px] left-0 top-0 w-[56.384px]" data-node-id="10005:28345" data-name="Used" />
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[3px] items-start overflow-clip relative shrink-0 w-[148.5px]" data-node-id="10005:28337" data-name="Cloud">
+                <div className="content-stretch flex gap-[var(--d1-space-4,4px)] items-center relative shrink-0 w-[148.5px]" data-node-id="10005:28338" data-name="Icon and label">
+                  <div className="relative shrink-0 size-[12px]" data-node-id="10005:28339" data-name="Storage icon · leading edge">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStorageIconLeadingEdge1} />
+                  </div>
+                  <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[132.5px]" data-node-id="10005:28341" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    Cloud
+                  </p>
+                </div>
+                <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[20px] relative shrink-0 text-[14px] text-[color:var(--ink,#171717)] w-[148.5px]" data-node-id="10005:28342" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  12.4 / 60 GB
+                </p>
+                <div className="bg-[var(--border,#e3dfd7)] h-[2px] overflow-clip relative shrink-0 w-[148.5px]" data-node-id="10005:28343" data-name="Capacity track">
+                  <div className="absolute bg-[var(--secondary,#625f59)] h-[2px] left-0 top-0 w-[30.69px]" data-node-id="10005:28344" data-name="Used" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-[var(--surface,white)] content-stretch drop-shadow-[0px_4px_8px_rgba(0,0,0,0.08)] flex h-[64px] items-center justify-between left-[20px] px-[8px] py-[6px] rounded-[var(--d1-radius-full,999px)] top-[758px] w-[353px]" data-node-id="8348:24763" data-name="Bottom Tab Bar / Device">
+          <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I8348:24763;8103:21869" data-name="Tab / Diary">
+            <div className="h-[22px] overflow-clip relative shrink-0 w-[24px]" data-node-id="I8348:24763;8103:21870" data-name="Icon">
+              <div className="absolute left-px size-[22px] top-0" data-node-id="I8348:24763;8103:21872" data-name="B / Life / Rest">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBLifeRest} />
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-center w-[70px]" data-node-id="I8348:24763;8103:21877" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Life
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I8348:24763;8103:21878" data-name="Tab / Memory">
+            <div className="h-[22px] overflow-clip relative shrink-0 w-[24px]" data-node-id="I8348:24763;8103:21879" data-name="Icon">
+              <div className="absolute left-px size-[22px] top-0" data-node-id="I8348:24763;8103:21881" data-name="B / Memory / Rest">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBMemoryRest} />
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-center w-[70px]" data-node-id="I8348:24763;8103:21884" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Memory
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I8348:24763;8103:21885" data-name="Tab / Device">
+            <div className="h-[22px] overflow-clip relative shrink-0 w-[24px]" data-node-id="I8348:24763;8103:21886" data-name="Icon">
+              <div className="absolute left-px size-[22px] top-0" data-node-id="I8348:24763;8103:21888" data-name="B / Device / Selected">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBDeviceSelected} />
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--ink,#171717)] text-center w-[70px]" data-node-id="I8348:24763;8103:21890" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Device
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[2px] h-[52px] items-center justify-center overflow-clip relative shrink-0 w-[76px]" data-node-id="I8348:24763;8103:21891" data-name="Tab / Account">
+            <div className="h-[22px] relative shrink-0 w-[24px]" data-node-id="I8348:24763;8103:21892" data-name="Icon">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[16px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-center w-[70px]" data-node-id="I8348:24763;8103:21895" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Account
+            </p>
+          </div>
+        </div>
+        <div className="absolute h-[64px] left-[20px] overflow-clip top-[758px] w-[353px]" data-node-id="8348:24764" data-name="Prototype / Tab Hit Areas">
+          <div className="absolute h-[64px] left-0 top-0 w-[88px]" data-node-id="8348:24765" data-name="Hit / Diary" />
+          <div className="absolute h-[64px] left-[88px] top-0 w-[88px]" data-node-id="8348:24766" data-name="Hit / Memory" />
+          <div className="absolute h-[64px] left-[176px] top-0 w-[88px]" data-node-id="8348:24767" data-name="Hit / Device" />
+          <div className="absolute h-[64px] left-[264px] top-0 w-[89px]" data-node-id="8348:24768" data-name="Hit / Account" />
+        </div>
+        <div className="absolute bg-[var(--ink,#171717)] h-[5px] left-[129.5px] rounded-[3px] top-[837px] w-[134px]" data-node-id="8348:24769" data-name="Home Indicator" />
+      </div>
+      <a className="absolute bg-[var(--ink,#171717)] block cursor-pointer h-[852px] left-0 opacity-10 top-0 w-[393px]" data-node-id="8317:31854" data-name="Dimmed original Device" />
+      <div className="absolute bg-[var(--surface,white)] h-[386px] left-0 overflow-clip rounded-[24px] top-[466px] w-[393px]" data-node-id="8317:31856" data-name="052 / Standard half sheet">
+        <div className="absolute bg-[var(--border,#e3dfd7)] h-[4px] left-[176px] rounded-[2px] top-[10px] w-[40px]" data-node-id="8317:31857" data-name="Grabber" />
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[24px] left-[20px] text-[18px] text-[color:var(--ink,#171717)] top-[29px] w-[300px]" data-node-id="8317:31858" style={{ fontVariationSettings: '"wdth" 100' }}>
+          Capture mode
+        </p>
+        <a className="absolute block cursor-pointer left-[329px] overflow-clip size-[44px] top-[16px]" data-node-id="8317:31859" data-name="Close">
+          <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[24px] left-[22px] text-[18px] text-[color:var(--ink,#171717)] text-center top-[10px] w-[44px]" data-node-id="8317:31860" style={{ fontVariationSettings: '"wdth" 100' }}>
+            ×
+          </p>
+        </a>
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[18px] left-[20px] text-[12px] text-[color:var(--secondary,#625f59)] top-[72px] w-[353px]" data-node-id="8317:31862" style={{ fontVariationSettings: '"wdth" 100' }}>
+          Left dial · Turn 20° to move one step.
+        </p>
+        <div className="absolute h-[41px] left-[20px] overflow-clip top-[100px] w-[353px]" data-node-id="8317:31863" data-name="Mode 1">
+          <div className="absolute bg-[var(--border,#e3dfd7)] h-[0.5px] left-0 top-0 w-[353px]" data-node-id="8317:31864" data-name="Rule" />
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-0 text-[11px] text-[color:var(--secondary,#625f59)] top-[12px] w-[26px]" data-node-id="8317:31865" style={{ fontVariationSettings: '"wdth" 100' }}>
+            01
+          </p>
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Medium'] font-[510] leading-[20px] left-[28px] text-[14px] text-[color:var(--ink,#171717)] top-[10px] w-[235px]" data-node-id="8317:31866" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Photo
+          </p>
+          <div className="absolute bg-[var(--accent,#9a6234)] h-[14px] left-[-8px] top-[13px] w-[2px]" data-node-id="8317:31867" data-name="Default selected" />
+          <p className="-translate-x-full [word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-[353px] text-[11px] text-[color:var(--secondary,#625f59)] text-right top-[12px] w-[60px]" data-node-id="8317:31868" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Default
+          </p>
+        </div>
+        <div className="absolute h-[41px] left-[20px] overflow-clip top-[141px] w-[353px]" data-node-id="8317:31869" data-name="Mode 2">
+          <div className="absolute bg-[var(--border,#e3dfd7)] h-[0.5px] left-0 top-0 w-[353px]" data-node-id="8317:31870" data-name="Rule" />
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-0 text-[11px] text-[color:var(--secondary,#625f59)] top-[12px] w-[26px]" data-node-id="8317:31871" style={{ fontVariationSettings: '"wdth" 100' }}>
+            02
+          </p>
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[24px] left-[28px] text-[15px] text-[color:var(--ink,#171717)] top-[10px] w-[235px]" data-node-id="8317:31872" style={{ fontVariationSettings: '"wdth" 100' }}>
+            15-second video
+          </p>
+        </div>
+        <div className="absolute h-[41px] left-[20px] overflow-clip top-[182px] w-[353px]" data-node-id="8317:31873" data-name="Mode 3">
+          <div className="absolute bg-[var(--border,#e3dfd7)] h-[0.5px] left-0 top-0 w-[353px]" data-node-id="8317:31874" data-name="Rule" />
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-0 text-[11px] text-[color:var(--secondary,#625f59)] top-[12px] w-[26px]" data-node-id="8317:31875" style={{ fontVariationSettings: '"wdth" 100' }}>
+            03
+          </p>
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[24px] left-[28px] text-[15px] text-[color:var(--ink,#171717)] top-[10px] w-[235px]" data-node-id="8317:31876" style={{ fontVariationSettings: '"wdth" 100' }}>
+            30-second video
+          </p>
+        </div>
+        <div className="absolute h-[41px] left-[20px] overflow-clip top-[223px] w-[353px]" data-node-id="8317:31877" data-name="Mode 4">
+          <div className="absolute bg-[var(--border,#e3dfd7)] h-[0.5px] left-0 top-0 w-[353px]" data-node-id="8317:31878" data-name="Rule" />
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-0 text-[11px] text-[color:var(--secondary,#625f59)] top-[12px] w-[26px]" data-node-id="8317:31879" style={{ fontVariationSettings: '"wdth" 100' }}>
+            04
+          </p>
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[24px] left-[28px] text-[15px] text-[color:var(--ink,#171717)] top-[10px] w-[235px]" data-node-id="8317:31880" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Long video
+          </p>
+          <div className="absolute bg-[var(--soft,#f0ede7)] h-[36px] left-[249px] overflow-clip rounded-[var(--d1-radius-8,8px)] top-[2px] w-[52px]" data-node-id="8317:31881" data-name="2 minutes">
+            <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-[26px] text-[11px] text-[color:var(--ink,#171717)] text-center top-[10px] w-[52px]" data-node-id="8317:31882" style={{ fontVariationSettings: '"wdth" 100' }}>
+              2 min
+            </p>
+          </div>
+          <a className="absolute bg-[var(--surface,white)] block cursor-pointer h-[36px] left-[301px] overflow-clip rounded-[var(--d1-radius-8,8px)] top-[2px] w-[52px]" data-node-id="8317:31884" data-name="5 minutes">
+            <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[16px] left-[26px] text-[11px] text-[color:var(--ink,#171717)] text-center top-[10px] w-[52px]" data-node-id="8317:31885" style={{ fontVariationSettings: '"wdth" 100' }}>
+              5 min
+            </p>
+          </a>
+        </div>
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[18px] left-[20px] text-[12px] text-[color:var(--secondary,#625f59)] top-[282px] w-[353px]" data-node-id="8317:31887" style={{ fontVariationSettings: '"wdth" 100' }}>
+          Up → next · Down → previous · Cycles through all four.
+        </p>
+        <a className="absolute bg-[var(--button-bg,#171717)] block cursor-pointer h-[44px] left-[20px] overflow-clip rounded-[var(--d1-radius-12,12px)] top-[316px] w-[353px]" data-node-id="8317:31888" data-name="Save">
+          <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Medium'] font-[510] leading-[20px] left-[176.5px] text-[14px] text-[color:var(--button-ink,white)] text-center top-[12px] w-[353px]" data-node-id="8317:31889" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Save
+          </p>
+        </a>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / Metadata / 12–17 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 17, letterSpacing: 0), Nexleap / page / 30–38 Semibold: Font(family: "SF Pro", style: Semibold, size: 30, weight: 590, lineHeight: 38, letterSpacing: 0), Nexleap / caption / 12–18 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 18, letterSpacing: 0), Nexleap / action / 14–20 Medium: Font(family: "SF Pro", style: Medium, size: 14, weight: 510, lineHeight: 20, letterSpacing: 0), Nexleap / tiny / 11–16 Regular: Font(family: "SF Pro", style: Regular, size: 11, weight: 400, lineHeight: 16, letterSpacing: 0), Elevation/Floating: Effect(type: DROP_SHADOW, color: #00000014, offset: (0, 4), radius: 16, spread: 0), Nexleap / section / 18–24 Semibold: Font(family: "SF Pro", style: Semibold, size: 18, weight: 590, lineHeight: 24, letterSpacing: 0), Nexleap / body / 15–24 Regular: Font(family: "SF Pro", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## State=Off
+**Node ID:** 2480:9
+
+Automatic Capture local choice; 44pt touch height. Device acknowledgment and saved choice are separate.
+
+## Active=Device
+**Node ID:** 8103:21868
+
+UI-REV-037: generic navigation glyphs; Life display label. Routing IDs unchanged. Account icon preserved.
+
+## Nexleap/Bottom Tab Bar / B Spatial
+**Node ID:** 8103:21811
+
+Approved B Spatial icons unchanged. 12/16 label in an unclipped 16 pt text box. Bar height and tab hit targets unchanged.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+Some elements have annotation data attributes. They provide extra information about how the element should be implemented.IMPORTANT: Do not ignore these annotation attributes. They should not appear in your final code.

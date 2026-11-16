@@ -1,0 +1,304 @@
+{
+  "artifact_kind": "APP114A_BE007_EXACT_HANDOFF_CAPTURE_ACCEPTANCE_V1",
+  "recorded_at": "2026-09-05T07:02:24+08:00",
+  "status": "APP114-A HANDOFF CAPTURE PASS / BACKEND 202 NOT PROVEN / APP114 INCOMPLETE",
+  "phase_a_capture_complete": true,
+  "phase_a_publication_complete": false,
+  "phase_a_complete": false,
+  "app114_complete": false,
+  "backend_202_proven": false,
+  "backend_response_used": false,
+  "post_response_exists": false,
+  "post_response_fabricated": false,
+  "product_or_backend_network_calls": 0,
+  "user_media_used": false,
+  "input_checkpoint": {
+    "commit": "b979cb68efb8012b6ee8e8384d9ba97f88666da3",
+    "tree": "f320c3c932dc131565af27467673a74b7c866375",
+    "parent": "dd4a6a42b8a6beac6fcd930e6d2e2c4595867001",
+    "tag": "app-be007-handoff-input-20260905",
+    "tag_object": "2936b17b07c70781ca74529f9c60094e7a77596d",
+    "tag_peeled_commit": "b979cb68efb8012b6ee8e8384d9ba97f88666da3",
+    "remote_branch_tag_object_peeled_commit_and_blobs_read_back": true,
+    "document_sha256": "2d3f34d5cd77b086c1606b49a23f80b082d714b0a2a046751dd0504bb284389b",
+    "json_sha256": "0467edbae65bda507ae3e3e2eaae3a51edd0342e388c57756f5e0534a14fd007"
+  },
+  "implementation": {
+    "commit": "d73ebc7e27682a86ec66b19b04cdd83cc152396f",
+    "tree": "9bd2a046ace6fdff9dbbe2ef33a801194786d9f5",
+    "parent": "b979cb68efb8012b6ee8e8384d9ba97f88666da3",
+    "production_files_changed": [],
+    "xcode_project_changed": false,
+    "exact_changed_paths": [
+      {
+        "path": "DiaryOneTests/APP114BE007MultipartExportTests.swift",
+        "mode": "100644",
+        "sha256": "cc2c99535b5b0c840a51d5e064594651e2f0c9540c0cd4f82924568882c200ff",
+        "git_blob": "f56f273972877516dda31fc0832e4a1bf10d18b0"
+      },
+      {
+        "path": "DiaryOneTests/ResearchFixtures/.gitattributes",
+        "mode": "100644",
+        "sha256": "162b60efb4ed5233d5b299a1dadb18c4672ce9a3f7ab42c8594813c2793a11fe",
+        "git_blob": "9ef3b2fe3c452ac972c7823407c5305b58d7b850"
+      },
+      {
+        "path": "DiaryOneTests/ResearchFixtures/APP114_APP112_reference_content_type.txt",
+        "mode": "100644",
+        "sha256": "21cc315599ae73b0c1d79200fe55bfa9fe64643a73c499657f04131238e242b8",
+        "git_blob": "9920244919cfd005fc0b11451887fbb59a53df94"
+      },
+      {
+        "path": "DiaryOneTests/ResearchFixtures/APP114_APP112_reference_request.multipart",
+        "mode": "100644",
+        "sha256": "1c5a64f371c560651f1ca64cc02120d47a55efed25465d5c0c07ea3fdf58b47b",
+        "git_blob": "ad21fe40d62dca830514dcffd7b9b58f768929e9"
+      },
+      {
+        "path": "DiaryOneTests/ResearchFixtures/BE007ServiceInfo_valid.json",
+        "mode": "100644",
+        "sha256": "ea509a4c52479704f481a7fc23e0f48aba1ad85268624b7a1ce9fcc1daf530a5",
+        "git_blob": "51717b660a2017e6ab86060095a86f09c6d31f23"
+      },
+      {
+        "path": "docs/checkpoints/.gitattributes",
+        "mode": "100644",
+        "sha256": "6ff29c86376f2fa885d7436562d2316ce244cb0f361a2ffd3395379c4843d1e5",
+        "git_blob": "b9b23f3af0087ed793e4433aa425997df8b8ec54"
+      },
+      {
+        "path": "scripts/export_app114_be007_multipart.py",
+        "mode": "100755",
+        "sha256": "cef38fb70ab71b61bcda84e038407b01ea2e5688a409d180f585b7ef7bcf2be4",
+        "git_blob": "d9fa6477d28317f69b5beaa7afe15fbd4a4e80d3"
+      },
+      {
+        "path": "scripts/test_app114_be007_multipart_handoff_simulator.sh",
+        "mode": "100755",
+        "sha256": "76557df2e27ec9cc2fdee71844cb72b7fb791240852b05b13cb091aa51bf202e",
+        "git_blob": "bd6d506d76b7e99f07c58c5610c965a059ec6876"
+      }
+    ]
+  },
+  "be007_contract": {
+    "project_commit": "241d2eb7ce7946d0445f1749c3e32c9b7981d2a9",
+    "project_tree": "cda5b54a6b67fa8f488b529d5f040351ce29dcf8",
+    "project_tag": "be-eng-007-app112-synthetic-admission-input",
+    "project_tag_object": "1dbff482d93e5383a432031263724c02106f96bc",
+    "contract_id": "diary_one_jobs_draft_v0.2",
+    "processing_profile_id": "be007_app112_synthetic_admission_v1",
+    "principal_id": "be007-app112-synthetic-principal-001",
+    "service_scope_id": "be007-app112-admission-scope-001",
+    "deployment_id": "be007-app112-offline-admission-001",
+    "algorithm_revision": "r2",
+    "bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V04",
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "input_schema_sha256": "217eae77733df52bf50505525a70a9e0cf754f69c59d68055afb471a81d99726",
+    "result_schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+    "profile_max_result_bytes": 1048576,
+    "service_info_bytes": 703,
+    "service_info_sha256": "ea509a4c52479704f481a7fc23e0f48aba1ad85268624b7a1ce9fcc1daf530a5",
+    "service_info_git_blob": "51717b660a2017e6ab86060095a86f09c6d31f23",
+    "bundled_fixture_exact_project_copy": true
+  },
+  "canonical_capture": {
+    "source": "SELECTED_TEST_XCRESULT_ONLY",
+    "transient_evidence_directory": "/private/tmp/DiaryOneAPP114A-Handoff.yXYedS",
+    "started_at": "2026-09-05T06:53:04+08:00",
+    "finished_at": "2026-09-05T06:53:44+08:00",
+    "test_identifier": "APP114BE007MultipartExportTests/testExportExactAPP112PayloadUnderBE007Identity()",
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "automatic_retry_used": false,
+    "canonical_handoff_count": 1,
+    "full_suite_capture_artifact_selected": false,
+    "attachment_ids": {
+      "producer_meta": "589070DF-3B15-4370-B6E6-95E66CB9DF4B",
+      "content_type": "85F39597-738F-427A-87BC-ACE272D85913",
+      "request": "D5B1B3CC-BCE2-47E0-9352-ED0EFD239401"
+    },
+    "client_attempt_id": "427f134d-d535-46ca-8ab8-904d14712ad5",
+    "boundary": "DiaryOneJobs-9B7C120A-C6C7-4D86-8673-77D7FAD3C242",
+    "context_bytes": 946,
+    "context_sha256": "88a2ef3ae741224f87080fde60068e79d999519a08fa910a34291def16f16e8e",
+    "get_service_info_count": 1,
+    "post_jobs_count": 1,
+    "post_response_exists": false,
+    "network_performed": false,
+    "credentials_exported": false,
+    "manifest_or_frame_reencoded_or_rerendered": false,
+    "selected_support_directory": "docs/checkpoints/evidence/APP-ENG-114/AppSelectedCaptureGateV1-d73ebc7e27682a86ec66b19b04cdd83cc152396f",
+    "selected_support_sha256": {
+      "attachment-manifest.json": "49d5a36adadd70fed8da1dc2050de7e2164f0434090c93b393f57f7a3d94d6bc",
+      "handoff.log": "8bd42d4fe8e94f5e9a2259f529ad96d6c5ec4cb2ee0139277d9abaea503efabd",
+      "input_commit.txt": "8cb022e008be6fdfb95999c1573a16d2201cfffa49da0a8761b3e24027ec9c9d",
+      "project_guard.log": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+      "project_guard_after.log": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+      "schemes.log": "bf7767d3737e0771cca9252b539ea1febd87437f3d615fa62a2ab2b89022daf2",
+      "selected_test.log": "6bb07fc0e2e1db7aab6865e4a77c640673db1a7565f974414473a9c05f430212",
+      "xcode-version.txt": "fdf360295fb86c8a893c06c430a4669e6eedcb18c9b92cdf987852aa7f388dab",
+      "xcresult-activities.json": "0d128e1a51d86cf8ef5bd1177a8db97bf200356d2f9a94d0208799b729160a37",
+      "xcresult-summary.json": "044ebaf61a32fcf635759b882c32c636c525eacfd7ff18edfebf0bf996dc8719",
+      "xcresult-tests.json": "c1bcff3071d037895973ac22bf2da1921d8f40d7e2269c7c3245fa4279f6a6ee",
+      "xcresulttool-version.txt": "de0622daea3beb0f540e13a0c7b56bb04d1d93a22df0d992cbf53d289946a0ab"
+    }
+  },
+  "handoff": {
+    "directory": "docs/checkpoints/evidence/APP-ENG-114/AppBE007SyntheticMultipartHandoffV1-427f134d-d535-46ca-8ab8-904d14712ad5",
+    "closed_world_exact_file_count": 4,
+    "all_files_regular_non_symlink_single_link_at_export": true,
+    "git_text_attribute_unset_for_all_files": true,
+    "inventory_self_excluding": true,
+    "meta_references_current_handoff_inventory": false,
+    "meta_retains_labelled_app112_source_inventory_hash": true,
+    "frozen_input_inventory_wording_resolution": {
+      "input_wording": "meta_contains_inventory_hash=false",
+      "interpreted_invariant": "META_MUST_NOT_REFERENCE_OR_HASH_CURRENT_APP114A_INVENTORY",
+      "stated_input_purpose": "PREVENT_RECURSIVE_METADATA_CURRENT_INVENTORY_HASH_CYCLE",
+      "app112_source_inventory_hash_is_labelled_provenance": true,
+      "app112_source_inventory_hash_participates_in_current_cycle": false,
+      "scope_expansion": false
+    },
+    "files": [
+      {
+        "path": "content_type.txt",
+        "bytes": 79,
+        "sha256": "eea1cb67f2c24a0838d5cac6d5eef0f64d1e1b365ac1387a4a971a157d2a8d7f",
+        "git_blob": "06dbdc548de7e803ab53018cafb1f927561d7468"
+      },
+      {
+        "path": "inventory.json",
+        "bytes": 580,
+        "sha256": "873e2841c11257c4924ec6a2a2e62acca1ec9c3f4fe5ac0c5f9e8a93edcf4ddb",
+        "git_blob": "22e46201fb41d4ea89572544fc0935e81db2f044"
+      },
+      {
+        "path": "meta.json",
+        "bytes": 10873,
+        "sha256": "4f21d0f3e27260d9ce1066e0282122fc6405116cfcb329144673e353c066f049",
+        "git_blob": "55c728967a4e1daaef90fd58ff34b93b1a46a00d"
+      },
+      {
+        "path": "request.multipart",
+        "bytes": 31482,
+        "sha256": "339f51f0414912ed95507151a9af70032a1a27357d7393850c928abdc01c804f",
+        "git_blob": "856dfc14e0a6da8fafecfaa01aadc726ac26576f"
+      }
+    ]
+  },
+  "full_regression": {
+    "clean_committed_input": true,
+    "input_commit": "d73ebc7e27682a86ec66b19b04cdd83cc152396f",
+    "input_worktree_bytes": 0,
+    "started_at": "2026-09-05T06:56:13+08:00",
+    "finished_at": "2026-09-05T06:57:18+08:00",
+    "simulator_id": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+    "simulator_name": "iPhone 16 Pro",
+    "simulator_os": "18.3.1",
+    "expanded_cases": 823,
+    "test_methods": 356,
+    "failed": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "consumer_release": "PASS",
+    "project_guard": "PASS",
+    "be004_provenance": "PASS_38_ORIGINAL_JSON_RESOURCES",
+    "be005_provenance": "PASS_126_ORIGINAL_JSON_RESOURCES",
+    "unit_summary_path": "docs/checkpoints/APP-ENG-114A_unit_summary.json",
+    "unit_summary_bytes": 1149,
+    "unit_summary_sha256": "5f2d2af99359a5fb3eacfc5d7f282c9c52511d64bbade461269cb8d3d7b16326",
+    "unit_summary_git_blob": "a5c5d47b2a97b53d69a7aee02d5ea10a7652b618",
+    "durable_gate_directory": "docs/checkpoints/evidence/APP-ENG-114/AppFullGateV1-d73ebc7e27682a86ec66b19b04cdd83cc152396f",
+    "durable_gate_sha256": {
+      "Unit-summary.json": "5f2d2af99359a5fb3eacfc5d7f282c9c52511d64bbade461269cb8d3d7b16326",
+      "be004_provenance.log": "0e10b143411ad9d9ffd7611896f15e27b431fab6f52974f68b1160caba711262",
+      "be005_provenance.log": "352e6b45bc2505b76fed7ab18ef6fce83f2d4ca4b20f1f3107935802004002f5",
+      "input_commit.txt": "8cb022e008be6fdfb95999c1573a16d2201cfffa49da0a8761b3e24027ec9c9d",
+      "input_worktree.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project_guard.txt": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+      "release.log": "1d575244822c2d73c6883f099d72494b9bd0fd31753104f37c71e3c59eff7932",
+      "schemes.log": "bf7767d3737e0771cca9252b539ea1febd87437f3d615fa62a2ab2b89022daf2",
+      "unit.log": "43f65298eb5151052df8ee7b677eeaad00f9cc23738f36b30c9228f5b43f26e1"
+    }
+  },
+  "failure_history": [
+    {
+      "stage": "PRECOMMIT_SELECTED_TEST_RESTRICTED_EXECUTION",
+      "effect": "CORESIMULATORSERVICE_UNAVAILABLE_BEFORE_VALID_TEST_EXECUTION",
+      "classification": "EXECUTION_ENVIRONMENT_PERMISSION_NOT_PRODUCT_CODE",
+      "resolution": "UNCHANGED_CODE_PASSED_WITH_AUTHORIZED_LOCAL_SIMULATOR_ACCESS"
+    },
+    {
+      "stage": "PRECOMMIT_EXPORTER_COMPATIBILITY_DRY_RUN",
+      "effect": "FAIL_CLOSED_ON_APP112_INVENTORY_SHA_MISMATCH",
+      "reason": "TWO_CHARACTER_TRANSPOSITION_IN_ONE_TEST_CONSTANT",
+      "resolution": "ONLY_THE_TEST_CONSTANT_WAS_CORRECTED_AND_ALL_COMMITTED_GATES_RERAN"
+    }
+  ],
+  "review": {
+    "implementation_reviews": 3,
+    "implementation_disposition": "GO",
+    "remaining_implementation_p0": 0,
+    "remaining_implementation_p1": 0,
+    "remaining_implementation_p2": 0,
+    "final_archive_and_publication_audits": 3,
+    "final_archive_and_publication_audit": "PASS",
+    "remaining_archive_p0": 0,
+    "remaining_archive_p1": 0,
+    "remaining_archive_p2": 0
+  },
+  "precommit_scope": {
+    "new_paths": 28,
+    "modified_or_deleted_paths": 0,
+    "production_or_xcode_project_paths": 0,
+    "full_diff_check": "TWO_EXPECTED_NEW_BLANK_LINE_AT_EOF_NOTICES_IN_BYTE_EXACT_RAW_SCHEMES_LOG_COPIES",
+    "raw_evidence_exception_paths": [
+      "docs/checkpoints/evidence/APP-ENG-114/AppFullGateV1-d73ebc7e27682a86ec66b19b04cdd83cc152396f/schemes.log",
+      "docs/checkpoints/evidence/APP-ENG-114/AppSelectedCaptureGateV1-d73ebc7e27682a86ec66b19b04cdd83cc152396f/schemes.log"
+    ],
+    "diff_check_excluding_exact_raw_evidence_exceptions": "PASS",
+    "raw_evidence_rewritten_or_normalized": false
+  },
+  "publication": {
+    "repository": "Nexleap-Tech/diary-one-ios-0901",
+    "branch": "codex/app-job-recovery",
+    "acceptance_commit": "BOUND_AFTER_THIS_NON_RECURSIVE_RECORD",
+    "acceptance_tree": "BOUND_AFTER_THIS_NON_RECURSIVE_RECORD",
+    "annotated_tag": "app114-a-be007-handoff-capture-20260905",
+    "annotated_tag_object": "BOUND_AFTER_THIS_NON_RECURSIVE_RECORD",
+    "branch_exact_readback": "PENDING_PUBLICATION_STEP",
+    "tag_exact_readback": "PENDING_PUBLICATION_STEP",
+    "evidence_blob_readback": "PENDING_PUBLICATION_STEP",
+    "final_binding": "PROJECT_APP114A_PUBLICATION_AND_BACKEND_SELECTION_CHECKPOINT",
+    "publication_complete": false
+  },
+  "rollback": {
+    "product_behavior_authority": "app-v02-injected-state-machine-20260905",
+    "phase_a_tag_kind": "CAPTURE_REPRODUCTION_AND_REPOSITORY_CHECKPOINT_NOT_PRODUCT_FEATURE_RELEASE",
+    "method": "SEPARATE_CHECKOUT_OF_RECORDED_TAG_OR_APPEND_SCOPED_REVERT",
+    "reset_shared_worktree": false,
+    "move_or_delete_existing_tags": false,
+    "rewrite_accepted_history": false,
+    "overwrite_selected_handoff": false,
+    "delete_user_data_or_evidence": false,
+    "code_rollback_cancels_remote_effects": false
+  },
+  "explicit_exclusions": [
+    "BACKEND_PARSER_HTTP_202_ATTEMPT_JOB_PERSISTENCE_OR_REPLAY_PROOF",
+    "CLAIM_WORKER_R2_MODEL_RESULT_RETRIEVAL_OR_DIARY_STORY_PUBLICATION",
+    "LIVE_HTTP_TLS_AUTH_CLOUD_NETWORK_LISTENER_OR_COST",
+    "REAL_MEDIA_PHONE_PHOTOS_APP_CONTAINER_OR_DESKTOP_MEDIA",
+    "UI_FIGMA_COMPOSITION_SDK_FIRMWARE_PROMPT_OR_LANGUAGE_CHANGES",
+    "DATE_LOCATION_PERFORMANCE_POWER_LOSS_COMPLETE_BETA_OR_PRODUCTION_READINESS"
+  ],
+  "next_gate": {
+    "backend_owner": "07_CLOUD_BACKEND_TASK_01a06c46-2020-7322-bd79-9201ae3160cf",
+    "backend_selection_checkpoint_required_before_implementation": true,
+    "be007_maximum_claim": "OFFLINE_202_TO_1_ACCEPTED_ATTEMPT_1_QUEUED_JOB_TO_REOPEN_TO_EXACT_REPLAY_200_SAME_JOB",
+    "app114_b_required": true,
+    "app114_b_rule": "APP_CONSUMES_BACKEND_ORIGINAL_202_AND_RECOVERY_GET_BYTES_WITHOUT_SECOND_POST",
+    "worker_result_and_diary_publication_gate": "BE008_APP115"
+  }
+}

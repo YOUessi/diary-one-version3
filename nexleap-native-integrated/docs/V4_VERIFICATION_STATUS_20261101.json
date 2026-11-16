@@ -1,0 +1,30 @@
+{
+  "backend": {"passed": 161, "scope": "all services/bff/tests", "last_executed": "2026-11-01", "includes_native_upload_contract_cases": 3},
+  "algorithm": {
+    "passed": 1114,
+    "skipped": 25,
+    "deselected": 1,
+    "subtests_passed": 158,
+    "deselected_test": "test_source_outside_bundle_or_derived_symlink_cannot_be_used",
+    "reason": "Windows WinError 1314: current process cannot create symbolic links",
+    "report": "algorithm-regression-20261101.xml",
+    "test_code_not_disabled": true
+  },
+  "native": {
+    "xcode_build_executed": false,
+    "xctest_executed": false,
+    "onnx_runtime_installed": false,
+    "preprocessing_reference_hashes_generated_from_existing_typescript": true,
+    "real_device_inference_verified": false,
+    "reason": "Windows environment has no Xcode or iOS SDK"
+  },
+  "cloud": {
+    "base_url": "https://bff.diary.luxe",
+    "deployed_this_round": false,
+    "health_verified": false,
+    "new_session_route_verified": false,
+    "read_only_probe_result": "TLS connection could not be established from this environment",
+    "tls_verification_bypassed": false,
+    "materials_uploaded_this_round": false
+  }
+}

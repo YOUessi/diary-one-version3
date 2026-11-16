@@ -1,0 +1,32 @@
+{
+  "fileKey": "wAN41az3LOhcp2Jb1peZqv",
+  "date": "2026-10-30",
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"mutatedNodeIds\":[\"10061:376\",\"10061:742\",\"10061:381\",\"10061:747\",\"10061:511\",\"10061:877\",\"10061:1108\",\"10061:1474\",\"10061:1113\",\"10061:1479\",\"10061:1243\",\"10061:1609\",\"10072:924\",\"10072:1091\",\"10072:1258\",\"I10072:946;8403:333\",\"I10072:946;8403:336\",\"I10072:1113;8403:333\",\"I10072:1113;8403:335\",\"I10072:1280;8403:333\",\"I10072:1280;8403:334\",\"10034:4\"],\"changes\":[{\"id\":\"10061:376\",\"before\":\"People, cafés, and a street full of details.\",\"after\":\"A street worth slowing for.\"},{\"id\":\"10061:742\",\"before\":\"People, cafés, and a street full of details.\",\"after\":\"A street worth slowing for.\"},{\"id\":\"10061:381\",\"before\":\"Trees, turns, and sunlight on the road ahead.\",\"after\":\"A little further into autumn.\"},{\"id\":\"10061:747\",\"before\":\"Trees, turns, and sunlight on the road ahead.\",\"after\":\"A little further into autumn.\"},{\"id\":\"10061:511\",\"before\":\"From the wooded path to an open horizon.\",\"after\":\"The trees give way to sky.\"},{\"id\":\"10061:877\",\"before\":\"From the wooded path to an open horizon.\",\"after\":\"The trees give way to sky.\"},{\"id\":\"10061:1108\",\"before\":\"人流、咖啡店，和看不完的街头细节。\",\"after\":\"慢下来，看街头。\"},{\"id\":\"10061:1474\",\"before\":\"人流、咖啡店，和看不完的街头细节。\",\"after\":\"慢下来，看街头。\"},{\"id\":\"10061:1113\",\"before\":\"前方有路，也有一路变化的秋色。\",\"after\":\"再骑一程秋色。\"},{\"id\":\"10061:1479\",\"before\":\"前方有路，也有一路变化的秋色。\",\"after\":\"再骑一程秋色。\"},{\"id\":\"10061:1243\",\"before\":\"从林间小路，走到开阔的远方。\",\"after\":\"穿过树林，遇见开阔。\"},{\"id\":\"10061:1609\",\"before\":\"从林间小路，走到开阔的远方。\",\"after\":\"穿过树林，遇见开阔。\"},{\"id\":\"10072:924\",\"before\":\"The wait, the pull, and a catch in hand.\",\"after\":\"The wait becomes a catch.\"},{\"id\":\"10072:1091\",\"before\":\"Ripe berries, green leaves, and a small harvest.\",\"after\":\"A little sweetness, homegrown.\"},{\"id\":\"10072:1258\",\"before\":\"Small pieces, steady hands, and time well spent.\",\"after\":\"Small pieces, quiet focus.\"},{\"id\":\"I10072:946;8403:333\",\"strokesBefore\":[{\"type\":\"SOLID\",\"visible\":true,\"opacity\":1,\"blendMode\":\"NORMAL\",\"color\":{\"r\":0.6039215922355652,\"g\":0.3843137323856354,\"b\":0.20392157137393951},\"boundVariables\":{\"color\":{\"type\":\"VARIABLE_ALIAS\",\"id\":\"VariableID:2537:14530\"}}}],\"weightBefore\":1.5},{\"id\":\"I10072:946;8403:336\",\"strokesBefore\":[{\"type\":\"SOLID\",\"visible\":true,\"opacity\":1,\"blendMode\":\"NORMAL\",\"color\":{\"r\":0.8901960849761963,\"g\":0.8745098114013672,\"b\":0.843137264251709},\"boundVariables\":{\"color\":{\"type\":\"VARIABLE_ALIAS\",\"id\":\"VariableID:2537:14527\"}}}],\"weightBefore\":0.699999988079071},{\"id\":\"I10072:1113;8403:333\",\"strokesBefore\":[{\"type\":\"SOLID\",\"visible\":true,\"opacity\":1,\"blendMode\":\"NORMAL\",\"color\":{\"r\":0.6039215922355652,\"g\":0.3843137323856354,\"b\":0.20392157137393951},\"boundVariables\":{\"color\":{\"type\":\"VARIABLE_ALIAS\",\"id\":\"VariableID:2537:14530\"}}}],\"weightBefore\":1.5},{\"id\":\"I10072:1113;8403:335\",\"strokesBefore\":[{\"type\":\"SOLID\",\"visible\":true,\"opacity\":1,\"blendMode\":\"NORMAL\",\"color\":{\"r\":0.8901960849761963,\"g\":0.8745098114013672,\"b\":0.843137264251709},\"boundVariables\":{\"color\":{\"type\":\"VARIABLE_ALIAS\",\"id\":\"VariableID:2537:14527\"}}}],\"weightBefore\":0.699999988079071},{\"id\":\"I10072:1280;8403:333\",\"strokesBefore\":[{\"type\":\"SOLID\",\"visible\":true,\"opacity\":1,\"blendMode\":\"NORMAL\",\"color\":{\"r\":0.6039215922355652,\"g\":0.3843137323856354,\"b\":0.20392157137393951},\"boundVariables\":{\"color\":{\"type\":\"VARIABLE_ALIAS\",\"id\":\"VariableID:2537:14530\"}}}],\"weightBefore\":1.5},{\"id\":\"I10072:1280;8403:334\",\"strokesBefore\":[{\"type\":\"SOLID\",\"visible\":true,\"opacity\":1,\"blendMode\":\"NORMAL\",\"color\":{\"r\":0.8901960849761963,\"g\":0.8745098114013672,\"b\":0.843137264251709},\"boundVariables\":{\"color\":{\"type\":\"VARIABLE_ALIAS\",\"id\":\"VariableID:2537:14527\"}}}],\"weightBefore\":0.699999988079071},{\"id\":\"10034:4\",\"before\":\"Shared demo pack: sea fishing, gardening, model making, hiking, cycling and citywalk across four staged days. Each chapter has two silent Live clips, two photos and a ten-second video, plus a separate two-second Hero. Counts, dates and places are authored fixtures, not product limits or capture metadata. Portrait source crops: 540p minimum. Camera mounting is unverified.\\nFigma uses editable posters; WebDemo and native App play the same local files. New manual clips retain original published audio. Skateboard and football remain pending. Source and crop records: DEMO_MEDIA063_HANDOFF.md.\",\"after\":\"Shared demo pack: sea fishing, gardening, model making, hiking, cycling and citywalk across four staged days. Each chapter has two silent Live clips, two photos and a ten-second video, plus a separate two-second Hero. Counts, dates and places are authored fixtures, not product limits or capture metadata. Portrait source crops: 540p minimum. Camera mounting is unverified.\\nFigma uses editable posters; WebDemo and native App play the same local files. New manual clips retain original published audio. Skateboard and football remain pending. Source and crop records: DEMO_MEDIA063_HANDOFF.md.\\n063 · 2026-10-30：Life首页主图改用2秒Hero静音循环；进入可见区域才播放，同屏选一个，离屏/离页/日历遮罩/后台暂停，减少动态效果时展示海报。失败保留海报，仍可进入Chapter。首页介绍改为中英短句，详情完整文字保留。Figma展示海报与规则，实际视频循环验收在Web及iOS。\"}]}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"mutatedNodeIds\":[\"10003:24153\"],\"before\":\"顶部固定：仅左侧两行日期与右侧小日历/灰色箭头；无首页品牌、搜索、All memories/Starred行或重复Sunday标题。日期随当前阅读天更新。\\n当天内容沿时间关系展示；日与日以轻分隔区分。Chapter主图静态；标题、标签留在图内。正文15/24。数量按接口全部呈现，不依照Demo槽位截断。\",\"after\":\"顶部固定：仅左侧两行日期与右侧小日历/灰色箭头；无首页品牌、搜索、All memories/Starred行或重复Sunday标题。日期随当前阅读天更新。\\n当天内容沿时间关系展示；日与日以轻分隔区分。Chapter主图：2秒静音Live循环，视野内择一播放；离屏、离页、弹层和后台暂停，减少动态效果时保留海报；标题、标签留在图内。正文15/24。数量按接口全部呈现，不依照Demo槽位截断。\"}"
+          }
+        ],
+        "structuredContent": null,
+        "isError": false
+      }
+    }
+  ]
+}

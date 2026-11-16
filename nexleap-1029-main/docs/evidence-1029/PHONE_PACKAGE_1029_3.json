@@ -1,0 +1,35 @@
+{
+  "sealedAtUTC": "2026-10-30T09:03:19.337406+00:00",
+  "releaseCommit": "26408050b02519db17940d926afc296979efcfc5",
+  "bundleIdentifier": "com.nexleap.diaryone.internal",
+  "marketingVersion": "1.1",
+  "build": "1029.3",
+  "displayName": "Nexleap",
+  "codesignStrictVerification": "passed with system certificate access",
+  "configuration": "Release",
+  "compilationConditions": [
+    "DIARY_ONE_INTERNAL",
+    "NEXLEAP_FRONTEND_REVIEW"
+  ],
+  "executableSHA256": "2e8155c3683618f5f0a0414482ac29084dc04e1efb187592d1ac4b6c1030f192",
+  "manifestSHA256": "0b3ca3a13a34481a25d69a7d1e0b8cabfe38dde6680680b9bd6db0eb8213f16e",
+  "infoPlistSHA256": "b80aed37b9e556658307443c77ab2ddda45d4d7770d834876d7e69dde9ddcdb8",
+  "verifiedHeroAndBodyAssets": 36,
+  "chapterIDs": [
+    "hiking",
+    "cycling",
+    "citywalk",
+    "sea-fishing",
+    "gardening",
+    "paper-craft"
+  ],
+  "demoDays": [
+    "2026-08-16",
+    "2026-08-15",
+    "2026-08-14",
+    "2026-08-13"
+  ],
+  "localPackage": "artifacts/releases/nexleap-1029-1029.3/Nexleap.app",
+  "installationStatus": "sealed; see separate installation receipt",
+  "privateOldFolder1BundleIncluded": false
+}

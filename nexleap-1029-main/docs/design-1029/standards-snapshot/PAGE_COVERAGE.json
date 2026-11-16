@@ -1,0 +1,242 @@
+{
+  "document": "Nexleap-1029 page and route migration audit",
+  "date": "2026-10-29",
+  "scope": "Read-only local audit of UI-DEV-049 through UI-DEV-056, with UI-DEV-053 as the latest complete browser demo and accepted 055/056 changes layered on top.",
+  "evidence_boundary": {
+    "live_figma_read": false,
+    "browser_runtime_test": false,
+    "native_test": false,
+    "backend_or_algorithm_validation": false,
+    "note": "Figma IDs below are historical local receipts in file zR1QKS1EdY2BD43rZiUwH0. They are source lookup hints, not new-file IDs or proof that the live file is currently correct. The new file must be read back and its actual nodes mapped separately."
+  },
+  "source_figma": {
+    "file_key": "zR1QKS1EdY2BD43rZiUwH0",
+    "file_name": "nexleap-1024-1.0",
+    "main_screens_page": "4:5",
+    "historical_standards_page": "4:3",
+    "historical_components_page": "4:4",
+    "historical_coverage_page": "2393:2"
+  },
+  "target": {
+    "file_name": "Nexleap-1029",
+    "historical_source": "Keep 1024 history intact; do not copy process comparisons into the active 1029 screen system.",
+    "screen_systems": [
+      "01: Placeholder screens with editable structure, semantic content slots and variable-length data",
+      "02: Matching screens populated with demo images, videos and authored sample text"
+    ],
+    "separate_shared_sections": ["Foundations and components", "Motion and navigation contract", "Page/state requirements", "Interface boundary and unresolved definitions"],
+    "pairing_rule": "Use matching stable screen/state keys between placeholder and demo systems. Do not equate the number of example cards or media with a product limit.",
+    "variant_axes": ["English / Simplified Chinese", "Light / Dark", "393 pt reference / 375 pt compact validation", "Long text / empty content / missing data", "Default motion / reduced motion"]
+  },
+  "accepted_composition": [
+    {
+      "area": "Life header",
+      "action": "Replace every applicable Life screen and calendar/modal background with 056 v2; strengthen the date weight according to the latest 1029 decision.",
+      "source_nodes": {"light_header": "8403:292", "dark_header": "8403:624", "light_home": "8403:361", "dark_home": "8403:694"},
+      "requirements": ["No homepage Nexleap logo or empty brand row", "Two-line date at left; miniature calendar and small gray down arrow at right", "No Calendar text label or homepage search", "Header remains fixed; date/year/calendar reading marker follow the day in view", "No duplicate Sunday/Today heading immediately under the fixed date", "Keep simple inter-day separators"],
+      "source": "UI-DEV-056_2026-10-29/HANDOFF.md and latest user instruction"
+    },
+    {
+      "area": "Device",
+      "action": "Keep 053 layout and behavior; apply accepted 055 common content bounds to every state and sheet background.",
+      "source_nodes": {"light_055": "8377:1764", "dark_055": "8377:1864", "connected_light_053": "2541:15600", "disconnected_light_053": "2541:16613", "connected_dark_053": "2546:32128", "disconnected_dark_053": "2546:33148"},
+      "requirements": ["Clean product image without leader lines or hotspots", "Connection plus battery centered above product name", "Compact Device/Cloud storage status below connection/sync card", "Storage icon, capacity number and progress line share each column's leading edge", "Automatic capture then Left Dial", "No Setting row and no top-right gear", "Firmware footer last; test import stays a quiet internal entry", "Device storage capacity comes from device data, not the 64 GB fixture"],
+      "source": "UI-DEV-053_2026-10-28/evidence/fig053finalStructure.json; UI-DEV-055_2026-10-29/HANDOFF.md"
+    },
+    {
+      "area": "Account",
+      "action": "Use accepted 055 original horizontal profile card plus organized lower settings. Update separators and modal backgrounds consistently.",
+      "source_nodes": {"light": "8377:1965", "dark": "8377:2092"},
+      "requirements": ["Avatar/name/Edit retain original horizontal arrangement", "Tag-first What matters to me", "Storage plan, App settings, Privacy & Data, Help & Feedback, About, Log out", "App settings includes Notifications, Language, Appearance and Photo watermark", "All separators stop at the content bounds", "No Just Explore footer"],
+      "source": "UI-DEV-055_2026-10-29/HANDOFF.md; UI-DEV-056_2026-10-29/DECISIONS.md"
+    },
+    {
+      "area": "Nexleap one brand",
+      "action": "Use selected lowercase one A; exclude B and uppercase ONE alternatives from active 1029 pages.",
+      "source_nodes": {"black": "8379:700", "white": "8379:715"},
+      "requirements": ["Original Nexleap mother mark unchanged", "Lowercase one A", "Preserve combined aspect ratio", "Asset is original mother-mark bitmap plus vector one, not a fully vector mother logo", "Brand choice does not settle watermark default or scope"],
+      "source": "UI-DEV-055_2026-10-29/HANDOFF.md; UI-DEV-056_2026-10-29/DECISIONS.md"
+    }
+  ],
+  "registered_demo_routes": ["diary", "memory", "starred", "detail", "search", "device", "device-settings", "account", "preferences", "captured", "original", "lifestyles", "privacy", "help", "notifications", "language", "recap", "dial", "plans", "saved-preferences", "welcome", "login", "intro"],
+  "route_registry_caveat": "The 053 demo is composed of successive overrides. core.js names alone do not describe the final UI. device-settings is guarded and redirected to Device; dial and original are normally sheets/viewers rather than independent destination pages; Chapter media is overridden by polish052.js to remain inline. diary is an internal route key, not visible Diary naming.",
+  "families": [
+    {
+      "id": "AUTH", "label": "Launch, first use and demo authentication", "routes": ["welcome", "login", "intro"],
+      "states": ["2.5-second black launch screen with white brand/slogan", "Welcome", "Apple/Google/email choice", "Provider success/failure/cancel", "Email invalid/valid and verification preview", "Three introduction steps", "Skip introduction", "Returning local session", "Logout confirmation and return to welcome"],
+      "navigation": "Launch -> welcome/login -> intro -> Life. Login and intro back are contextual. Logout clears navigation/session presentation and preserves local media, stories and profile in the demo.",
+      "placeholder_demo_pair": "Same routes and controls; welcome artwork is a placeholder or demo photo, account details clearly example data.",
+      "historical_figma_sections": ["8011:23478"], "historical_flow_roots": ["6013:22498", "6014:22679"],
+      "migration": "Preserve complete front-end flow, remove process commentary from product screens. Keep real account/verification/service ownership explicitly unimplemented in handoff."
+    },
+    {
+      "id": "LIFE", "label": "Life timeline and content states", "routes": ["diary"],
+      "states": ["Ready timeline", "Single chapter example", "Multiple chapters example", "No recordings", "No memories generated", "Empty historic day", "Reading earlier dates", "Loading earlier", "History load failed/retry", "New recordings available", "Preparing memories", "Ready plus new recordings", "Ready plus preparing", "Local import complete awaiting processing"],
+      "navigation": "Tap chapter -> Chapter detail; return restores day and scroll. Calendar chooses date without resetting tab. Back to latest is a small text-level control. Timeline date header follows current reading day.",
+      "placeholder_demo_pair": "Show semantic chapter cards without sample-data caps, then identical states with dated sample covers and concise authored stories. Counts may differ between examples; no UI maximum.",
+      "historical_figma_sections": ["8011:23479", "8076:12884"],
+      "historical_state_nodes": ["2541:14928", "2546:31580", "4029:42162", "4029:42324", "40:313", "40:454", "40:597", "40:742", "40:885", "40:1396", "103:1365", "131:2039", "131:2157", "175:2214", "2529:9343", "2529:9473"],
+      "migration": "Apply 056 v2 accepted header to every state, not only Ready. Keep chronological timeline. Remove active Aha and old waterfall/home designs."
+    },
+    {
+      "id": "CALENDAR", "label": "Calendar and reading-date transition", "routes": ["diary + calendar overlay"],
+      "states": ["Closed miniature", "Origin expansion", "Expanded month", "Month previous/next", "Days with memory", "Empty day", "Preparing day", "Current reading day", "Selected date outside fixture", "Closing and return", "Reduced-motion transition"],
+      "navigation": "Date/calendar area is one accessible trigger. Expand near source downward over blurred Life; close to source and restore scroll. Choosing a day updates content/date/highlight consistently.",
+      "placeholder_demo_pair": "Placeholder grid explains semantic states; sample grid is generated from sample dates, not painted arbitrary fixed squares.",
+      "historical_figma_sections": ["8011:23480"],
+      "historical_state_nodes": ["2541:16381", "2546:32916", "131:1689", "2525:8578", "2525:8796", "2525:8885", "2528:9160", "2528:9249", "2529:9743", "2529:9748", "2529:10138"],
+      "migration": "Rebuild origin/background geometry for 056 v2, removing obsolete logo/header/search and Calendar word. Retain miniature grid plus small gray arrow."
+    },
+    {
+      "id": "CHAPTER", "label": "Chapter story, note and feedback", "routes": ["detail"],
+      "states": ["Hero loaded/failed", "Summary and visible tags", "No personal note", "Short note", "Long note collapsed after five lines", "Long note expanded", "Note editor/keyboard", "Unsaved edit discard/stay", "Local save failure", "Starred/unstarred", "Feedback form/reason selection/saved/error"],
+      "navigation": "Enter from Life, search, starred or lifestyle evidence; back returns to actual origin, not always Life. Notes and feedback use compact sheets over the original context. Editing My story does not silently replace algorithm summary.",
+      "placeholder_demo_pair": "Hero, summary, tags, note and variable materials[] slots; populated counterpart includes realistic title/story, at least photo/live/manual-video examples across the system without mandating this mix per chapter.",
+      "historical_figma_sections": ["8011:23481", "8011:23491", "8112:17433"],
+      "historical_state_nodes": ["2242:3233", "2242:3293", "2260:3639", "2260:3668", "2260:3984", "2260:4013", "2260:4329", "2260:4358"],
+      "migration": "Preserve top-to-edge hero and icon-only back. Hero is separate from materials[]. Replace hard-coded Three moments wording with a neutral semantic label."
+    },
+    {
+      "id": "CHAPTER_MEDIA", "label": "Inline Chapter materials and export actions", "routes": ["detail + inline player", "detail + export action sheet"],
+      "states": ["Photo static", "Live muted autoplay loop with Live badge", "Live paused/reduced motion", "Manual video poster", "Manual video playing with sound", "Pause/seek/end/replay", "Media load failure/retry", "One export trigger", "Share/save action choice", "Export success/failure/cancel preview"],
+      "navigation": "Chapter media stays in its original place. Do not open a second full-screen/expanded viewer. Only the small top-right export trigger opens share/save choices; closing returns to the same item and scroll.",
+      "placeholder_demo_pair": "Type-specific placeholders and sample live/manual/photo materials. UI binds each item's type, duration, poster, source and available actions from data.",
+      "historical_figma_evidence": {"removed_old_chapter_viewers": 246, "updated_media_count": 132, "compact_export_overlay_ids": ["8323:33378", "8323:33397"]},
+      "source": "UI-DEV-052_2026-10-28/evidence/fig052mediaUpdate.json; UI-DEV-053_2026-10-28/source/polish052.js",
+      "migration": "Keep 052 inline behavior. Do not resurrect 048 Chapter enlarged overlays while copying the older media section."
+    },
+    {
+      "id": "MEMORY", "label": "Memory hub and search", "routes": ["memory", "search", "starred"],
+      "states": ["Captured by me populated/empty", "My lifestyle present/empty", "Starred secondary entry/count/empty", "Find your memories idle", "Keyboard active", "Matching results", "No results", "Clear query", "Search includes personal notes", "Star change undo"],
+      "navigation": "Search is entered from Memory. Keyboard never pushes the fixed tab bar above the keyboard. Results open actual detail and back restores query/scroll. Starred lives in Memory, not a Life filter row.",
+      "placeholder_demo_pair": "Matching hierarchy and sections; demo contains searchable titles/tags/stories and independently tested no-result text.",
+      "historical_figma_sections": ["8011:23482"],
+      "migration": "Retain Tab icon B, standard magnifying glass and Find your memories wording. Captured by me is primary; lifestyle and starred follow hierarchy, with starred less prominent."
+    },
+    {
+      "id": "LIFESTYLE", "label": "My lifestyle collection and evidence", "routes": ["lifestyles", "lifestyles + stats/evidence sheets"],
+      "states": ["Lifestyle list", "Fishing collection", "Citywalk collection", "Running collection", "Empty collection", "Outings/events list", "Place filter", "Species filter", "Cities/countries", "Health data not connected", "Collection explanation", "Evidence material"],
+      "navigation": "Memory collection card -> lifestyle detail -> metric/evidence subset -> original evidence/detail. Every nested return restores the parent filter and scroll.",
+      "placeholder_demo_pair": "Use a shared collection shell with typed metrics. Demo fishing, citywalk and running collections are authored samples, never described as actual algorithm output.",
+      "historical_figma_nodes": ["2541:15983", "8319:33469", "8319:33609", "8319:33737", "8319:33879", "8319:34019", "2546:32518", "8319:34272", "8319:34412", "8319:34540", "8319:34682", "8319:34822"],
+      "migration": "Keep My lifestyle naming and collection concept; remove old tag-only topic pages. Do not freeze demo counts, five-outing threshold, health authorization or species recognition accuracy as approved algorithm policy. Missing metrics stay unavailable rather than zero."
+    },
+    {
+      "id": "CAPTURED", "label": "Captured by me and original management", "routes": ["captured", "original", "captured + media viewer"],
+      "states": ["All/photos/videos", "Empty filter", "Photo viewer", "Manual video viewer", "Loading/error/retry", "Share/save", "Delete App copy confirmation", "Deleted entry/return", "Cancel delete"],
+      "navigation": "Only manually captured content belongs in Captured by me. Generic source-to-center viewer remains valid here; Chapter inline policy does not erase this viewer. Closing returns to source. Deletion removes App copy only, retains generated memories and phone/device/cloud originals; permanent after confirmation, no recently deleted area.",
+      "placeholder_demo_pair": "Show photo and video variants plus empty and deleted state. Demonstration removal changes example entry only.",
+      "historical_figma_sections": ["8011:23483", "8121:15406"],
+      "migration": "Retain generic viewer/action/delete states while filtering old Chapter-specific enlarged viewers. Do not infer media ownership from hero membership."
+    },
+    {
+      "id": "RECAP", "label": "Daily Recap and source-based media viewer", "routes": ["recap", "diary + recap viewer"],
+      "states": ["Recap absent", "Eligible generated recap card", "Viewer source expansion", "Poster/loading/playing/paused/seek/end/error", "Original audio off/on", "Share/save/cancel/failure", "Return to original timeline position"],
+      "navigation": "Automatically present a recap only when eligible output exists; no mandatory generation action. Open from its card using source-based motion over blurred underlying page. Original audio setting is consistent in preview and export.",
+      "placeholder_demo_pair": "One eligible-day sample and one no-recap day. Sample 2 chapters is a display count, not an eligibility threshold.",
+      "historical_figma_sections": ["8011:23489", "8134:16449", "8148:31312"],
+      "migration": "30-second existing recap format remains; do not copy obsolete forced recap/generate-again/Try another flows. Exact eligibility belongs to algorithm/interface, not UI count checks."
+    },
+    {
+      "id": "DEVICE", "label": "Device connection, battery, storage and sync", "routes": ["device"],
+      "states": ["Not connected", "Connecting/cancel", "Connection failed/retry", "Connected new recordings", "Connected no new recordings", "Syncing/progress/cancel", "Sync interrupted/retry", "Synced", "Low battery", "Charging", "Storage full", "Unknown battery/capacity", "Automatic capture on/off"],
+      "navigation": "Device tab -> connect/sync or compact state-specific sheet. Status/battery tap cycling is demo-only, not production control. Storage is passive compact status; cloud purchase entry is in Account.",
+      "placeholder_demo_pair": "Unknown values shown as unavailable and bound to device fields. Demo 82%, 24.3/64 GB and 12.4/60 GB are labeled fixtures in specifications, not hardware capacity commitments.",
+      "historical_figma_sections": ["8011:23484", "8011:23485"],
+      "migration": "Apply accepted 055 bounds atop 053. Preserve full product image, smaller connection typography, no HMI annotations, no Settings route."
+    },
+    {
+      "id": "DIAL", "label": "Left Dial configuration", "routes": ["device + dial sheet", "dial (legacy direct route)"],
+      "states": ["Photo current", "15-second current", "30-second current", "Long video current", "2-minute selected", "5-minute selected", "Unchanged save disabled", "Saving", "Applied success", "Device offline", "Apply failed/no acknowledgment", "Unsaved change dismiss guard"],
+      "navigation": "Left Dial row under Automatic capture opens the retained compact 052 sheet. Four physical dial positions cycle with up 20 degrees next/down previous; only long slot swaps 2/5 minutes. App display does not claim to turn physical hardware.",
+      "placeholder_demo_pair": "Same four-slot configuration; demonstrate report vs draft vs confirmed values separately.",
+      "historical_figma_hint": ["8240:30642"],
+      "migration": "Use existing sheet rather than resurrecting the old full-page dial or product hotspot. Do not update confirmed setting before device acknowledgment in production."
+    },
+    {
+      "id": "FIRMWARE", "label": "Firmware information and update prompt", "routes": ["device + update modal"],
+      "states": ["Quiet footer version", "Update available prompt", "Ready preview", "Updating preview", "Complete preview", "Interrupted preview/retry"],
+      "navigation": "Firmware remains final footer metadata; update needed can open prompt. Do not add Settings navigation to reach it.",
+      "placeholder_demo_pair": "Production placeholder version comes from device; demo 1.0.3 is fictional and has no installed update result.",
+      "historical_figma_nodes": ["2487:482", "8354:23639", "8354:23763", "8354:23887"],
+      "migration": "Keep minimal visual prompt and explicit service ownership; no invented OTA rollout/retry/recovery policy."
+    },
+    {
+      "id": "IMPORT", "label": "Internal local import and Life processing status", "routes": ["device + import picker", "device + import progress", "diary + status strip"],
+      "states": ["Quiet Import media (test) entry", "Photos/files selection", "Cancel/no selection", "Importing/progress", "Import complete awaiting processing", "Import failed/retry", "Cancelled", "Processing sample", "Ready sample", "Details from status strip"],
+      "navigation": "Only user-selected media is eligible for import. Picker cancellation creates no partial import. Life uses compact status strip with text and action, not an isolated endless spinner. Test route cannot imply backend processing occurred.",
+      "placeholder_demo_pair": "Separate local import completion from backend processing. Demo may simulate transitions but never claim real upload/algorithm work.",
+      "historical_state_nodes": ["4029:42162", "4029:42324"],
+      "migration": "Retain source capture time/timezone/location provenance interface requirements. Browser selection cannot reliably provide native Photos metadata; empty/absent GPS is not fabricated. UI test 8 items and 500 MB cap are browser fixture safeguards, not product/import/API definitions."
+    },
+    {
+      "id": "ACCOUNT", "label": "Account home and local profile", "routes": ["account", "account + profile editor"],
+      "states": ["Default avatar", "Custom local avatar", "Name edit", "Choose/remove image", "Invalid image/name", "Pending image load", "Save", "Save failure with draft retained", "Unsaved dismiss guard"],
+      "navigation": "Avatar and Edit both open the same editor. Save commits; back/cancel with changes asks discard/stay. User content is not translated automatically when app language changes.",
+      "placeholder_demo_pair": "Accepted original profile card with neutral slots or Gordon fixture. Local test profile is not evidence of authenticated account.",
+      "historical_figma_sections": ["8011:23486"],
+      "migration": "Apply accepted 055 layout, lower section order and line bounds; do not import the rejected centered avatar/header."
+    },
+    {
+      "id": "PREFERENCES", "label": "What matters to me / preference selection", "routes": ["preferences", "saved-preferences", "preferences + editor sheet"],
+      "states": ["Tag catalog", "Selected/unselected tag", "Search", "No matching interest", "Add my own preference after no match", "Saved custom preferences", "Edit/delete custom preference", "Unsaved guard", "Save success/failure"],
+      "navigation": "Account -> choose interests -> tag search/selection. Free-text addition is secondary after not finding an interest, not the first action. Save returns to previous context; deleting preference does not regenerate or erase memories.",
+      "placeholder_demo_pair": "Tag labels and descriptions have English/Chinese system text; user-authored preferences preserve source language.",
+      "migration": "Keep compact editor visual style and keyboard handling. Interface owns algorithm application/version, not this UI audit."
+    },
+    {
+      "id": "PLAN", "label": "Storage plan", "routes": ["plans", "plans + review modal"],
+      "states": ["60 GB free current", "500 GB selected", "1 TB selected", "Review plan", "Cancel", "Payment handoff preview", "Purchase unavailable/error presentation"],
+      "navigation": "Account Storage plan -> choose capacity -> review -> payment provider boundary. Current plan changes only on trusted service result, not preview click.",
+      "placeholder_demo_pair": "Use confirmed plan values: 60 GB free, 500 GB US$5/month, 1 TB US$8/month. Used capacity is service-supplied or demo fixture.",
+      "migration": "Use Storage plan title rather than My storage. Do not invent payment provider, taxes, renewal, cancellation or prorating terms."
+    },
+    {
+      "id": "APP_SETTINGS", "label": "Notifications, language, appearance and photo watermark", "routes": ["notifications", "language", "account + appearance sheet", "account + watermark switch"],
+      "states": ["Notifications on/off", "System permission denied/explanation", "English selected", "Simplified Chinese selected", "Light selected", "Dark selected", "Photo watermark example on/off"],
+      "navigation": "All settings share the same compact subpage/header/list rhythm. Language/theme changes update system UI without losing user notes or current navigation. Return goes to Account.",
+      "placeholder_demo_pair": "Full English/Chinese and light/dark variants; photo watermark appearance must not implicitly settle its unconfirmed default/scope.",
+      "migration": "Do not restore oversized system-default form styling, tiny title wrapping or tab bar lifting above keyboard."
+    },
+    {
+      "id": "PRIVACY_HELP", "label": "Privacy & Data, Help & Feedback, About and legal", "routes": ["privacy", "help", "account + about/license/legal sheets"],
+      "states": ["Privacy data categories", "Account export handoff", "Delete account/data warning", "Privacy policy/terms placeholder", "FAQ list/detail", "General feedback form", "Support handoff", "Version/licenses", "Logout confirmation"],
+      "navigation": "Account section order stays approved. Legal/account deletion/support actions must distinguish an unconnected preview from a completed service operation. Back from nested informational sheet preserves parent page.",
+      "placeholder_demo_pair": "Layout and full content slots are provided, but legal copy/real contact destination/account deletion policy are not invented as final facts.",
+      "historical_figma_sections": ["8011:23487", "8011:23488"],
+      "migration": "Retain complete visually consistent subpages; no blank default forms. Flag backend/service/legal ownership for unresolved content."
+    }
+  ],
+  "retire_from_active_1029": [
+    {"item": "Old Life designs", "scope": "Old waterfall layout, duplicated Sunday/Today heading, homepage search, All memories/Starred row, brand row, Calendar word/button, rejected 054/055 homepage proposals and 056 v1 centered logo", "action": "Keep history only in 1024, not active 1029 pages/backgrounds/components."},
+    {"item": "Aha", "scope": "Aha cards, expanded Aha viewers, share-only Aha day and 0–3 Aha layout laboratory", "historical_section": "8011:23490", "action": "Suspended in this version. Do not add to current navigation. Historical dependency copies must not become visible or reachable active designs."},
+    {"item": "Photo collage / illustrated memory / Try another", "action": "Suspended; no active production action promises. Existing history stays in 1024."},
+    {"item": "Chapter enlarged media overlays", "scope": "048 source-to-center Chapter viewers superseded by 052 inline media", "action": "Exclude Chapter-specific overlays; retain valid Captured and Recap viewers by semantic context."},
+    {"item": "Device Settings page and gear", "action": "Removed in 053. Legacy routes redirect to Device; no new navigation entry."},
+    {"item": "Product HMI leader lines/hotspots and button labels", "action": "Rejected 052 device visualization; retain clean 053 product image."},
+    {"item": "Giant gray storage cards / full-width Back to latest button", "action": "Use compact status and small text-level return control."},
+    {"item": "Account centered avatar and expanded divider bounds", "action": "Use original horizontal profile card and accepted 055 bounds."},
+    {"item": "Unselected brand variants", "action": "No uppercase ONE or lowercase one B in active 1029; only selected A."},
+    {"item": "Process boards and compare arrows", "action": "No revision log, previous alternatives, red annotations, rejected candidates or before/after comparisons in clean active screens. Source file retains history."}
+  ],
+  "quantity_audit": [
+    {"id": "Q1", "severity": "handoff-critical", "path": "UI-DEV-053_2026-10-28/source/current.js", "line": 25, "evidence": "detail() explicitly concatenates Live1, Live2 and one manual material and names the section Three moments, excluding the hero.", "interpretation": "A fixed demo fixture, not a product minimum/maximum or required type mix.", "required_handoff": "Render ordered materials[] from the interface. Neutral section label. Hero is separate and excluded from material count. Do not truncate to three or pad missing items."},
+    {"id": "Q2", "severity": "historical-lab-only", "path": "UI-DEV-053_2026-10-28/source/core.js", "line": 48, "evidence": "layout query validates at most 5 C and 3 A within 8 characters.", "interpretation": "Old isolated layout laboratory; current.js overwrites sample days and clears Aha.", "required_handoff": "Remove such limits from active 1029 specifications and implementation requirements. If keeping density examples, call them sample cases and include data beyond prior demo counts."},
+    {"id": "Q3", "severity": "fixture-only", "path": "UI-DEV-053_2026-10-28/source/current.js", "line": 16, "evidence": "Sample days are assigned two, one and one chapter and Aha array is cleared.", "interpretation": "Finite authored demo dataset; does not define daily output quota.", "required_handoff": "Timeline consumes chapters[] and pagination/continuation from data. Zero/one/many are resilience cases, not algorithm generation rules."},
+    {"id": "Q4", "severity": "display-count-only", "path": "UI-DEV-053_2026-10-28/source/current.js", "line": 22, "evidence": "Recap subtitle says 2 chapters · 30 sec.", "interpretation": "Two is sample count; fixed 30 seconds is the separately confirmed recap format.", "required_handoff": "Derive chapter count from recap result metadata; never require two chapters to display or generate a recap."},
+    {"id": "Q5", "severity": "preview-not-limit", "path": "UI-DEV-053_2026-10-28/source/core.js", "line": 202, "evidence": "Captured by me shows originals.slice(0,3) plus See all.", "interpretation": "A home-module preview density, not total captured media capacity.", "required_handoff": "Keep See all access and full list; do not silently truncate data outside the module preview."},
+    {"id": "Q6", "severity": "preview-not-limit", "path": "UI-DEV-053_2026-10-28/source/lifestyle052.js", "evidence": "Collection preview uses events.slice(0,3) and has See all.", "interpretation": "Three visible evidence examples are a preview, not a lifestyle output limit.", "required_handoff": "Full evidence list must be accessible; collection counts/metrics reference source evidence and service output."},
+    {"id": "Q7", "severity": "demo-safeguard-only", "path": "UI-DEV-053_2026-10-28/source/viewer-actions.js", "evidence": "Import sample starts with 8 and browser picker guards 500 MB.", "interpretation": "Preview timing/local browser safeguard; not approved native import/algorithm caps.", "required_handoff": "Native/import API may expose its own explicit constraints. Do not write 8 assets or 500 MB into product definition from this demo."},
+    {"id": "Q8", "severity": "pending-algorithm-definition", "path": "UI-DEV-053_2026-10-28/source/lifestyle052.js", "evidence": "Fishing 8 outings, citywalk 7 walks and running 6 runs are authored fixture collections.", "interpretation": "No verified clustering, formation threshold or real health/statistics result.", "required_handoff": "Do not infer five-event eligibility or fixed KPI count. UI shows typed optional metrics, evidence and formation status supplied by the future contract."}
+  ],
+  "new_file_acceptance_needed": [
+    "Read actual new-file pages/nodes and record mapping from source IDs; historical receipts cannot prove new-file existence.",
+    "Verify every active top-level family has both placeholder and sample-content representation, and every critical empty/loading/error/edit/return state is reachable or explicitly specified.",
+    "Verify copied prototype links resolve within Nexleap-1029; no links back to old file IDs or removed pages.",
+    "Verify every Life/modal background uses accepted header, all Device/Account states use accepted bounds, and selected brand A is used consistently.",
+    "Check hidden nodes and nested instances for old Diary naming, homepage search, old tab icons, Aha, 3–5 assets/1–5 chapters limits and old Chapter enlarged viewers.",
+    "Visual review in English/Chinese, light/dark, 393/375 and long text; icons remain aligned and semantic labels do not wrap unexpectedly.",
+    "Prototype walkthrough must verify source-return scroll/focus, keyboard tab behavior, cancellation, retained drafts and reduced motion separately from static screen existence.",
+    "Native implementation, real hardware, upload, model processing, login, payment, export and OTA require separate evidence; this audit certifies none of them."
+  ]
+}

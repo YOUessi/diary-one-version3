@@ -1,0 +1,776 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D10A002030456D1200C46FAD /* DiaryOneAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001030456D1200C46FAD /* DiaryOneAppModel.swift */; };
+		D10A002130456D1200C46FAD /* FileDiaryArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001130456D1200C46FAD /* FileDiaryArchive.swift */; };
+		D10A002230456D1200C46FAD /* FileRawAssetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001230456D1200C46FAD /* FileRawAssetStore.swift */; };
+		D10A002330456D1200C46FAD /* DiaryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001330456D1200C46FAD /* DiaryModels.swift */; };
+		D10A002430456D1200C46FAD /* EvidenceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001430456D1200C46FAD /* EvidenceModels.swift */; };
+		D10A002530456D1200C46FAD /* LocalDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001530456D1200C46FAD /* LocalDay.swift */; };
+		D10A002630456D1200C46FAD /* RawAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001630456D1200C46FAD /* RawAsset.swift */; };
+		D10A002730456D1200C46FAD /* AppLibraryEvidenceBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001730456D1200C46FAD /* AppLibraryEvidenceBuilder.swift */; };
+		D10A002830456D1200C46FAD /* PhotoLibraryImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001830456D1200C46FAD /* PhotoLibraryImportService.swift */; };
+		D10A002930456D1200C46FAD /* LocalInteractionPreviewPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001930456D1200C46FAD /* LocalInteractionPreviewPipeline.swift */; };
+		D10A002A30456D1200C46FAD /* X01ResearchPipelineClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001A30456D1200C46FAD /* X01ResearchPipelineClient.swift */; };
+		D10A002B30456D1200C46FAD /* X02StagedPipelineClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A001B30456D1200C46FAD /* X02StagedPipelineClient.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		189DF2C730456D1400C46FAD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 189DF2AE30456D1200C46FAD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D10A000430456D1200C46FAD;
+			remoteInfo = DiaryOneInternal;
+		};
+		189DF2D130456D1400C46FAD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 189DF2AE30456D1200C46FAD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 189DF2B530456D1200C46FAD;
+			remoteInfo = DiaryOne;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D1A118013010230000000001 /* NexleapLaunch.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configurations/NexleapLaunch.xcconfig; sourceTree = "<group>"; };
+		189DF2B630456D1200C46FAD /* DiaryOne.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiaryOne.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		189DF2C630456D1400C46FAD /* DiaryOneTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiaryOneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		189DF2D030456D1400C46FAD /* DiaryOneUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiaryOneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D10A000130456D1200C46FAD /* DiaryOneInternal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiaryOneInternal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D10A001030456D1200C46FAD /* DiaryOneAppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/DiaryOneAppModel.swift; sourceTree = "<group>"; };
+		D10A001130456D1200C46FAD /* FileDiaryArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data/FileDiaryArchive.swift; sourceTree = "<group>"; };
+		D10A001230456D1200C46FAD /* FileRawAssetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data/FileRawAssetStore.swift; sourceTree = "<group>"; };
+		D10A001330456D1200C46FAD /* DiaryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Domain/DiaryModels.swift; sourceTree = "<group>"; };
+		D10A001430456D1200C46FAD /* EvidenceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Domain/EvidenceModels.swift; sourceTree = "<group>"; };
+		D10A001530456D1200C46FAD /* LocalDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Domain/LocalDay.swift; sourceTree = "<group>"; };
+		D10A001630456D1200C46FAD /* RawAsset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Domain/RawAsset.swift; sourceTree = "<group>"; };
+		D10A001730456D1200C46FAD /* AppLibraryEvidenceBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Infrastructure/Evidence/AppLibraryEvidenceBuilder.swift; sourceTree = "<group>"; };
+		D10A001830456D1200C46FAD /* PhotoLibraryImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Infrastructure/PhotoLibrary/PhotoLibraryImportService.swift; sourceTree = "<group>"; };
+		D10A001930456D1200C46FAD /* LocalInteractionPreviewPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Infrastructure/Pipeline/LocalInteractionPreviewPipeline.swift; sourceTree = "<group>"; };
+		D10A001A30456D1200C46FAD /* X01ResearchPipelineClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Infrastructure/Pipeline/X01ResearchPipelineClient.swift; sourceTree = "<group>"; };
+		D10A001B30456D1200C46FAD /* X02StagedPipelineClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Infrastructure/Pipeline/X02StagedPipelineClient.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D10A003030456D1200C46FAD /* Exceptions for "DiaryOne" folder in "DiaryOne" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/DiaryOneAppModel.swift,
+				Infrastructure/PhotoLibrary/PhotoLibraryImportService.swift,
+				Infrastructure/Pipeline/LocalInteractionPreviewPipeline.swift,
+				Infrastructure/Pipeline/X01ResearchPipelineClient.swift,
+				Infrastructure/Pipeline/X02StagedPipelineClient.swift,
+			);
+			target = 189DF2B530456D1200C46FAD /* DiaryOne */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		189DF2B830456D1200C46FAD /* DiaryOne */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D10A003030456D1200C46FAD /* Exceptions for "DiaryOne" folder in "DiaryOne" target */,
+			);
+			path = DiaryOne;
+			sourceTree = "<group>";
+		};
+		D10B000130458A0000C46FAD /* DiaryOneProductUI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DiaryOneProductUI;
+			sourceTree = "<group>";
+		};
+		D10C00013046A0000C46FAD /* DiaryOneProductIntegration */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DiaryOneProductIntegration;
+			sourceTree = "<group>";
+		};
+		189DF2C930456D1400C46FAD /* DiaryOneTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DiaryOneTests;
+			sourceTree = "<group>";
+		};
+		189DF2D330456D1400C46FAD /* DiaryOneUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DiaryOneUITests;
+			sourceTree = "<group>";
+		};
+		D10A000230456D1200C46FAD /* DiaryOneInternal */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DiaryOneInternal;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		189DF2B330456D1200C46FAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189DF2C330456D1400C46FAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189DF2CD30456D1400C46FAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10A000630456D1200C46FAD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		189DF2AD30456D1200C46FAD = {
+			isa = PBXGroup;
+			children = (
+				D1A118013010230000000001 /* NexleapLaunch.xcconfig */,
+				189DF2B830456D1200C46FAD /* DiaryOne */,
+				D10B000130458A0000C46FAD /* DiaryOneProductUI */,
+				D10C00013046A0000C46FAD /* DiaryOneProductIntegration */,
+				D10A000230456D1200C46FAD /* DiaryOneInternal */,
+				D10A000330456D1200C46FAD /* Shared Core Sources (DiaryOneInternal) */,
+				189DF2C930456D1400C46FAD /* DiaryOneTests */,
+				189DF2D330456D1400C46FAD /* DiaryOneUITests */,
+				189DF2B730456D1200C46FAD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		189DF2B730456D1200C46FAD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				189DF2B630456D1200C46FAD /* DiaryOne.app */,
+				D10A000130456D1200C46FAD /* DiaryOneInternal.app */,
+				189DF2C630456D1400C46FAD /* DiaryOneTests.xctest */,
+				189DF2D030456D1400C46FAD /* DiaryOneUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D10A000330456D1200C46FAD /* Shared Core Sources (DiaryOneInternal) */ = {
+			isa = PBXGroup;
+			children = (
+				D10A001030456D1200C46FAD /* DiaryOneAppModel.swift */,
+				D10A001130456D1200C46FAD /* FileDiaryArchive.swift */,
+				D10A001230456D1200C46FAD /* FileRawAssetStore.swift */,
+				D10A001330456D1200C46FAD /* DiaryModels.swift */,
+				D10A001430456D1200C46FAD /* EvidenceModels.swift */,
+				D10A001530456D1200C46FAD /* LocalDay.swift */,
+				D10A001630456D1200C46FAD /* RawAsset.swift */,
+				D10A001730456D1200C46FAD /* AppLibraryEvidenceBuilder.swift */,
+				D10A001830456D1200C46FAD /* PhotoLibraryImportService.swift */,
+				D10A001930456D1200C46FAD /* LocalInteractionPreviewPipeline.swift */,
+				D10A001A30456D1200C46FAD /* X01ResearchPipelineClient.swift */,
+				D10A001B30456D1200C46FAD /* X02StagedPipelineClient.swift */,
+			);
+			name = "Shared Core Sources (DiaryOneInternal)";
+			path = DiaryOne;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		189DF2B530456D1200C46FAD /* DiaryOne */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 189DF2DA30456D1400C46FAD /* Build configuration list for PBXNativeTarget "DiaryOne" */;
+			buildPhases = (
+				189DF2B230456D1200C46FAD /* Sources */,
+				189DF2B330456D1200C46FAD /* Frameworks */,
+				189DF2B430456D1200C46FAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				189DF2B830456D1200C46FAD /* DiaryOne */,
+				D10B000130458A0000C46FAD /* DiaryOneProductUI */,
+				D10C00013046A0000C46FAD /* DiaryOneProductIntegration */,
+			);
+			name = DiaryOne;
+			packageProductDependencies = (
+			);
+			productName = DiaryOne;
+			productReference = 189DF2B630456D1200C46FAD /* DiaryOne.app */;
+			productType = "com.apple.product-type.application";
+		};
+		189DF2C530456D1400C46FAD /* DiaryOneTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 189DF2DD30456D1400C46FAD /* Build configuration list for PBXNativeTarget "DiaryOneTests" */;
+			buildPhases = (
+				189DF2C230456D1400C46FAD /* Sources */,
+				189DF2C330456D1400C46FAD /* Frameworks */,
+				189DF2C430456D1400C46FAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				189DF2C830456D1400C46FAD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				189DF2C930456D1400C46FAD /* DiaryOneTests */,
+			);
+			name = DiaryOneTests;
+			packageProductDependencies = (
+			);
+			productName = DiaryOneTests;
+			productReference = 189DF2C630456D1400C46FAD /* DiaryOneTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		189DF2CF30456D1400C46FAD /* DiaryOneUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 189DF2E030456D1400C46FAD /* Build configuration list for PBXNativeTarget "DiaryOneUITests" */;
+			buildPhases = (
+				189DF2CC30456D1400C46FAD /* Sources */,
+				189DF2CD30456D1400C46FAD /* Frameworks */,
+				189DF2CE30456D1400C46FAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				189DF2D230456D1400C46FAD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				189DF2D330456D1400C46FAD /* DiaryOneUITests */,
+			);
+			name = DiaryOneUITests;
+			packageProductDependencies = (
+			);
+			productName = DiaryOneUITests;
+			productReference = 189DF2D030456D1400C46FAD /* DiaryOneUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		D10A000430456D1200C46FAD /* DiaryOneInternal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D10A000A30456D1200C46FAD /* Build configuration list for PBXNativeTarget "DiaryOneInternal" */;
+			buildPhases = (
+				D10A000530456D1200C46FAD /* Sources */,
+				D10A000630456D1200C46FAD /* Frameworks */,
+				D10A000730456D1200C46FAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D10A000230456D1200C46FAD /* DiaryOneInternal */,
+				D10B000130458A0000C46FAD /* DiaryOneProductUI */,
+				D10C00013046A0000C46FAD /* DiaryOneProductIntegration */,
+			);
+			name = DiaryOneInternal;
+			packageProductDependencies = (
+			);
+			productName = DiaryOneInternal;
+			productReference = D10A000130456D1200C46FAD /* DiaryOneInternal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		189DF2AE30456D1200C46FAD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					189DF2B530456D1200C46FAD = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					189DF2C530456D1400C46FAD = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D10A000430456D1200C46FAD;
+					};
+					189DF2CF30456D1400C46FAD = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 189DF2B530456D1200C46FAD;
+					};
+					D10A000430456D1200C46FAD = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 189DF2B130456D1200C46FAD /* Build configuration list for PBXProject "DiaryOne" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 189DF2AD30456D1200C46FAD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 189DF2B730456D1200C46FAD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				189DF2B530456D1200C46FAD /* DiaryOne */,
+				D10A000430456D1200C46FAD /* DiaryOneInternal */,
+				189DF2C530456D1400C46FAD /* DiaryOneTests */,
+				189DF2CF30456D1400C46FAD /* DiaryOneUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		189DF2B430456D1200C46FAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189DF2C430456D1400C46FAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189DF2CE30456D1400C46FAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10A000730456D1200C46FAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		189DF2B230456D1200C46FAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189DF2C230456D1400C46FAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		189DF2CC30456D1400C46FAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10A000530456D1200C46FAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D10A002030456D1200C46FAD /* DiaryOneAppModel.swift in Sources */,
+				D10A002130456D1200C46FAD /* FileDiaryArchive.swift in Sources */,
+				D10A002230456D1200C46FAD /* FileRawAssetStore.swift in Sources */,
+				D10A002330456D1200C46FAD /* DiaryModels.swift in Sources */,
+				D10A002430456D1200C46FAD /* EvidenceModels.swift in Sources */,
+				D10A002530456D1200C46FAD /* LocalDay.swift in Sources */,
+				D10A002630456D1200C46FAD /* RawAsset.swift in Sources */,
+				D10A002730456D1200C46FAD /* AppLibraryEvidenceBuilder.swift in Sources */,
+				D10A002830456D1200C46FAD /* PhotoLibraryImportService.swift in Sources */,
+				D10A002930456D1200C46FAD /* LocalInteractionPreviewPipeline.swift in Sources */,
+				D10A002A30456D1200C46FAD /* X01ResearchPipelineClient.swift in Sources */,
+				D10A002B30456D1200C46FAD /* X02StagedPipelineClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		189DF2C830456D1400C46FAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D10A000430456D1200C46FAD /* DiaryOneInternal */;
+			targetProxy = 189DF2C730456D1400C46FAD /* PBXContainerItemProxy */;
+		};
+		189DF2D230456D1400C46FAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 189DF2B530456D1200C46FAD /* DiaryOne */;
+			targetProxy = 189DF2D130456D1400C46FAD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		189DF2D830456D1400C46FAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		189DF2D930456D1400C46FAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		189DF2DB30456D1400C46FAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1A118013010230000000001 /* NexleapLaunch.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"DiaryOne/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Diary One";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.diaryone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		189DF2DC30456D1400C46FAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1A118013010230000000001 /* NexleapLaunch.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"DiaryOne/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Diary One";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.diaryone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		189DF2DE30456D1400C46FAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.DiaryOneTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiaryOneInternal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DiaryOneInternal";
+			};
+			name = Debug;
+		};
+		189DF2DF30456D1400C46FAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.DiaryOneTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiaryOneInternal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DiaryOneInternal";
+			};
+			name = Release;
+		};
+		189DF2E130456D1400C46FAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.DiaryOneUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = DiaryOne;
+			};
+			name = Debug;
+		};
+		189DF2E230456D1400C46FAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.DiaryOneUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = DiaryOne;
+			};
+			name = Release;
+		};
+		D10A000830456D1200C46FAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1A118013010230000000001 /* NexleapLaunch.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Diary One Internal";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select photos and videos for Diary One internal pipeline testing.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.diaryone.internal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DIARY_ONE_INTERNAL $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D10A000930456D1200C46FAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1A118013010230000000001 /* NexleapLaunch.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Diary One Internal";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select photos and videos for Diary One internal pipeline testing.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexleap.diaryone.internal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DIARY_ONE_INTERNAL $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		189DF2B130456D1200C46FAD /* Build configuration list for PBXProject "DiaryOne" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				189DF2D830456D1400C46FAD /* Debug */,
+				189DF2D930456D1400C46FAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		189DF2DA30456D1400C46FAD /* Build configuration list for PBXNativeTarget "DiaryOne" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				189DF2DB30456D1400C46FAD /* Debug */,
+				189DF2DC30456D1400C46FAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		189DF2DD30456D1400C46FAD /* Build configuration list for PBXNativeTarget "DiaryOneTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				189DF2DE30456D1400C46FAD /* Debug */,
+				189DF2DF30456D1400C46FAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		189DF2E030456D1400C46FAD /* Build configuration list for PBXNativeTarget "DiaryOneUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				189DF2E130456D1400C46FAD /* Debug */,
+				189DF2E230456D1400C46FAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D10A000A30456D1200C46FAD /* Build configuration list for PBXNativeTarget "DiaryOneInternal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D10A000830456D1200C46FAD /* Debug */,
+				D10A000930456D1200C46FAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 189DF2AE30456D1200C46FAD /* Project object */;
+}

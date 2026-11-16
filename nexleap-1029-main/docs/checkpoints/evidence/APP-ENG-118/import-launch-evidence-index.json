@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-23",
+  "historical_scope": "Import and launch acceptance before the selected B icon integration; retained, not latest package identity.",
+  "superseded_by": "docs/checkpoints/evidence/APP-ENG-118/b-accepted/evidence-index.json",
+  "source_baseline_commit": "69df8fffebbcfa0a687126ce1e6b3f2507d8f5dc",
+  "status": "import and launch scope validated locally; integration commit and device acceptance separate",
+  "project_guard": {
+    "before": "1368c052d19bc3342b895368154975f7bfbbc6ff9e752f8dceadd49c2eb3933e",
+    "after": "fb49828304491f1d3c1b01500593c731a1df017a4e681ca3f3fb97513e86dcce",
+    "final_check": "PASS",
+    "snapshots": "docs/checkpoints/evidence/APP-ENG-118/ProjectGuard/",
+    "approval_and_rollback": "docs/checkpoints/APP-ENG-118-launchscreen-2026-10-23.md"
+  },
+  "ordinary_build_matrix": {
+    "DiaryOne_Debug": "PASS",
+    "DiaryOne_Release": "PASS",
+    "DiaryOneInternal_Debug": "PASS",
+    "DiaryOneInternal_Release": "PASS",
+    "command_line_xcconfig_override": false,
+    "logs": "artifacts/APP-ENG-118/logs/Nexleap038Launch-{DiaryOne,DiaryOneInternal}-{Debug,Release}.log"
+  },
+  "frontend_release": {
+    "result": "PASS",
+    "display_version": "Nexleap 1.1 (1023)",
+    "log": "artifacts/APP-ENG-118/logs/Nexleap038Launch-FrontendReview-Release-Retry.log",
+    "initial_sandbox_failure_preserved": "artifacts/APP-ENG-118/logs/Nexleap038Launch-FrontendReview-Release.log"
+  },
+  "unit_tests": {
+    "test_functions_passed": 13,
+    "parameterized_executions_passed": 14,
+    "failures": 0,
+    "summary": "docs/checkpoints/evidence/APP-ENG-118/launch-contract-summary.json",
+    "receipt": "artifacts/APP-ENG-118/receipts/Nexleap038LaunchContract.xcresult"
+  },
+  "final_ui_tests": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "runtime_warnings": 0,
+    "summary": "docs/checkpoints/evidence/APP-ENG-118/import-ui-explicit-final-summary.json",
+    "receipt": "artifacts/APP-ENG-118/receipts/Nexleap038ImportUI-ExplicitFinal.xcresult",
+    "installed_package_identity": "docs/checkpoints/evidence/APP-ENG-118/final-simulator-install.json",
+    "new_copy_assertion": "今天还没有生成记忆。",
+    "screenshots": "artifacts/APP-ENG-118/screenshots/Nexleap038ImportScreenshotsExplicitFinal/",
+    "screenshots_superseded": "artifacts/APP-ENG-118/screenshots/Nexleap038ImportScreenshotsFinal/"
+  },
+  "cold_launch_visual_evidence": {
+    "held_frame": "artifacts/APP-ENG-118/screenshots/Nexleap038LaunchHeldExplicitFinal.png",
+    "video": "artifacts/APP-ENG-118/screenshots/Nexleap038LaunchColdExplicitFinal.mp4",
+    "extracted_frames": "artifacts/APP-ENG-118/screenshots/Nexleap038LaunchColdFrames/",
+    "first_inspected_system_surface_video_time_seconds": 11.79,
+    "inspection": "Black system launch surface, then white approved wordmark and Just Explore on black; sampled transition has no white launch surface before the intended light Life page.",
+    "timing_limit": "App-managed 1300 ms hold plus 200 ms fade; OS scheduling and opening animation are not included."
+  },
+  "evidence_boundaries": [
+    "Only isolated DEBUG fixtures and local test stores were used; no user library, selected media or remote algorithm calls.",
+    "Real import remains an atomic foreground sheet operation. Its sheet cannot dismiss while busy; after completion or failure the Life banner is visible. The progress fixture is not background-import acceptance.",
+    "Physical iPhone installation and real selected-media importing were not repeated in this subtask.",
+    "No claim of backend integration or production readiness.",
+    "Large artifacts are Git-ignored and retained locally. JSON receipts and guard snapshots are prepared for the integration owner's Git handoff."
+  ]
+}

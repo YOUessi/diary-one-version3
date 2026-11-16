@@ -1,0 +1,71 @@
+function NexleapIconSaveInverse({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="2307:4060" data-name="Nexleap/Icon/SaveInverse">
+      <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--d1-color-viewer-icon-primary,white)] text-center top-[12px]" data-node-id="2307:4061" style={{ fontVariationSettings: '"wdth" 100' }}>
+        <SFSymbol>{`Image(systemName: "square.and.arrow.down")`}</SFSymbol>
+      </div>
+    </div>
+  );
+}
+
+function NexleapIconShare({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="2303:3528" data-name="Nexleap/Icon/Share">
+      <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--d1-color-icon-primary,#171717)] text-center top-[12px]" data-node-id="2303:3529" style={{ fontVariationSettings: '"wdth" 100' }}>
+        <SFSymbol>{`Image(systemName: "square.and.arrow.up")`}</SFSymbol>
+      </div>
+    </div>
+  );
+}
+
+export default function LightChapterMomentActions() {
+  return (
+    <div className="relative size-full" data-node-id="8323:33378" data-name="Light / Chapter moment actions">
+      <button className="absolute backdrop-blur-[4px] bg-[var(--base,#faf9f6)] block cursor-pointer h-[852px] left-0 opacity-24 top-0 w-[393px]" data-node-id="8323:33379" data-name="Blur original Chapter" />
+      <div className="absolute bg-[var(--surface,white)] h-[240px] left-0 overflow-clip rounded-[24px] top-[612px] w-[393px]" data-node-id="8323:33381" data-name="Compact actions">
+        <div className="absolute bg-[var(--border,#e3dfd7)] h-[4px] left-[176px] top-[10px] w-[40px]" data-node-id="8323:33382" data-name="Grabber" />
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[24px] left-[20px] text-[18px] text-[color:var(--ink,#171717)] top-[30px] w-[300px]" data-node-id="8323:33383" style={{ fontVariationSettings: '"wdth" 100' }}>
+          This moment
+        </p>
+        <button className="absolute block cursor-pointer left-[329px] overflow-clip size-[44px] top-[18px]" data-node-id="8323:33384" data-name="Close">
+          <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[24px] left-[22px] text-[18px] text-[color:var(--ink,#171717)] text-center top-[10px] w-[44px]" data-node-id="8323:33385" style={{ fontVariationSettings: '"wdth" 100' }}>
+            ×
+          </p>
+        </button>
+        <button className="absolute block cursor-pointer h-[52px] left-[20px] overflow-clip top-[87px] w-[353px]" data-node-id="8323:33387" data-name="Share">
+          <NexleapIconShare className="absolute left-[12px] size-[20px] top-[16px]" />
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[24px] left-[48px] text-[15px] text-[color:var(--ink,#171717)] text-left top-[14px] w-[285px]" data-node-id="8323:33390" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Share
+          </p>
+        </button>
+        <button className="absolute block cursor-pointer h-[52px] left-[20px] overflow-clip top-[143px] w-[353px]" data-node-id="8323:33392" data-name="Save to Photos">
+          <NexleapIconSaveInverse className="absolute left-[12px] size-[20px] top-[16px]" />
+          <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[24px] left-[48px] text-[15px] text-[color:var(--ink,#171717)] text-left top-[14px] w-[285px]" data-node-id="8323:33395" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Save to Photos
+          </p>
+        </button>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / section / 18–24 Semibold: Font(family: "SF Pro", style: Semibold, size: 18, weight: 590, lineHeight: 24, letterSpacing: 0), Nexleap / body / 15–24 Regular: Font(family: "SF Pro", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Nexleap/Icon/Share
+**Node ID:** 2303:3528
+
+UI-REV-027. Canonical SF Symbol square.and.arrow.up. 24 pt visual slot; use within existing 44 pt action target. Product routing is owned by the parent, not this icon.
+
+## Nexleap/Icon/SaveInverse
+**Node ID:** 2307:4060
+
+UI-REV-027. SF Symbol square.and.arrow.down. 24 pt visual slot. Parent owns hit target and interaction.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,12 @@
+{
+  "admission_state": "ACCEPTED",
+  "cancel_effect": "NONE",
+  "cancel_requested": false,
+  "client_attempt_id": "91c288cb-8853-411e-bae1-95bca48ffc6c",
+  "contract_id": "diary_one_jobs_draft_v0.2",
+  "error_code": null,
+  "job_id": "31a19bb6-a1b9-45f8-83ad-6ee9cf716e77",
+  "principal_id": "be005-fixture-principal-001",
+  "revision": 2,
+  "service_scope_id": "be005-r2-fixture-scope-001"
+}

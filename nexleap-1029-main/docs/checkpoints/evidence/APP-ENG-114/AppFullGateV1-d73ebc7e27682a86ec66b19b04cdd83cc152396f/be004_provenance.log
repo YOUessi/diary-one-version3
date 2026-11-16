@@ -1,0 +1,238 @@
+{
+  "artifact_kind": "APP103_BE004_ORIGINAL_JSON_PROVENANCE",
+  "status": "PASS",
+  "scope": "38_ORIGINAL_JSON_RESOURCES_ONLY_NOT_HTTP_OR_UPLOAD_ACCEPTANCE",
+  "manifest_sha256": "630c36b6679317a7eee3c1e50a7cbf299b1edce663e69d0a1edec49bf3e05069",
+  "profile_sha256": "6a31b385ce10eb5eb682039e14d06aea7f98437a9b924389f03ce821a91c23e7",
+  "resource_count": 38,
+  "files": [
+    {
+      "resource": "BE004_manifest.json",
+      "original_path": "manifest.json",
+      "bytes": 18075,
+      "sha256": "630c36b6679317a7eee3c1e50a7cbf299b1edce663e69d0a1edec49bf3e05069"
+    },
+    {
+      "resource": "BE004_profile.json",
+      "original_path": "07_Cloud_Backend/contracts/processing_profiles/be004_r2_v163_fixture_v1.json",
+      "bytes": 1692,
+      "sha256": "6a31b385ce10eb5eb682039e14d06aea7f98437a9b924389f03ce821a91c23e7"
+    },
+    {
+      "resource": "BE004_all_copy_blocked_bundle.json",
+      "original_path": "all_copy_blocked/bundle.json",
+      "bytes": 2059,
+      "sha256": "2974b45fe6390f0a1890085f5d4c12b85cb632546c6e65168326029bb082ccca"
+    },
+    {
+      "resource": "BE004_all_copy_blocked_context.json",
+      "original_path": "all_copy_blocked/context.json",
+      "bytes": 725,
+      "sha256": "c4e3aab20e8b4ca904106fcdd27767b877bc8417455e0f10e77c9b6a07fca90d"
+    },
+    {
+      "resource": "BE004_all_copy_blocked_result.json",
+      "original_path": "all_copy_blocked/result.json",
+      "bytes": 21806,
+      "sha256": "5e6a3cfead6330ce220a43fccb3fffde962b8278b2c25d83ef942821dea289d7"
+    },
+    {
+      "resource": "BE004_all_copy_blocked_exchange.json",
+      "original_path": "all_copy_blocked/exchange.json",
+      "bytes": 9069,
+      "sha256": "b07b56ca60a0af23870886144e15341ef7079170098f5b604bcb213015caace9"
+    },
+    {
+      "resource": "BE004_all_perception_blocked_bundle.json",
+      "original_path": "all_perception_blocked/bundle.json",
+      "bytes": 3276,
+      "sha256": "3977d8ad9d77522b42e4fd4ffc79b1df83b2ec4b24379bf807b4ad1561a1dd57"
+    },
+    {
+      "resource": "BE004_all_perception_blocked_context.json",
+      "original_path": "all_perception_blocked/context.json",
+      "bytes": 890,
+      "sha256": "b97103758e55594a5b851592d9f09a5f459cfdc500d270f841c1271e33ee90dc"
+    },
+    {
+      "resource": "BE004_all_perception_blocked_result.json",
+      "original_path": "all_perception_blocked/result.json",
+      "bytes": 24252,
+      "sha256": "d115989eeccb720b8880dbb7cbe5f37c9c917cc9c1591d038828f61978338cc2"
+    },
+    {
+      "resource": "BE004_all_perception_blocked_exchange.json",
+      "original_path": "all_perception_blocked/exchange.json",
+      "bytes": 9295,
+      "sha256": "23349ede32120f7be76a1d426b34549fb16645d1ab1cb4c50254040d18f1b502"
+    },
+    {
+      "resource": "BE004_empty_bundle.json",
+      "original_path": "empty/bundle.json",
+      "bytes": 3276,
+      "sha256": "a22dff8a8245dd4d3602b9ff73711502613eb9bf8b4cbfca78ee42686d348eaa"
+    },
+    {
+      "resource": "BE004_empty_context.json",
+      "original_path": "empty/context.json",
+      "bytes": 890,
+      "sha256": "6007d282249052c7cc5a305fc4d20f2d5aa7c833dd036d287882e0c9a331db33"
+    },
+    {
+      "resource": "BE004_empty_result.json",
+      "original_path": "empty/result.json",
+      "bytes": 20296,
+      "sha256": "86affe027c533f1491b5aa21a56613d2c279e5dd7e82b6047035f18e1cbc75f6"
+    },
+    {
+      "resource": "BE004_empty_exchange.json",
+      "original_path": "empty/exchange.json",
+      "bytes": 9265,
+      "sha256": "03049889b2424ac7c600d8e939d1bb5e085c4036d7522b5195b1cceff1534e3d"
+    },
+    {
+      "resource": "BE004_fallback_bundle.json",
+      "original_path": "fallback/bundle.json",
+      "bytes": 2059,
+      "sha256": "7099e89f7ded9869503d76bebada885cdbb47154df085ff606a17dedbba2c71a"
+    },
+    {
+      "resource": "BE004_fallback_context.json",
+      "original_path": "fallback/context.json",
+      "bytes": 725,
+      "sha256": "b9bc4c1a2c6c2cf9def954de69b5a471c42eae883a5abf1567ab8267a71aece2"
+    },
+    {
+      "resource": "BE004_fallback_result.json",
+      "original_path": "fallback/result.json",
+      "bytes": 23946,
+      "sha256": "9c293551991b78abb250199806346530d012330a1c2145f3966a7dcb4b4f7f6b"
+    },
+    {
+      "resource": "BE004_fallback_exchange.json",
+      "original_path": "fallback/exchange.json",
+      "bytes": 9078,
+      "sha256": "bfc4454e8b90d9d5788f6986acd059befbc972d8f955d4c5120d37f91b5ae184"
+    },
+    {
+      "resource": "BE004_highlight_bundle.json",
+      "original_path": "highlight/bundle.json",
+      "bytes": 2059,
+      "sha256": "7f450f18e3cabb8f2878a019902177fc2930fb4995f4107ca11dd8150a92a879"
+    },
+    {
+      "resource": "BE004_highlight_context.json",
+      "original_path": "highlight/context.json",
+      "bytes": 725,
+      "sha256": "db6270cfa318b1d5c3a5c6909687140f6d17bed8743e7bb484b20b82295b6ed6"
+    },
+    {
+      "resource": "BE004_highlight_result.json",
+      "original_path": "highlight/result.json",
+      "bytes": 22804,
+      "sha256": "1677b945a336175029bec3593ccbfc228827e385a4f732bd7c63aa607ce77213"
+    },
+    {
+      "resource": "BE004_highlight_exchange.json",
+      "original_path": "highlight/exchange.json",
+      "bytes": 9064,
+      "sha256": "21235dc2d37ecf6c22c260af96aaaea2309fdb6bbcbae2291c34bf6ecdc08a6a"
+    },
+    {
+      "resource": "BE004_partial_delivery_bundle.json",
+      "original_path": "partial_delivery/bundle.json",
+      "bytes": 6927,
+      "sha256": "35af26f3b613ac3d11d2790185c0b7f95a0cca120a178f899e592825c439c008"
+    },
+    {
+      "resource": "BE004_partial_delivery_context.json",
+      "original_path": "partial_delivery/context.json",
+      "bytes": 1385,
+      "sha256": "ad12cbec564fc61401ede59f83be0f5fd82909c5ba1befdea76dbdb06760e29a"
+    },
+    {
+      "resource": "BE004_partial_delivery_result.json",
+      "original_path": "partial_delivery/result.json",
+      "bytes": 56946,
+      "sha256": "041c85fb07cd43233c0dacc256a143bbb302d4e0bc4bb9f7b7f3a916fb7108dc"
+    },
+    {
+      "resource": "BE004_partial_delivery_exchange.json",
+      "original_path": "partial_delivery/exchange.json",
+      "bytes": 9909,
+      "sha256": "df42dea50857774618f015f1994d6e149b04f3e5467eef44c6f3635272f43476"
+    },
+    {
+      "resource": "BE004_partial_perception_blocked_bundle.json",
+      "original_path": "partial_perception_blocked/bundle.json",
+      "bytes": 6927,
+      "sha256": "8978cee73fcde146ca26451cc2cfb7467d06a7692ef7b74b559b93f752658f24"
+    },
+    {
+      "resource": "BE004_partial_perception_blocked_context.json",
+      "original_path": "partial_perception_blocked/context.json",
+      "bytes": 1385,
+      "sha256": "119f6528d8bae44f6a353ba4542210d8d1fcf209c2047a7c9e2f1d428a95eb0c"
+    },
+    {
+      "resource": "BE004_partial_perception_blocked_result.json",
+      "original_path": "partial_perception_blocked/result.json",
+      "bytes": 57654,
+      "sha256": "7986f1f9075ee359488ccf880ce2182182334b7aed415d049118f019f009c8f7"
+    },
+    {
+      "resource": "BE004_partial_perception_blocked_exchange.json",
+      "original_path": "partial_perception_blocked/exchange.json",
+      "bytes": 9926,
+      "sha256": "0425e532372bb6406718c06bc57b6bd96cb542a2603a2e0585677dc4b0c72624"
+    },
+    {
+      "resource": "BE004_soft_length_retained_bundle.json",
+      "original_path": "soft_length_retained/bundle.json",
+      "bytes": 2059,
+      "sha256": "2f528a24e2e950b0eed44a5fbc993b0cfacdd46b330385a2a6260ddcb299bc8a"
+    },
+    {
+      "resource": "BE004_soft_length_retained_context.json",
+      "original_path": "soft_length_retained/context.json",
+      "bytes": 725,
+      "sha256": "7f7aaf8bfaf3bb9773caf7267df6bff4a81bf370fa54d4065f80fab6634f1228"
+    },
+    {
+      "resource": "BE004_soft_length_retained_result.json",
+      "original_path": "soft_length_retained/result.json",
+      "bytes": 23056,
+      "sha256": "e71c185286a159096d1d174a8519a76b60cbebccb74914e60e11fe83239d5a32"
+    },
+    {
+      "resource": "BE004_soft_length_retained_exchange.json",
+      "original_path": "soft_length_retained/exchange.json",
+      "bytes": 9075,
+      "sha256": "ab3d6430cc4f20a58a2a84109ac1ca59c9886c4c82f375e0d799abde15e46aae"
+    },
+    {
+      "resource": "BE004_visible_bundle.json",
+      "original_path": "visible/bundle.json",
+      "bytes": 6927,
+      "sha256": "be5d09e324e794959509327f8922676bee04a529ea6f8640077779970bb4f1cf"
+    },
+    {
+      "resource": "BE004_visible_context.json",
+      "original_path": "visible/context.json",
+      "bytes": 1385,
+      "sha256": "559e14b0076100ac31c1c937a76bea6b8acc2e0d62dcc9ffc411bcbaa6247f2d"
+    },
+    {
+      "resource": "BE004_visible_result.json",
+      "original_path": "visible/result.json",
+      "bytes": 57943,
+      "sha256": "6db689b48fff57c06d5887939f36c9b047440d9c7944d6bc63409d711b47dd7a"
+    },
+    {
+      "resource": "BE004_visible_exchange.json",
+      "original_path": "visible/exchange.json",
+      "bytes": 9896,
+      "sha256": "dc6b383b65627ee5c390cd90a393c9eeff9e299c48258954d505a4e328d763a7"
+    }
+  ]
+}

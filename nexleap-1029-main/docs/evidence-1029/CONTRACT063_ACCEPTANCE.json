@@ -1,0 +1,120 @@
+{
+  "schema": "docs/API_CONTRACT_1029.json",
+  "schemaSHA256": "0009b2b8c82a8298ac1f9ad250f2829fcaab5d6e76e55754895035aa6a540159",
+  "scenariosSHA256": "a9a7d48954ed3f9e02ef3e4ebd349dc622fbabd59ab34b3c8127e48cefc87854",
+  "checkedAtUTC": "2026-10-30T04:49:37.090910+00:00",
+  "python": "3.9.6",
+  "validatorMode": "LIMITED zero-dependency keyword checks",
+  "fullMetaschemaValidation": "not_run_dependency_unavailable",
+  "refsResolved": 107,
+  "definitions": 49,
+  "examples": 7,
+  "frontendScenarios": 3,
+  "negativeCases": 6,
+  "checks": [
+    {
+      "name": "local_import_is_not_manual_capture",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "name": "empty_day_is_explicit",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "name": "device_received_not_applied",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "name": "configured_plan_display_prices",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "name": "service_failure_retries_original_generation",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "name": "explicit_note_upsert",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "name": "explicit_note_delete",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "name": "six_chapters_variable_body_counts_preserve_supplied_order",
+      "expected": "accept",
+      "passed": true,
+      "chapters": 6,
+      "materialsPerChapter": [
+        7,
+        1,
+        0,
+        2,
+        9,
+        6
+      ],
+      "meaning": "Schema accepts fixture and serialization preserves supplied order; native adapter/render proof is separate."
+    },
+    {
+      "name": "one_chapter_seven_materials_is_valid",
+      "expected": "accept",
+      "passed": true,
+      "chapters": 1,
+      "materialsPerChapter": [
+        7
+      ],
+      "meaning": "Schema accepts fixture and serialization preserves supplied order; native adapter/render proof is separate."
+    },
+    {
+      "name": "zero_chapters_explicit_no_content_is_valid",
+      "expected": "accept",
+      "passed": true,
+      "chapters": 0,
+      "materialsPerChapter": [],
+      "meaning": "Schema accepts fixture and serialization preserves supplied order; native adapter/render proof is separate."
+    },
+    {
+      "name": "empty_upsert",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "name": "whitespace_upsert",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "name": "delete_with_text",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "name": "delete_without_version",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "name": "invalid_civil_date",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "name": "unknown_wire_field",
+      "expected": "reject",
+      "passed": true
+    }
+  ],
+  "limits": [
+    "No real API call, media read, device operation, or Xcode test is performed.",
+    "x-invariants and source/authorization/ACK semantics require adapter and integration acceptance.",
+    "Fallback URI/date-time checks are deliberately narrower than a complete standards validator; fallback is not Draft2020 metaschema validation.",
+    "Arbitrary lists are schema-valid; visual layout and service order still need native UI/adapter evidence."
+  ]
+}

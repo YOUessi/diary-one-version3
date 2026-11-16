@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-23",
+  "status": "PASS before final non-actionable status-copy correction; superseded by b-accepted evidence",
+  "superseded_by": "docs/checkpoints/evidence/APP-ENG-118/b-accepted/evidence-index.json",
+  "unit": {
+    "functions_passed": 21,
+    "executions_passed": 25,
+    "failed": 0,
+    "summary": "unit-summary.json"
+  },
+  "ui": {
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "summary": "ui-summary.json",
+    "screenshots": 26
+  },
+  "builds": {
+    "internal_debug": "PASS",
+    "ui_runner_debug": "PASS",
+    "offline_internal_release": "PASS",
+    "consumer_release": "PASS"
+  },
+  "guard_sha256": "fb49828304491f1d3c1b01500593c731a1df017a4e681ca3f3fb97513e86dcce",
+  "built_and_installed_before_and_after_match": true,
+  "hashes": {
+    "DiaryOneInternal": "845ccb5b2819797b1a6f2873f41c8bd93511e7fa03408e0e0ab060412b1108e8",
+    "DiaryOneInternal.debug.dylib": "e8d8a3fbdf53832f7d689508b3ebc4a35bae9c1abdda8c80b950ec505bd5f20e",
+    "Info.plist": "2b412ce27df2547b69d9793f208da8c84f9c24de8da1f013570cb21726c61025",
+    "Assets.car": "373ad25586db314f19548122a973602c3a8be8692973fca545fb3cf88b81b086"
+  },
+  "local_simulator_archive": "artifacts/APP-ENG-118/b-final/packages/Nexleap-1.1-1023-B-Simulator-Debug.zip",
+  "archive_sha256": "a261bee9648e02638a9d1d5abccdfeccf03fdead42cdc16930e33db159d87be3",
+  "local_evidence": "artifacts/APP-ENG-118/b-final/",
+  "note": "The subsequent copy fix removes tap instructions in non-actionable import-sheet cards. Earlier passes remain preserved; use b-accepted for final source/package evidence. This archive targets the simulator, not physical iPhone."
+}

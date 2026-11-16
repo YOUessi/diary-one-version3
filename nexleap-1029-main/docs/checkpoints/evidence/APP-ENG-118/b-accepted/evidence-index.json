@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-23",
+  "status": "PASS — final simulator integration, offline only",
+  "supersedes": [
+    "docs/checkpoints/evidence/APP-ENG-118/b-final/pre-copy-fix-summary.json",
+    "docs/checkpoints/evidence/APP-ENG-118/import-launch-evidence-index.json"
+  ],
+  "source_baseline": "69df8fffebbcfa0a687126ce1e6b3f2507d8f5dc",
+  "scope": [
+    "B tab assets and renderer; Account unchanged",
+    "Life local import status and no unexplained refresh affordance",
+    "Non-actionable failed/cancelled cards do not invite a tap",
+    "Settings/search interior integration",
+    "Persistent black system launch plus 1.3s hold and 0.2s app fade"
+  ],
+  "unit": {
+    "functions_passed": 23,
+    "executions_passed": 27,
+    "suites": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runtime_warnings": 0,
+    "summary": "docs/checkpoints/evidence/APP-ENG-118/b-accepted/unit-summary.json",
+    "receipt": "artifacts/APP-ENG-118/b-accepted/receipts/Nexleap038BAccepted-Unit-Retry.xcresult"
+  },
+  "ui": {
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "runtime_warnings": 0,
+    "suites": {
+      "import": 4,
+      "settings": 5,
+      "icon_B": 1
+    },
+    "summary": "docs/checkpoints/evidence/APP-ENG-118/b-accepted/ui-summary.json",
+    "receipt": "artifacts/APP-ENG-118/b-accepted/receipts/Nexleap038BAccepted-UI.xcresult",
+    "screenshots": 26,
+    "screenshot_directory": "artifacts/APP-ENG-118/b-accepted/screenshots/ui-full/",
+    "manifest": "docs/checkpoints/evidence/APP-ENG-118/b-accepted/screenshot-manifest.json"
+  },
+  "builds": {
+    "internal_debug_build_for_testing": "PASS",
+    "ui_runner_debug": "PASS",
+    "internal_offline_release": "PASS",
+    "consumer_release": "PASS",
+    "compiled_black_launch_checks": "PASS",
+    "logs": "artifacts/APP-ENG-118/b-accepted/logs/"
+  },
+  "project_guard": {
+    "result": "PASS",
+    "sha256": "fb49828304491f1d3c1b01500593c731a1df017a4e681ca3f3fb97513e86dcce",
+    "B_required_pbx_change": false
+  },
+  "package_identity": "docs/checkpoints/evidence/APP-ENG-118/b-accepted/package-identity.json",
+  "retained_failures": [
+    {
+      "receipt": "artifacts/APP-ENG-118/b-accepted/receipts/Nexleap038BAccepted-Unit.xcresult",
+      "cause": "Normal build removed the test plug-in before test-without-building. Product unit tests could not start. Repackaging via build-for-testing fixed the harness; no product workaround.",
+      "retry": "artifacts/APP-ENG-118/b-accepted/receipts/Nexleap038BAccepted-Unit-Retry.xcresult"
+    }
+  ],
+  "visual_qa": {
+    "B_eight_states": "All four selected tabs in light/dark inspected on pre-copy-fix B screenshots; final ten UI tests recaptured the same states.",
+    "final_sample_checks": [
+      "English actionable failed banner",
+      "Chinese dark stored banner and no-generated-memory empty copy",
+      "English light Privacy & Data",
+      "Chinese dark Privacy & Data"
+    ],
+    "result": "No observed glyph clipping, stretched icon slots, broken page titles or card overflow in inspected default-size iPhone 16 Pro frames.",
+    "coverage_limit": "Not an exhaustive all-device or accessibility-size audit."
+  },
+  "cold_start": {
+    "contract_retested_in_final_bundle": true,
+    "foreground_no_replay_retested": true,
+    "earlier_visual_receipt": "docs/checkpoints/evidence/APP-ENG-118/import-launch-evidence-index.json#cold_launch_visual_evidence",
+    "earlier_visual_limit": "Cold-launch video/held frame predate B. Launch code is unchanged; these remain historical visual evidence rather than footage of the final B package."
+  },
+  "boundaries": [
+    "No physical iPhone installation; GD iPhone unavailable per coordinator read-only check.",
+    "Only DEBUG fixtures and local stores; no user's photos or remote algorithm calls.",
+    "Real import remains atomic and foreground in its sheet; progress fixture is not proof of background import.",
+    "No claim of production readiness or backend integration."
+  ]
+}

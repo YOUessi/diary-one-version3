@@ -1,0 +1,218 @@
+{
+  "schema_version": "NATIVE_BACKEND_CAPABILITIES_V2",
+  "meaning": "Coverage decisions, not proof of deployed or device-verified capability",
+  "bff": {
+    "GET /health": {
+      "adapter": "V4BackendServices.health",
+      "use": "diagnostic",
+      "ui": "no_new_page"
+    },
+    "GET /ready": {
+      "adapter": "V4BackendServices.readiness",
+      "use": "diagnostic",
+      "ui": "no_new_page"
+    },
+    "POST /v1/auth/otp/request": {
+      "adapter": "V4IdentityGateway.requestCode",
+      "use": "connected",
+      "ui": "existing_email_login"
+    },
+    "POST /v1/auth/otp/verify": {
+      "adapter": "V4IdentityGateway.verify",
+      "use": "connected",
+      "ui": "existing_email_verification"
+    },
+    "POST /v1/auth/oauth": {
+      "adapter": "V4IdentityGateway.signIn + V4PlatformSignIn.token",
+      "use": "platform_configuration_required",
+      "native_provider_code_added": true,
+      "real_authorization_verified": false,
+      "ui": "existing_apple_google_buttons"
+    },
+    "GET /v1/auth/session": {
+      "adapter": "V4IdentityGateway.restore",
+      "use": "connected",
+      "ui": "existing_identity_gate"
+    },
+    "POST /v1/auth/logout": {
+      "adapter": "V4IdentityGateway.signOut",
+      "use": "connected",
+      "ui": "existing_account_logout_and_confirmation_sheet",
+      "frozen_copy_still_mentions_demo": true,
+      "native_verified": false
+    },
+    "DELETE /v1/account": {
+      "adapter": "V4NativeRuntime.prepareAccountDeletion + confirmAccountDeletion + resumeAccountDeletionCleanup -> V4AccountDeletionService -> V4BackendServices.deleteAccountOnServer",
+      "use": "service_integrated_ui_absent",
+      "ui": "delete_action_absent_user_requires_frozen_actions",
+      "local_cleanup_and_confirmed_recovery_added": true,
+      "ambiguous_response_auto_confirmed": false,
+      "native_verified": false
+    },
+    "POST /v1/day-revisions": {
+      "adapter": "V4BFFClient.submit",
+      "use": "connected",
+      "ui": "existing_import"
+    },
+    "GET /v1/jobs/{job_id}": {
+      "adapter": "V4NativeRuntime.startRunner",
+      "use": "connected",
+      "ui": "existing_diary_and_preparing_states"
+    },
+    "POST /v1/share/daily-recap/render": {
+      "adapter": "V4DailyRecapService.renderMissing",
+      "use": "connected",
+      "ui": "existing_recap_card",
+      "max_slides": 30,
+      "native_card_duration_seconds": 30,
+      "large_plan_requires_health_capacity": "NATIVE_RECAP_V2",
+      "native_verified": false
+    },
+    "POST /v1/share/collage/render": {
+      "adapter": "V4ShareArtifactService.collage -> V4BackendServices.collage",
+      "use": "service_integrated_ui_absent",
+      "ui": "collage_action_absent",
+      "native_verified": false
+    },
+    "POST /v1/share/illustrated/render": {
+      "adapter": "V4ShareArtifactService.illustration -> V4BackendServices.illustration",
+      "use": "service_integrated_ui_absent",
+      "ui": "illustration_action_absent",
+      "native_verified": false
+    },
+    "POST /v1/evidence/semantic-analyze": {
+      "adapter": "V4BackendServices.analyze",
+      "use": "optional_diagnostic",
+      "ui": "no_automatic_remote_fallback"
+    },
+    "POST /v1/evidence/semantic-route": {
+      "adapter": "V4BackendServices.auditRoute",
+      "use": "optional_diagnostic",
+      "ui": "audit_echo_not_frame_selection"
+    },
+    "POST /v1/account/deletion-status": {
+      "adapter": "V4AccountDeletionService.recoverUnconfirmedDeletion -> V4BackendServices.accountDeletionConfirmed",
+      "use": "service_integrated_ui_absent",
+      "ui": "no_new_action",
+      "auth": "256_bit_recovery_capability_header_not_revoked_session",
+      "native_verified": false
+    }
+  },
+  "workers": {
+    "worker/result_checkpoint.py": {
+      "role": "manifest_bound_result_checkpoint_codec_recovery_readmission_required",
+      "entry": "worker.processor.process_job_sync",
+      "mobile_access": "indirect_via_day_revisions_and_jobs"
+    },
+    "worker/main.py": {
+      "role": "queue_and_recovery_scheduler",
+      "entry": "python -m worker.main",
+      "mobile_access": "indirect_via_day_revisions_and_jobs"
+    },
+    "worker/processor.py": {
+      "role": "owned_job_lock_download_algorithm_admission_persist",
+      "entry": "worker.main._run",
+      "mobile_access": "indirect_via_day_revisions_and_jobs"
+    },
+    "worker/x02_proxy.py": {
+      "role": "health_check_and_exact_evidence_profile_features_forwarding",
+      "entry": "worker.processor.process_job_sync",
+      "mobile_access": "indirect_via_day_revisions_and_jobs"
+    }
+  },
+  "algorithm": {
+    "/health": {
+      "use": "worker_readiness",
+      "mobile_access": "indirect_via_bff_health"
+    },
+    "/x02/v0.4.1/preview": {
+      "use": "worker_primary_product_v08_when_configured",
+      "mobile_access": "indirect_via_worker",
+      "required_revision": "REGION_ACTIVITY_THEME_GROUPS_V08_R6_06"
+    },
+    "/x02/v0.4.1/run-sidecar": {
+      "use": "research_review_tooling",
+      "mobile_access": "intentionally_not_exposed"
+    },
+    "/x02/v0.3/preview": {
+      "use": "legacy_research_preview",
+      "mobile_access": "intentionally_not_exposed"
+    },
+    "/x02/v0.3/run-sidecar": {
+      "use": "legacy_research_review_tooling",
+      "mobile_access": "intentionally_not_exposed"
+    },
+    "/x01/v0.1/preview": {
+      "use": "legacy_research_preview",
+      "mobile_access": "intentionally_not_exposed"
+    },
+    "/x01/v0.1/run-sidecar": {
+      "use": "legacy_research_review_tooling",
+      "mobile_access": "intentionally_not_exposed"
+    }
+  },
+  "dev_lite": {
+    "role": "local_alternative_to_postgres_redis_minio_worker",
+    "native_auth_parity": true,
+    "native_health_and_readiness_parity": true,
+    "account_deletion_recovery_receipt": true,
+    "exact_native_algorithm_revision_required_before_post": true,
+    "full_native_upload_capacity_required_before_post": true,
+    "fixed_product_preview_path": "/x02/v0.4.1/preview",
+    "algorithm_health_timeout_seconds": 5,
+    "missing_production_routes": [],
+    "single_node_only": true,
+    "not_a_second_mobile_worker": true
+  },
+  "formal_frontend_alignment": {
+    "baseline": "nexleap-1029-main",
+    "product_entry": "DiaryOneNativeIntegrated -> DiaryOneInternalApp -> V4NativeRuntime",
+    "product_network_routes": [
+      "GET /health",
+      "GET /ready",
+      "POST /v1/auth/otp/request",
+      "POST /v1/auth/otp/verify",
+      "POST /v1/auth/oauth",
+      "GET /v1/auth/session",
+      "POST /v1/auth/logout",
+      "DELETE /v1/account",
+      "POST /v1/account/deletion-status",
+      "POST /v1/day-revisions",
+      "GET /v1/jobs/{job_id}",
+      "POST /v1/share/daily-recap/render",
+      "POST /v1/share/collage/render",
+      "POST /v1/share/illustrated/render",
+      "POST /v1/evidence/semantic-analyze",
+      "POST /v1/evidence/semantic-route"
+    ],
+    "local_only_capabilities": {
+      "photo_import_and_original_ledger": "on_device_no_backend_route",
+      "chapter_search": "on_device_index_no_backend_route",
+      "chapter_notes_feedback_and_stars": "account_scoped_local_files_no_backend_route",
+      "display_language_and_notification_preferences": "account_scoped_local_files_no_push_registration",
+      "detail_media_playback_and_live_derivatives": "on_device_avfoundation_no_backend_route",
+      "system_share_and_save_to_photos": "on_device_share_sheet_no_backend_route",
+      "profile_name_and_avatar": "account_scoped_local_file_no_backend_route"
+    },
+    "internal_debug_protocols_not_in_product_entry": {
+      "GET /v1/service-info": "InternalCloudJobPipeline only; fixed Cloud Job v0.2 identity is not V08",
+      "POST /v1/jobs": "InternalCloudJobPipeline only; do not alias to product day-revisions",
+      "GET /v1/attempts/{client_attempt_id}": "Internal recovery journal only",
+      "GET /v1/jobs/{job_id}": "Internal v0.2 DTO conflicts with product polling DTO; product entry uses V4NativeRuntime",
+      "GET /v1/jobs/{job_id}/result": "Internal pinned R2 result bytes only",
+      "POST /v1/attempts/{client_attempt_id}/cancel": "Internal cancellation protocol only"
+    },
+    "external_prerequisites_not_backend_code": {
+      "apple_google_sign_in": "provider console IDs, entitlements and real authorization required",
+      "hardware_pairing_and_sync": "device protocol and hardware unavailable",
+      "push_notifications": "frozen frontend stores local preferences only and has no APNs registration contract",
+      "privacy_terms": "verified production URLs and legal approval required",
+      "ios_release": "Mac Xcode build, signing, archive and device acceptance required"
+    }
+  },
+  "verification": {
+    "native_compiled": false,
+    "device_verified": false,
+    "deployed_this_round": false
+  }
+}

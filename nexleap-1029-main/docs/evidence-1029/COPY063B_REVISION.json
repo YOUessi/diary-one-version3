@@ -1,0 +1,120 @@
+{
+  "reason": "User clarified halve the original paragraph, not five-word copy",
+  "chapters": [
+    {
+      "id": "hiking",
+      "before": {
+        "en": "The trees give way to sky.",
+        "zh": "穿过树林，遇见开阔。"
+      },
+      "after": {
+        "en": "The trail winds through trees and opens toward distant hills. A wooden bridge and shifting light make it worth slowing down.",
+        "zh": "小路穿过树林，远山慢慢展开。木桥与树影，让人想多停留一会儿。"
+      },
+      "fullNarrativeUnchanged": {
+        "en": "A narrow trail leads between the trees, then the view opens beyond the rocks. Leaves, a wooden bridge, and hills in the distance give this walk its changing rhythm. It is the kind of view that makes stopping for a moment feel like part of the walk.",
+        "zh": "小路穿过树林，木桥藏在叶影里。再望向山脊，远处的山谷慢慢展开。一路有近处的细节，也有值得停下来多看一会儿的风景。"
+      },
+      "englishWordsBeforeFull": 47,
+      "englishWordsAfter": 21,
+      "chineseCharsBeforeFull": 56,
+      "chineseCharsAfter": 30
+    },
+    {
+      "id": "cycling",
+      "before": {
+        "en": "A little further into autumn.",
+        "zh": "再骑一程秋色。"
+      },
+      "after": {
+        "en": "Sunlight crosses the road as it bends through autumn trees. With no hurry to arrive, the ride becomes its own small pleasure.",
+        "zh": "树影落在前方，转弯又是一片秋色。没有急着抵达的地方，只想再多骑一程。"
+      },
+      "fullNarrativeUnchanged": {
+        "en": "The road bends through the trees, with patches of sunlight crossing the way ahead. There is space to settle into the ride and notice how the colours change along the route. An ordinary stretch of road becomes a good reason to stay out a little longer.",
+        "zh": "树影落在前方的路上，转过弯又是另一片秋色。骑行的节奏慢慢稳定下来，视线也有余地看得更远。这段路没有特别的目的地，却让人想再多骑一会儿。"
+      },
+      "englishWordsBeforeFull": 46,
+      "englishWordsAfter": 22,
+      "chineseCharsBeforeFull": 67,
+      "chineseCharsAfter": 34
+    },
+    {
+      "id": "citywalk",
+      "before": {
+        "en": "A street worth slowing for.",
+        "zh": "慢下来，看街头。"
+      },
+      "after": {
+        "en": "Cafés, old façades and passing faces fill the street. Taking the long way leaves more to remember.",
+        "zh": "人流、咖啡桌和老建筑，让街头始终热闹。不必找景点，路过的细节就值得留下。"
+      },
+      "fullNarrativeUnchanged": {
+        "en": "People pass in both directions, with shop signs, café tables and old façades filling the view. There is plenty to notice without looking for a landmark. A few ordinary moments hold the energy of the street.",
+        "zh": "人们迎面走来，又擦肩而过。店招、街边的咖啡桌和老建筑的立面，让视线总有停留的地方。不必专门寻找某个景点，街道原本热闹的样子，就值得留下。"
+      },
+      "englishWordsBeforeFull": 36,
+      "englishWordsAfter": 17,
+      "chineseCharsBeforeFull": 68,
+      "chineseCharsAfter": 36
+    },
+    {
+      "id": "sea-fishing",
+      "before": {
+        "en": "The wait becomes a catch.",
+        "zh": "等待，换来鱼获。"
+      },
+      "after": {
+        "en": "The rod bends and the quiet wait turns into a catch. A small thrill to bring back from the water.",
+        "zh": "竿尖一弯，等待变成专注。收线，把鱼带上船，这趟出海便有了小小的惊喜。"
+      },
+      "fullNarrativeUnchanged": {
+        "en": "The boat rocks gently while the line disappears into blue water. Then the rod bends, the reel turns, and the quiet wait becomes a small rush of excitement. A fish in hand gives the morning something to remember.",
+        "zh": "船轻轻摇着，鱼线沉入蓝色的海面。竿尖一弯，等待就变成了专注：收线、稳住，再把鱼带上船。握住鱼获的那一刻，这趟出海有了具体的回忆。"
+      },
+      "englishWordsBeforeFull": 38,
+      "englishWordsAfter": 20,
+      "chineseCharsBeforeFull": 64,
+      "chineseCharsAfter": 34
+    },
+    {
+      "id": "gardening",
+      "before": {
+        "en": "A little sweetness, homegrown.",
+        "zh": "亲手摘下的一点甜。"
+      },
+      "after": {
+        "en": "Ripe strawberries fill a palm, then a basket. A little care comes back as something sweet.",
+        "zh": "从绿叶间摘下红草莓，攒成一篮。平日的照料，换回一点甜。"
+      },
+      "fullNarrativeUnchanged": {
+        "en": "Among the green leaves, ripe strawberries are ready to pick. A few careful reaches fill a palm, then a little basket. Looking after these plants comes back as something simple and sweet.",
+        "zh": "绿叶间的草莓已经红了。伸手轻轻摘下几颗，从掌心攒到小篮子里。平日照料的植物，终于把这一点甜还了回来。"
+      },
+      "englishWordsBeforeFull": 32,
+      "englishWordsAfter": 16,
+      "chineseCharsBeforeFull": 50,
+      "chineseCharsAfter": 27
+    },
+    {
+      "id": "model-making",
+      "before": {
+        "en": "Small pieces, quiet focus.",
+        "zh": "拼起喜欢的小事。"
+      },
+      "after": {
+        "en": "Align, press, turn, and check. Small parts take shape between both hands, making a quiet hour feel well spent.",
+        "zh": "对齐、按下，小零件慢慢有了轮廓。桌前安静的时间，被花在了喜欢的事上。"
+      },
+      "fullNarrativeUnchanged": {
+        "en": "Small parts spread the work into manageable steps: align, press, turn, and check. Little by little, the model takes shape between both hands. A quiet stretch at the desk becomes time spent making something of my own.",
+        "zh": "对齐、按下、转过来再看一眼。小零件在双手之间慢慢组合，熟悉的轮廓一点点出现。桌前这段安静的时间，被认真花在了喜欢的事情上。"
+      },
+      "englishWordsBeforeFull": 37,
+      "englishWordsAfter": 19,
+      "chineseCharsBeforeFull": 61,
+      "chineseCharsAfter": 34
+    }
+  ],
+  "manifestSHA256": "b2da472582337acf1ef546fa41414e6f550cc911234ae1ea2d337003e87af315"
+}

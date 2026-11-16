@@ -1,0 +1,146 @@
+const imgNexleapIconCheck = "https://www.figma.com/api/mcp/asset/fcc4f17d-fb91-4a8e-8518-91b583201214.svg";
+const imgFrame = "https://www.figma.com/api/mcp/asset/5071d445-9180-4bf3-bae3-18561dc57063.svg";
+
+type NexleapInterestProps = {
+  className?: string;
+  label?: string;
+  state?: "Default" | "Selected";
+};
+
+function NexleapInterest({ className, label = "Running", state = "Default" }: NexleapInterestProps) {
+  const isSelected = state === "Selected";
+  return (
+    <button className={className || `content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] ${isSelected ? "bg-[var(--ink,#171717)]" : "bg-[var(--subtle,#eeece7)]"}`} id={isSelected ? "node-8232_514" : "node-8232_512"}>
+      {state === "Default" && (
+        <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] text-left whitespace-nowrap" data-node-id="8232:513" style={{ fontVariationSettings: '"wdth" 100' }}>
+          {label}
+        </p>
+      )}
+      {isSelected && (
+        <>
+          <div className="relative shrink-0 size-[16px]" data-node-id="8232:515" data-name="Nexleap/Icon/check">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgNexleapIconCheck} />
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--button-ink,white)] text-left whitespace-nowrap" data-node-id="8232:517" style={{ fontVariationSettings: '"wdth" 100' }}>
+            {label}
+          </p>
+        </>
+      )}
+    </button>
+  );
+}
+
+export default function LightEnPreferencesBase() {
+  return (
+    <div className="bg-[var(--base,#faf9f6)] relative size-full" data-node-id="2541:16182" data-annotations="Tag-first flow. Taxonomy shown is a design sample, not finalized algorithm labels. Persist stable interest IDs separately from legacy/custom notes; no free-text Add on the initial screen. Custom entry is only reachable after failed search. Existing notes stay editable. Native search matches localized labels and aliases, handles empty query, IME composition and no results; no algorithm request on selection/save. Prototype demonstrates a representative Cycling selection, not live keyboard input." data-name="Light / EN / Preferences / base">
+      <div className="absolute bg-[var(--base,#faf9f6)] h-[44px] left-0 overflow-clip top-0 w-[393px]" data-node-id="8245:31415" data-name="iOS Status Bar">
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[17px] left-[24px] text-[12px] text-[color:var(--ink,#171717)] top-[14px] w-[50px]" data-node-id="8245:31416" style={{ fontVariationSettings: '"wdth" 100' }}>
+          9:41
+        </p>
+      </div>
+      <div className="absolute content-stretch flex gap-[var(--d1-layout-micro-gap,4px)] h-[52px] items-center left-[12px] overflow-clip top-[44px] w-[369px]" data-node-id="8245:31417" data-name="Navigation">
+        <button className="content-stretch cursor-pointer flex gap-[var(--d1-layout-micro-gap,4px)] items-center justify-center overflow-clip relative shrink-0 size-[44px]" data-node-id="8245:31418" data-name="Back · 44 pt">
+          <div className="relative shrink-0 size-[24px]" data-node-id="8245:31419" data-name="Nexleap/Icon/Back">
+            <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Medium'] font-[510] justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--ink,#171717)] text-center top-[12px]" data-node-id="I8245:31419;2303:3531" style={{ fontVariationSettings: '"wdth" 100' }}>
+              <SFSymbol>{`Image(systemName: "chevron.left")`}</SFSymbol>
+            </div>
+          </div>
+        </button>
+        <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[24px] relative shrink-0 text-[17px] text-[color:var(--ink,#171717)] w-[281px]" data-node-id="8245:31422" style={{ fontVariationSettings: '"wdth" 100' }}>
+          Memory Preferences
+        </p>
+      </div>
+      <div className="absolute h-[612px] left-[20px] overflow-x-clip overflow-y-auto top-[116px] w-[353px]" data-node-id="8245:31423" data-name="Scroll viewport">
+        <div className="absolute content-stretch flex flex-col gap-[20px] items-start left-0 overflow-clip top-0 w-[353px]" data-node-id="8245:31424" data-name="Screen content">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[27px] relative shrink-0 text-[20px] text-[color:var(--ink,#171717)] tracking-[-0.1px] w-[353px]" data-node-id="8245:31426" style={{ fontVariationSettings: '"wdth" 100' }}>
+            What matters to me
+          </p>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] w-[353px]" data-node-id="8245:31427" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Choose the interests I want to remember.
+          </p>
+          <a className="bg-[var(--subtle,#eeece7)] content-stretch cursor-pointer flex gap-[var(--d1-layout-compact-gap,8px)] items-center min-h-[48px] overflow-clip p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-card,12px)] shrink-0 w-[353px]" data-node-id="8245:31428" data-name="Find an interest">
+            <div className="relative shrink-0 size-[20px]" data-node-id="8245:31429" data-name="Nexleap/Icon/Search">
+              <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['SF_Pro:Regular'] font-normal justify-center leading-[0] left-[12px] size-[24px] text-[20px] text-[color:var(--ink,#171717)] text-center top-[12px]" data-node-id="I8245:31429;2303:3535" style={{ fontVariationSettings: '"wdth" 100' }}>
+                <SFSymbol>{`Image(systemName: "magnifyingglass")`}</SFSymbol>
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[25px] relative shrink-0 text-[17px] text-[color:var(--secondary,#625f59)] text-left w-[293px]" data-node-id="8245:31431" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Find an interest
+            </p>
+          </a>
+          <div className="content-center cursor-pointer flex flex-wrap gap-[var(--d1-layout-compact-gap,8px)] items-center overflow-clip relative shrink-0 w-[353px]" data-node-id="8245:31432" data-name="Interest choices">
+            <NexleapInterest className="bg-[var(--ink,#171717)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" state="Selected" />
+            <NexleapInterest className="bg-[var(--ink,#171717)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Fishing" state="Selected" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Dog walking" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Gardening" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Cycling" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Citywalk" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Food & dining" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Family" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Photography" />
+            <NexleapInterest className="bg-[var(--subtle,#eeece7)] content-stretch flex gap-[var(--d1-layout-compact-gap,8px)] items-center justify-center min-h-[44px] p-[var(--d1-space-12,12px)] relative rounded-[var(--d1-radius-full,999px)] shrink-0" label="Travel" />
+          </div>
+          <a className="content-stretch cursor-pointer flex gap-[var(--d1-layout-content-gap,16px)] h-[60px] items-center relative shrink-0 w-[353px]" data-node-id="8245:31458" data-name="Existing saved preferences">
+            <p className="[word-break:break-word] flex-[1_0_0] font-['SF_Pro:Regular'] font-normal leading-[25px] min-w-px relative text-[17px] text-[color:var(--ink,#171717)] text-left" data-node-id="I8245:31458;2545:15476" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Saved preferences
+            </p>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[20px] relative shrink-0 text-[14px] text-[color:var(--secondary,#625f59)] text-left whitespace-nowrap" data-node-id="I8245:31458;2545:15477" style={{ fontVariationSettings: '"wdth" 100' }}>
+              3 notes
+            </p>
+            <div className="relative shrink-0 size-[16px]" data-node-id="I8245:31458;2545:15478" data-name="Frame">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame} />
+            </div>
+          </a>
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="8245:31464" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Search if an interest isn’t listed here.
+          </p>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--ink,#171717)] h-[5px] left-[129.5px] rounded-[3px] top-[837px] w-[134px]" data-node-id="8245:31425" data-name="Home Indicator" />
+      <div className="absolute bg-[var(--base,#faf9f6)] content-stretch flex flex-col gap-[var(--d1-layout-compact-gap,8px)] items-start left-[20px] overflow-clip top-[748px] w-[353px]" data-node-id="8245:31465" data-name="Save preferences footer">
+        <a className="bg-[var(--ink,#171717)] content-stretch cursor-pointer flex gap-[var(--d1-layout-compact-gap,8px)] h-[48px] items-center justify-center overflow-clip relative rounded-[var(--d1-radius-card,12px)] shrink-0 w-[353px]" data-node-id="8245:31466" data-name="Save">
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--button-ink,white)] text-left whitespace-nowrap" data-node-id="8245:31467" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Save
+          </p>
+        </a>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / Metadata / 12–17 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 17, letterSpacing: 0), Nexleap / Section / 20–27 Semibold: Font(family: "SF Pro", style: Semibold, size: 20, weight: 590, lineHeight: 27, letterSpacing: -0.10000000149011612), Nexleap / Body EN / 17–25 Regular: Font(family: "SF Pro", style: Regular, size: 17, weight: 400, lineHeight: 25, letterSpacing: 0), Nexleap / Action / 15–20 Semibold: Font(family: "SF Pro", style: Semibold, size: 15, weight: 590, lineHeight: 20, letterSpacing: 0), Nexleap / Description / 14–20 Regular: Font(family: "SF Pro", style: Regular, size: 14, weight: 400, lineHeight: 20, letterSpacing: 0), Nexleap / Caption/Primary / 13–18 Regular: Font(family: "SF Pro", style: Regular, size: 13, weight: 400, lineHeight: 18, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Nexleap/Icon/Back
+**Node ID:** 2303:3530
+
+UI-REV-027. Canonical SF Symbol chevron.left. 24 pt visual slot; use within existing 44 pt action target. Product routing is owned by the parent, not this icon.
+
+## Nexleap/Icon/Search
+**Node ID:** 2303:3534
+
+UI-REV-027. Canonical SF Symbol magnifyingglass. 24 pt visual slot; use within existing 44 pt action target. Product routing is owned by the parent, not this icon.
+
+## Nexleap/Interest
+**Node ID:** 8232:518
+
+UI-DEV-050. Uses current Nexleap semantic colors and SF Pro styles; inherits Light/Dark. Text properties are localized by screen. Interest
+
+## Nexleap/Icon/check
+**Node ID:** 8232:449
+
+24 px optical grid; 1.7 px rounded stroke. Semantic ink, theme-aware.
+
+## Nexleap/ Settings row
+**Node ID:** 2545:15475
+
+Settings row; 60pt target, native editable label/value, chevron 16pt.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+Some elements have annotation data attributes. They provide extra information about how the element should be implemented.IMPORTANT: Do not ignore these annotation attributes. They should not appear in your final code.

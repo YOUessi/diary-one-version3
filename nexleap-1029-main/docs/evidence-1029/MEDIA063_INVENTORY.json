@@ -1,0 +1,2085 @@
+{
+  "date": "2026-10-30",
+  "manifestSHA256": "1268051a1e16c2546010e0b29ffddad355425bdc988fc9b150486d7dac41f42e",
+  "chapters": [
+    {
+      "id": "hiking",
+      "demoOnly": true,
+      "title": {
+        "en": "The trail opens up",
+        "zh": "走着走着，山谷就开阔了"
+      },
+      "summary": {
+        "en": "A narrow trail leads between the trees, then the view opens beyond the rocks. Leaves, a wooden bridge, and hills in the distance give this walk its changing rhythm. It is the kind of view that makes stopping for a moment feel like part of the walk.",
+        "zh": "小路穿过树林，木桥藏在叶影里。再望向山脊，远处的山谷慢慢展开。一路有近处的细节，也有值得停下来多看一会儿的风景。"
+      },
+      "teaser": {
+        "en": "The trees give way to sky.",
+        "zh": "穿过树林，遇见开阔。"
+      },
+      "tags": [
+        {
+          "en": "Hiking",
+          "zh": "徒步"
+        },
+        {
+          "en": "Outdoors",
+          "zh": "户外"
+        }
+      ],
+      "period": {
+        "en": "Demo",
+        "zh": "演示"
+      },
+      "myStory": "",
+      "hero": {
+        "src": "assets/hiking/hero.mp4",
+        "poster": "assets/hiking/hero-poster.jpg",
+        "duration": 2,
+        "width": 1080,
+        "height": 1920,
+        "hasAudio": false,
+        "excludedFromBodyCount": true,
+        "sourceMaterialId": "hiking-live-02",
+        "sha256": "7e05bb2e536fb24c1d69a6ccf02e8c1768f471c438a03571f9f9341c7dba45e3",
+        "objectPosition": "50% 50%",
+        "coverPosition": "50% 50%",
+        "objectFit": "cover",
+        "figmaPoster": "assets/hiking/hero-poster-figma.jpg"
+      },
+      "materials": [
+        {
+          "id": "hiking-live-01",
+          "type": "live",
+          "src": "assets/hiking/live-01.mp4",
+          "poster": "assets/hiking/live-01-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 11305315,
+          "sha256": "b7cfb1e27f5cc44484a5fdbae2d70db4275c9490def7c54c0ded15c0ecb9b9d8",
+          "sourceUrl": "https://www.pexels.com/video/autumn-walk-on-forest-trail-pov-29142354/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-29142354",
+            "source_url": "https://www.pexels.com/video/autumn-walk-on-forest-trail-pov-29142354/",
+            "creator": "8 K",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "70df3e588a4cc18a0dc1982dc6fcf5928cdd2224deed6ddab88801f0e676cb72",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/hiking/pexels_29142354.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 1.5,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 314,
+              "y": 0,
+              "width": 1530,
+              "height": 2720
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "The full uncropped source has excess wearer torso/legs and is not accepted for direct presentation. The approved upper 9:16 crop retains the path extending ahead, standing trees, and the approach to a small wooden bridge. A hand may briefly enter the lower edge; body/feet are not the subject. Source moments 1/3/5/7/9/11/13/15/17/19s were compared with a top crop; final Live uses 1.5–4.5s and bridge photo 18.2s, avoiding the near-foot 13s composition. Exact 1530x2720 crop and two selected final frames were rechecked. Physical camera mount remains unverified.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "A path between the trees",
+            "zh": "沿着林间小路"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/hiking/live-01-poster-figma.jpg"
+        },
+        {
+          "id": "hiking-photo-01",
+          "type": "photo",
+          "src": "assets/hiking/photo-01.jpg",
+          "poster": "assets/hiking/photo-01.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 664673,
+          "sha256": "3ab36576b422894666cf3da18907c58422de7d8a8cb71455b214ddc0cb2c00b8",
+          "sourceUrl": "https://www.pexels.com/video/autumn-walk-on-forest-trail-pov-29142354/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-29142354",
+            "source_url": "https://www.pexels.com/video/autumn-walk-on-forest-trail-pov-29142354/",
+            "creator": "8 K",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "70df3e588a4cc18a0dc1982dc6fcf5928cdd2224deed6ddab88801f0e676cb72",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/hiking/pexels_29142354.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 18.2,
+            "duration_seconds": null,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 314,
+              "y": 0,
+              "width": 1530,
+              "height": 2720
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "The full uncropped source has excess wearer torso/legs and is not accepted for direct presentation. The approved upper 9:16 crop retains the path extending ahead, standing trees, and the approach to a small wooden bridge. A hand may briefly enter the lower edge; body/feet are not the subject. Source moments 1/3/5/7/9/11/13/15/17/19s were compared with a top crop; final Live uses 1.5–4.5s and bridge photo 18.2s, avoiding the near-foot 13s composition. Exact 1530x2720 crop and two selected final frames were rechecked. Physical camera mount remains unverified.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "The little wooden bridge",
+            "zh": "叶影里的小木桥"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/hiking/photo-01-figma.jpg"
+        },
+        {
+          "id": "hiking-live-02",
+          "type": "live",
+          "src": "assets/hiking/live-02.mp4",
+          "poster": "assets/hiking/live-02-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 3377365,
+          "sha256": "0aa2af7439d9f8a60ae593d0023ad4afd54a78221d0a46af9d8f1518d959d923",
+          "sourceUrl": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-4606798",
+            "source_url": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+            "creator": "8 K",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "c5c376af04c340599f06e93a37869e0ebfb41ecf78187fb6065b8ca5e47f7f22",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/hiking/pexels_4606798.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 22,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              3840,
+              2160
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 1326,
+              "y": 24,
+              "width": 1188,
+              "height": 2112
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Only 16.0–26.5 seconds is approved under the corrected forward-facing criterion. Temporal full-frame and portrait contacts from 14.5 to 26.5s show the ridge, tree line, and valley ahead, with no wearer legs or feet. The source begins with downward body/foot views; those are rejected and must not be reused. The selected interval is an outward look from the ridge, not a claim of continuous walking. Physical camera mount remains unverified.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "The valley comes into view",
+            "zh": "山谷在眼前展开"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/hiking/live-02-poster-figma.jpg"
+        },
+        {
+          "id": "hiking-photo-02",
+          "type": "photo",
+          "src": "assets/hiking/photo-02.jpg",
+          "poster": "assets/hiking/photo-02.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 155269,
+          "sha256": "db314330b4fd99004dfbf07ab72cb7d299cf044fd301656dc81d8eea2f95b693",
+          "sourceUrl": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-4606798",
+            "source_url": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+            "creator": "8 K",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "c5c376af04c340599f06e93a37869e0ebfb41ecf78187fb6065b8ca5e47f7f22",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/hiking/pexels_4606798.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 26,
+            "duration_seconds": null,
+            "source_dimensions": [
+              3840,
+              2160
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 1326,
+              "y": 24,
+              "width": 1188,
+              "height": 2112
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Only 16.0–26.5 seconds is approved under the corrected forward-facing criterion. Temporal full-frame and portrait contacts from 14.5 to 26.5s show the ridge, tree line, and valley ahead, with no wearer legs or feet. The source begins with downward body/foot views; those are rejected and must not be reused. The selected interval is an outward look from the ridge, not a claim of continuous walking. Physical camera mount remains unverified.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "A little room to look further",
+            "zh": "向更远处望一眼"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/hiking/photo-02-figma.jpg"
+        },
+        {
+          "id": "hiking-video-01",
+          "type": "video",
+          "src": "assets/hiking/video-01.mp4",
+          "poster": "assets/hiking/video-01-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 10,
+          "audibleAudio": false,
+          "hasAudio": true,
+          "bytes": 15102050,
+          "sha256": "ba05d8719736f94ab4938cb9f074efab839e621aeb4a00eab6e08f17acadd4af",
+          "sourceUrl": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-4606798",
+            "source_url": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+            "creator": "8 K",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "c5c376af04c340599f06e93a37869e0ebfb41ecf78187fb6065b8ca5e47f7f22",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/hiking/pexels_4606798.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 16,
+            "duration_seconds": 10,
+            "source_dimensions": [
+              3840,
+              2160
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 1326,
+              "y": 24,
+              "width": 1188,
+              "height": 2112
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Only 16.0–26.5 seconds is approved under the corrected forward-facing criterion. Temporal full-frame and portrait contacts from 14.5 to 26.5s show the ridge, tree line, and valley ahead, with no wearer legs or feet. The source begins with downward body/foot views; those are rejected and must not be reused. The selected interval is an outward look from the ridge, not a claim of continuous walking. Physical camera mount remains unverified.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Original source audio retained",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "A pause above the valley",
+            "zh": "在山谷上方，停一会儿"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/hiking/video-01-poster-figma.jpg"
+        }
+      ],
+      "retainedFrom": "UI-DEV-060_2026-10-29",
+      "demoPresentation": {
+        "day": "2026-08-16",
+        "time": "09:20",
+        "place": {
+          "en": "Woodland trail",
+          "zh": "林间步道"
+        },
+        "provenance": "Fictional presentation label, not EXIF, GPS or a geocoded location."
+      }
+    },
+    {
+      "id": "cycling",
+      "demoOnly": true,
+      "title": {
+        "en": "A road through autumn",
+        "zh": "把秋天骑进记忆里"
+      },
+      "summary": {
+        "en": "The road bends through the trees, with patches of sunlight crossing the way ahead. There is space to settle into the ride and notice how the colours change along the route. An ordinary stretch of road becomes a good reason to stay out a little longer.",
+        "zh": "树影落在前方的路上，转过弯又是另一片秋色。骑行的节奏慢慢稳定下来，视线也有余地看得更远。这段路没有特别的目的地，却让人想再多骑一会儿。"
+      },
+      "teaser": {
+        "en": "A little further into autumn.",
+        "zh": "再骑一程秋色。"
+      },
+      "tags": [
+        {
+          "en": "Cycling",
+          "zh": "骑行"
+        },
+        {
+          "en": "Outdoors",
+          "zh": "户外"
+        }
+      ],
+      "period": {
+        "en": "Demo",
+        "zh": "演示"
+      },
+      "myStory": "",
+      "hero": {
+        "src": "assets/cycling/hero.mp4",
+        "poster": "assets/cycling/hero-poster.jpg",
+        "duration": 2,
+        "width": 1080,
+        "height": 1920,
+        "hasAudio": false,
+        "excludedFromBodyCount": true,
+        "sourceMaterialId": "cycling-live-01",
+        "sha256": "0849850040cd239e04d7d2d3a5786c561e28435e9266e7ef41119c37632ccbdd",
+        "objectPosition": "50% 50%",
+        "coverPosition": "50% 50%",
+        "objectFit": "cover",
+        "figmaPoster": "assets/cycling/hero-poster-figma.jpg"
+      },
+      "materials": [
+        {
+          "id": "cycling-live-01",
+          "type": "live",
+          "src": "assets/cycling/live-01.mp4",
+          "poster": "assets/cycling/live-01-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 10811268,
+          "sha256": "cfed18f0983102246164b9711d9d9b1dd1e91130cb93e3d9e08b0a3a69a0b315",
+          "sourceUrl": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-34607594",
+            "source_url": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+            "creator": "Bejan Adrian",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "00aa439cf63764617828db79df9c50f5868a7a43bb5bcdb01ae1ccaa04ff9f78",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/cycling/34607594.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 0,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 540,
+              "y": 0,
+              "width": 1080,
+              "height": 1920,
+              "outputWidth": 1080,
+              "outputHeight": 1920,
+              "mode": "native_crop_no_upscale",
+              "upscale": false
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Real continuous first-person cycling video. With the selected upper native 1080x1920 crop, the approved moments show the path, trees, sky, hills, and changing route ahead. The bicycle is absent or confined to the very bottom edge; wearer legs and feet are not the subject. The full uncropped source and unselected intervals are NOT approved: they include substantial handlebars and body.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Into the tree-lined road",
+            "zh": "骑进树影之间"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/cycling/live-01-poster-figma.jpg"
+        },
+        {
+          "id": "cycling-photo-01",
+          "type": "photo",
+          "src": "assets/cycling/photo-01.jpg",
+          "poster": "assets/cycling/photo-01.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 357205,
+          "sha256": "de1927e34a8ba3a96eb25d4973cd46faf4ba3945122aff8bccebfd57441c6a7a",
+          "sourceUrl": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-34607594",
+            "source_url": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+            "creator": "Bejan Adrian",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "00aa439cf63764617828db79df9c50f5868a7a43bb5bcdb01ae1ccaa04ff9f78",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/cycling/34607594.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 14,
+            "duration_seconds": null,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 540,
+              "y": 0,
+              "width": 1080,
+              "height": 1920,
+              "outputWidth": 1080,
+              "outputHeight": 1920,
+              "mode": "native_crop_no_upscale",
+              "upscale": false
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Real continuous first-person cycling video. With the selected upper native 1080x1920 crop, the approved moments show the path, trees, sky, hills, and changing route ahead. The bicycle is absent or confined to the very bottom edge; wearer legs and feet are not the subject. The full uncropped source and unselected intervals are NOT approved: they include substantial handlebars and body.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Light across the road",
+            "zh": "光落在路上"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/cycling/photo-01-figma.jpg"
+        },
+        {
+          "id": "cycling-live-02",
+          "type": "live",
+          "src": "assets/cycling/live-02.mp4",
+          "poster": "assets/cycling/live-02-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 6321785,
+          "sha256": "596136d184dab1d993179fff6860058be612769a507ecb8ece6f59f1db32b0fc",
+          "sourceUrl": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-34607594",
+            "source_url": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+            "creator": "Bejan Adrian",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "00aa439cf63764617828db79df9c50f5868a7a43bb5bcdb01ae1ccaa04ff9f78",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/cycling/34607594.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 55,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 540,
+              "y": 0,
+              "width": 1080,
+              "height": 1920,
+              "outputWidth": 1080,
+              "outputHeight": 1920,
+              "mode": "native_crop_no_upscale",
+              "upscale": false
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Real continuous first-person cycling video. With the selected upper native 1080x1920 crop, the approved moments show the path, trees, sky, hills, and changing route ahead. The bicycle is absent or confined to the very bottom edge; wearer legs and feet are not the subject. The full uncropped source and unselected intervals are NOT approved: they include substantial handlebars and body.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Around the next bend",
+            "zh": "下一个转弯"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/cycling/live-02-poster-figma.jpg"
+        },
+        {
+          "id": "cycling-photo-02",
+          "type": "photo",
+          "src": "assets/cycling/photo-02.jpg",
+          "poster": "assets/cycling/photo-02.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 393357,
+          "sha256": "c8067a21adf8ff18e83515e3511663e733c05a8f966783f032fb730eb24b0d4e",
+          "sourceUrl": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-34607594",
+            "source_url": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+            "creator": "Bejan Adrian",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "00aa439cf63764617828db79df9c50f5868a7a43bb5bcdb01ae1ccaa04ff9f78",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/cycling/34607594.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 110,
+            "duration_seconds": null,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 540,
+              "y": 0,
+              "width": 1080,
+              "height": 1920,
+              "outputWidth": 1080,
+              "outputHeight": 1920,
+              "mode": "native_crop_no_upscale",
+              "upscale": false
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Real continuous first-person cycling video. With the selected upper native 1080x1920 crop, the approved moments show the path, trees, sky, hills, and changing route ahead. The bicycle is absent or confined to the very bottom edge; wearer legs and feet are not the subject. The full uncropped source and unselected intervals are NOT approved: they include substantial handlebars and body.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Autumn further ahead",
+            "zh": "前方的秋色"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/cycling/photo-02-figma.jpg"
+        },
+        {
+          "id": "cycling-video-01",
+          "type": "video",
+          "src": "assets/cycling/video-01.mp4",
+          "poster": "assets/cycling/video-01-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 10,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 19931900,
+          "sha256": "5166e7101b1dfd30f0aa133e978100aa6a535afda15bcb307fff7be6c3920e3d",
+          "sourceUrl": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "pexels-34607594",
+            "source_url": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+            "creator": "Bejan Adrian",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "00aa439cf63764617828db79df9c50f5868a7a43bb5bcdb01ae1ccaa04ff9f78",
+            "source_file": "../UI-DEV-060_2026-10-29/assets/sources/cycling/34607594.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 95,
+            "duration_seconds": 10,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "x": 540,
+              "y": 0,
+              "width": 1080,
+              "height": 1920,
+              "outputWidth": 1080,
+              "outputHeight": 1920,
+              "mode": "native_crop_no_upscale",
+              "upscale": false
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SELECTED_CROP_ONLY",
+            "pov_evidence": "Real continuous first-person cycling video. With the selected upper native 1080x1920 crop, the approved moments show the path, trees, sky, hills, and changing route ahead. The bicycle is absent or confined to the very bottom edge; wearer legs and feet are not the subject. The full uncropped source and unselected intervals are NOT approved: they include substantial handlebars and body.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Ten seconds on the open road",
+            "zh": "沿着前方的路，骑十秒"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/cycling/video-01-poster-figma.jpg"
+        }
+      ],
+      "retainedFrom": "UI-DEV-060_2026-10-29",
+      "demoPresentation": {
+        "day": "2026-08-16",
+        "time": "13:40",
+        "place": {
+          "en": "Tree-lined road",
+          "zh": "林荫公路"
+        },
+        "provenance": "Fictional presentation label, not EXIF, GPS or a geocoded location."
+      }
+    },
+    {
+      "id": "citywalk",
+      "demoOnly": true,
+      "title": {
+        "en": "The city, up close",
+        "zh": "走进街道的日常"
+      },
+      "summary": {
+        "en": "People pass in both directions, with shop signs, café tables and old façades filling the view. There is plenty to notice without looking for a landmark. A few ordinary moments hold the energy of the street.",
+        "zh": "人们迎面走来，又擦肩而过。店招、街边的咖啡桌和老建筑的立面，让视线总有停留的地方。不必专门寻找某个景点，街道原本热闹的样子，就值得留下。"
+      },
+      "teaser": {
+        "en": "A street worth slowing for.",
+        "zh": "慢下来，看街头。"
+      },
+      "tags": [
+        {
+          "en": "Citywalk",
+          "zh": "城市漫步"
+        },
+        {
+          "en": "Street life",
+          "zh": "街头日常"
+        }
+      ],
+      "period": {
+        "en": "Demo",
+        "zh": "演示"
+      },
+      "myStory": "",
+      "hero": {
+        "src": "assets/citywalk/hero.mp4",
+        "poster": "assets/citywalk/hero-poster.jpg",
+        "duration": 2,
+        "width": 1080,
+        "height": 1920,
+        "hasAudio": false,
+        "excludedFromBodyCount": true,
+        "sourceMaterialId": "citywalk-live-01",
+        "sha256": "e194509d0fb9c2ed97ed261680ebc0faba3bfbfb1361b3348a49434325e4cd45",
+        "objectPosition": "50% 50%",
+        "coverPosition": "50% 50%",
+        "objectFit": "cover",
+        "figmaPoster": "assets/citywalk/hero-poster-figma.jpg"
+      },
+      "materials": [
+        {
+          "id": "citywalk-live-01",
+          "type": "live",
+          "src": "assets/citywalk/live-01.mp4",
+          "poster": "assets/citywalk/live-01-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 2225058,
+          "sha256": "a8b860498ca8583d6ddbef6345c30f0b3b07172f950c7baf61c135df402ccc25",
+          "sourceUrl": "https://www.pexels.com/video/bustling-city-street-with-walking-pedestrians-38087429/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "38087429",
+            "source_url": "https://www.pexels.com/video/bustling-city-street-with-walking-pedestrians-38087429/",
+            "creator": "K",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "da1b5f9eef3de3bd4e3ffcd12083a025cccc30dddd7778aa29152a36f38d913e",
+            "source_file": "assets/sources/citywalk/38087429.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 0.5,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "focus": 0.5
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SCENE_LEVEL_CAMERA_RIG_UNVERIFIED",
+            "pov_evidence": "Eye-level view along a crowded pedestrian street. People cross naturally, architecture and storefronts remain visible. Inspected frames at 1,4,8 seconds; no visible camera wearer. Actual wearable mounting is unknown.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "The street comes to life",
+            "zh": "迎面而来的街头日常"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/citywalk/live-01-poster-figma.jpg"
+        },
+        {
+          "id": "citywalk-photo-01",
+          "type": "photo",
+          "src": "assets/citywalk/photo-01.jpg",
+          "poster": "assets/citywalk/photo-01.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 372247,
+          "sha256": "c09ba62b565d4f99b948379e4d089d28b2ee33c621e4a63cb87a5460f2472017",
+          "sourceUrl": "https://www.pexels.com/video/bustling-city-street-with-walking-pedestrians-38087429/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "38087429",
+            "source_url": "https://www.pexels.com/video/bustling-city-street-with-walking-pedestrians-38087429/",
+            "creator": "K",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "da1b5f9eef3de3bd4e3ffcd12083a025cccc30dddd7778aa29152a36f38d913e",
+            "source_file": "assets/sources/citywalk/38087429.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 5.5,
+            "duration_seconds": null,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "focus": 0.5
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SCENE_LEVEL_CAMERA_RIG_UNVERIFIED",
+            "pov_evidence": "Eye-level view along a crowded pedestrian street. People cross naturally, architecture and storefronts remain visible. Inspected frames at 1,4,8 seconds; no visible camera wearer. Actual wearable mounting is unknown.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Old façades above the shops",
+            "zh": "店招上方的老建筑"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/citywalk/photo-01-figma.jpg"
+        },
+        {
+          "id": "citywalk-live-02",
+          "type": "live",
+          "src": "assets/citywalk/live-02.mp4",
+          "poster": "assets/citywalk/live-02-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 4221217,
+          "sha256": "f90bd2888aae7b44756a7ecae31b39c6a16b1585e8294c13cf047dc5c4f5987b",
+          "sourceUrl": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "28899417",
+            "source_url": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+            "creator": "Sururi Ballıdağ Director",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "1f063ca32b98e9a152af0103d13387a87f18398aa418e90e040dd602f138d311",
+            "source_file": "assets/sources/citywalk/28899417.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 11.5,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "focus": 0.5
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SCENE_LEVEL_CAMERA_RIG_UNVERIFIED",
+            "pov_evidence": "Street-level forward view past cafes and multi-storey facades, pedestrians enter and leave the scene. Inspected 0.5,3,6,9,12 seconds. Camera is almost stationary; usable as a wearer pausing, not evidence of wearable capture.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Passing the cafés",
+            "zh": "经过街边咖啡店"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/citywalk/live-02-poster-figma.jpg"
+        },
+        {
+          "id": "citywalk-photo-02",
+          "type": "photo",
+          "src": "assets/citywalk/photo-02.jpg",
+          "poster": "assets/citywalk/photo-02.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 566597,
+          "sha256": "a67d1615dc9e6ac5be17871051cd56c69c29970ebed8cd0ccbe71e5b0069abc5",
+          "sourceUrl": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "28899417",
+            "source_url": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+            "creator": "Sururi Ballıdağ Director",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "1f063ca32b98e9a152af0103d13387a87f18398aa418e90e040dd602f138d311",
+            "source_file": "assets/sources/citywalk/28899417.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 1,
+            "duration_seconds": null,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "focus": 0.5
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SCENE_LEVEL_CAMERA_RIG_UNVERIFIED",
+            "pov_evidence": "Street-level forward view past cafes and multi-storey facades, pedestrians enter and leave the scene. Inspected 0.5,3,6,9,12 seconds. Camera is almost stationary; usable as a wearer pausing, not evidence of wearable capture.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "A moment among the crowd",
+            "zh": "在人流中停一眼"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/citywalk/photo-02-figma.jpg"
+        },
+        {
+          "id": "citywalk-video-01",
+          "type": "video",
+          "src": "assets/citywalk/video-01.mp4",
+          "poster": "assets/citywalk/video-01-poster.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 10,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 16089173,
+          "sha256": "9672a31e4bbebcc992e20db1c0ca233ad5422ec5981664eeafbe59c3ade032d0",
+          "sourceUrl": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "provenance": {
+            "source_id": "28899417",
+            "source_url": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+            "creator": "Sururi Ballıdağ Director",
+            "license_url": "https://www.pexels.com/license/",
+            "source_sha256": "1f063ca32b98e9a152af0103d13387a87f18398aa418e90e040dd602f138d311",
+            "source_file": "assets/sources/citywalk/28899417.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 2,
+            "duration_seconds": 10,
+            "source_dimensions": [
+              2160,
+              3840
+            ],
+            "nativeCropToPortrait": true,
+            "crop": {
+              "focus": 0.5
+            },
+            "upscaled": false,
+            "pov_status": "FORWARD_VIEW_APPROVED_SCENE_LEVEL_CAMERA_RIG_UNVERIFIED",
+            "pov_evidence": "Street-level forward view past cafes and multi-storey facades, pedestrians enter and leave the scene. Inspected 0.5,3,6,9,12 seconds. Camera is almost stationary; usable as a wearer pausing, not evidence of wearable capture.",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative; no soundtrack generated.",
+            "gamma": 1
+          },
+          "caption": {
+            "en": "Ten seconds of everyday city life",
+            "zh": "十秒钟的街头日常"
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "figmaPoster": "assets/citywalk/video-01-poster-figma.jpg"
+        }
+      ],
+      "demoPresentation": {
+        "day": "2026-08-16",
+        "time": "17:10",
+        "place": {
+          "en": "Old town",
+          "zh": "老城区"
+        },
+        "provenance": "Fictional presentation label, not EXIF, GPS or a geocoded location."
+      }
+    },
+    {
+      "id": "sea-fishing",
+      "title": {
+        "en": "A tug from the blue",
+        "zh": "海面平静，鱼线却忙了起来"
+      },
+      "summary": {
+        "en": "The boat rocks gently while the line disappears into blue water. Then the rod bends, the reel turns, and the quiet wait becomes a small rush of excitement. A fish in hand gives the morning something to remember.",
+        "zh": "船轻轻摇着，鱼线沉入蓝色的海面。竿尖一弯，等待就变成了专注：收线、稳住，再把鱼带上船。握住鱼获的那一刻，这趟出海有了具体的回忆。"
+      },
+      "teaser": {
+        "en": "The wait becomes a catch.",
+        "zh": "等待，换来鱼获。"
+      },
+      "tags": [
+        {
+          "en": "Sea fishing",
+          "zh": "海钓"
+        },
+        {
+          "en": "On the water",
+          "zh": "海上"
+        }
+      ],
+      "demoOnly": true,
+      "period": {
+        "en": "Demo",
+        "zh": "演示"
+      },
+      "myStory": "",
+      "hero": {
+        "id": "sea-fishing-hero",
+        "type": "live",
+        "src": "assets/sea-fishing/hero.mp4",
+        "poster": "assets/sea-fishing/hero-poster.jpg",
+        "figmaPoster": "assets/sea-fishing/hero-poster-figma.jpg",
+        "width": 540,
+        "height": 960,
+        "duration": 2,
+        "audibleAudio": false,
+        "hasAudio": false,
+        "bytes": 981791,
+        "sha256": "d0070f0f7d83e63bf9ac5d8d819e8ae25bbe89a3e7f254356990309fedbc5ef1",
+        "sourceUrl": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "objectPosition": "50% 50%",
+        "coverPosition": "50% 50%",
+        "objectFit": "cover",
+        "provenance": {
+          "source_id": "BV1xA411F7Jt",
+          "source_url": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+          "creator": "浩瀚创新-张超Albert",
+          "source_sha256": "088ba9793b4a8b3827d81ed86ea2a4cc324cedc218fe23a2ea85eb3874de2482",
+          "source_file": "artifacts/source-research-063/offshore-pov.mp4",
+          "origin": "internal_reference_video_segment",
+          "start_seconds": 350,
+          "duration_seconds": 2,
+          "source_dimensions": [
+            1920,
+            1080
+          ],
+          "crop": {
+            "x": 1100,
+            "y": 0,
+            "width": 606,
+            "height": 1078
+          },
+          "nativeCropToPortrait": true,
+          "upscaled": false,
+          "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+          "camera_rig_verified": false,
+          "nexleap_hardware_capture": false,
+          "audio": "Silent derivative",
+          "usage": "Internal demo reference; commercial license not established"
+        },
+        "excludedFromBodyCount": true,
+        "sourceMaterialId": "sea-fishing-live-01"
+      },
+      "materials": [
+        {
+          "id": "sea-fishing-live-01",
+          "type": "live",
+          "src": "assets/sea-fishing/live-01.mp4",
+          "poster": "assets/sea-fishing/live-01-poster.jpg",
+          "figmaPoster": "assets/sea-fishing/live-01-poster-figma.jpg",
+          "width": 540,
+          "height": 960,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 1328226,
+          "sha256": "7bdc6eb12cb6956a4c80b47b22d3ba246f27c819da4d25f6f459f0bb02e2e4d5",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1xA411F7Jt",
+            "source_url": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+            "creator": "浩瀚创新-张超Albert",
+            "source_sha256": "088ba9793b4a8b3827d81ed86ea2a4cc324cedc218fe23a2ea85eb3874de2482",
+            "source_file": "artifacts/source-research-063/offshore-pov.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 60,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              1920,
+              1080
+            ],
+            "crop": {
+              "x": 1100,
+              "y": 0,
+              "width": 606,
+              "height": 1078
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "The first pull",
+            "zh": "竿尖传来鱼讯"
+          }
+        },
+        {
+          "id": "sea-fishing-photo-01",
+          "type": "photo",
+          "src": "assets/sea-fishing/photo-01.jpg",
+          "poster": "assets/sea-fishing/photo-01.jpg",
+          "figmaPoster": "assets/sea-fishing/photo-01-figma.jpg",
+          "width": 540,
+          "height": 960,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 58908,
+          "sha256": "1e15bc577a667d9d927dcb2f77e87f01de9f1aac928b301b0497205272730162",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1xA411F7Jt",
+            "source_url": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+            "creator": "浩瀚创新-张超Albert",
+            "source_sha256": "088ba9793b4a8b3827d81ed86ea2a4cc324cedc218fe23a2ea85eb3874de2482",
+            "source_file": "artifacts/source-research-063/offshore-pov.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 100,
+            "duration_seconds": null,
+            "source_dimensions": [
+              1920,
+              1080
+            ],
+            "crop": {
+              "x": 450,
+              "y": 0,
+              "width": 606,
+              "height": 1078
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "A flash above the water",
+            "zh": "鱼跃出水面的瞬间"
+          }
+        },
+        {
+          "id": "sea-fishing-live-02",
+          "type": "live",
+          "src": "assets/sea-fishing/live-02.mp4",
+          "poster": "assets/sea-fishing/live-02-poster.jpg",
+          "figmaPoster": "assets/sea-fishing/live-02-poster-figma.jpg",
+          "width": 540,
+          "height": 960,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 1455824,
+          "sha256": "07a9b558afd52ea4bd8750229f1a09b232efb6636b37824bf28c86d444efcddf",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1xA411F7Jt",
+            "source_url": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+            "creator": "浩瀚创新-张超Albert",
+            "source_sha256": "088ba9793b4a8b3827d81ed86ea2a4cc324cedc218fe23a2ea85eb3874de2482",
+            "source_file": "artifacts/source-research-063/offshore-pov.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 350,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              1920,
+              1080
+            ],
+            "crop": {
+              "x": 1100,
+              "y": 0,
+              "width": 606,
+              "height": 1078
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "Keeping the line tight",
+            "zh": "稳住鱼线"
+          }
+        },
+        {
+          "id": "sea-fishing-photo-02",
+          "type": "photo",
+          "src": "assets/sea-fishing/photo-02.jpg",
+          "poster": "assets/sea-fishing/photo-02.jpg",
+          "figmaPoster": "assets/sea-fishing/photo-02-figma.jpg",
+          "width": 540,
+          "height": 960,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 70541,
+          "sha256": "89dc3ab875045d114cab3e38d75ac6862f4453d087cbae2523ad6ae94f70d2f4",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1xA411F7Jt",
+            "source_url": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+            "creator": "浩瀚创新-张超Albert",
+            "source_sha256": "088ba9793b4a8b3827d81ed86ea2a4cc324cedc218fe23a2ea85eb3874de2482",
+            "source_file": "artifacts/source-research-063/offshore-pov.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 460,
+            "duration_seconds": null,
+            "source_dimensions": [
+              1920,
+              1080
+            ],
+            "crop": {
+              "x": 450,
+              "y": 0,
+              "width": 606,
+              "height": 1078
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "The catch in hand",
+            "zh": "握在手里的收获"
+          }
+        },
+        {
+          "id": "sea-fishing-video-01",
+          "type": "video",
+          "src": "assets/sea-fishing/video-01.mp4",
+          "poster": "assets/sea-fishing/video-01-poster.jpg",
+          "figmaPoster": "assets/sea-fishing/video-01-poster-figma.jpg",
+          "width": 540,
+          "height": 960,
+          "duration": 10,
+          "audibleAudio": true,
+          "hasAudio": true,
+          "bytes": 4810425,
+          "sha256": "bb7ea574b166a226890205c994c1a95d6c6bd7c2aa9209f24e07aa8b61fc8461",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1xA411F7Jt",
+            "source_url": "https://www.bilibili.com/video/BV1xA411F7Jt/",
+            "creator": "浩瀚创新-张超Albert",
+            "source_sha256": "088ba9793b4a8b3827d81ed86ea2a4cc324cedc218fe23a2ea85eb3874de2482",
+            "source_file": "artifacts/source-research-063/offshore-pov.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 60,
+            "duration_seconds": 10,
+            "source_dimensions": [
+              1920,
+              1080
+            ],
+            "crop": {
+              "x": 1100,
+              "y": 0,
+              "width": 606,
+              "height": 1078
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Original published soundtrack",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "Reeling it closer",
+            "zh": "一点一点收回来"
+          }
+        }
+      ],
+      "demoPresentation": {
+        "day": "2026-08-19",
+        "time": "10:40",
+        "place": {
+          "en": "Open sea",
+          "zh": "外海"
+        },
+        "notice": "Authored presentation only, not source EXIF."
+      }
+    },
+    {
+      "id": "gardening",
+      "title": {
+        "en": "A handful of the season",
+        "zh": "把新鲜摘回家"
+      },
+      "summary": {
+        "en": "Among the green leaves, ripe strawberries are ready to pick. A few careful reaches fill a palm, then a little basket. Looking after these plants comes back as something simple and sweet.",
+        "zh": "绿叶间的草莓已经红了。伸手轻轻摘下几颗，从掌心攒到小篮子里。平日照料的植物，终于把这一点甜还了回来。"
+      },
+      "teaser": {
+        "en": "A little sweetness, homegrown.",
+        "zh": "亲手摘下的一点甜。"
+      },
+      "tags": [
+        {
+          "en": "Gardening",
+          "zh": "园艺"
+        },
+        {
+          "en": "Small harvest",
+          "zh": "小小丰收"
+        }
+      ],
+      "demoOnly": true,
+      "period": {
+        "en": "Demo",
+        "zh": "演示"
+      },
+      "myStory": "",
+      "hero": {
+        "id": "gardening-hero",
+        "type": "live",
+        "src": "assets/gardening/hero.mp4",
+        "poster": "assets/gardening/hero-poster.jpg",
+        "figmaPoster": "assets/gardening/hero-poster-figma.jpg",
+        "width": 720,
+        "height": 1280,
+        "duration": 2,
+        "audibleAudio": false,
+        "hasAudio": false,
+        "bytes": 1896015,
+        "sha256": "95e656890d6b252c8f7a7b9fb24cbb89bc0ad3ff46d54e8ad11900f11652d91d",
+        "sourceUrl": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "objectPosition": "50% 50%",
+        "coverPosition": "50% 50%",
+        "objectFit": "cover",
+        "provenance": {
+          "source_id": "BV1ALc5zYEpc",
+          "source_url": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+          "creator": "大侠的楼顶菜园",
+          "source_sha256": "2c59da2e4cd6aed5d9d48eff15f8b5b7c5db97af5a84aec8fcacb95978ccc2c2",
+          "source_file": "artifacts/source-research-063/garden-rooftop.mp4",
+          "origin": "internal_reference_video_segment",
+          "start_seconds": 130,
+          "duration_seconds": 2,
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920
+          },
+          "nativeCropToPortrait": true,
+          "upscaled": false,
+          "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+          "camera_rig_verified": false,
+          "nexleap_hardware_capture": false,
+          "audio": "Silent derivative",
+          "usage": "Internal demo reference; commercial license not established"
+        },
+        "excludedFromBodyCount": true,
+        "sourceMaterialId": "gardening-live-01"
+      },
+      "materials": [
+        {
+          "id": "gardening-live-01",
+          "type": "live",
+          "src": "assets/gardening/live-01.mp4",
+          "poster": "assets/gardening/live-01-poster.jpg",
+          "figmaPoster": "assets/gardening/live-01-poster-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 2739615,
+          "sha256": "a326e2b5bbfa261454c38ab5cef4354cf621ab7773dc7dd5ce667c5605b4f1a7",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1ALc5zYEpc",
+            "source_url": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+            "creator": "大侠的楼顶菜园",
+            "source_sha256": "2c59da2e4cd6aed5d9d48eff15f8b5b7c5db97af5a84aec8fcacb95978ccc2c2",
+            "source_file": "artifacts/source-research-063/garden-rooftop.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 130,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "Reaching through the leaves",
+            "zh": "伸手探进绿叶间"
+          }
+        },
+        {
+          "id": "gardening-photo-01",
+          "type": "photo",
+          "src": "assets/gardening/photo-01.jpg",
+          "poster": "assets/gardening/photo-01.jpg",
+          "figmaPoster": "assets/gardening/photo-01-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 193489,
+          "sha256": "db6bd291fe806bf66bf6a1103d09c19111ec04d75bfe745ed08edaec382a2f1e",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1ALc5zYEpc",
+            "source_url": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+            "creator": "大侠的楼顶菜园",
+            "source_sha256": "2c59da2e4cd6aed5d9d48eff15f8b5b7c5db97af5a84aec8fcacb95978ccc2c2",
+            "source_file": "artifacts/source-research-063/garden-rooftop.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 134,
+            "duration_seconds": null,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "Just picked",
+            "zh": "刚摘下的鲜甜"
+          }
+        },
+        {
+          "id": "gardening-live-02",
+          "type": "live",
+          "src": "assets/gardening/live-02.mp4",
+          "poster": "assets/gardening/live-02-poster.jpg",
+          "figmaPoster": "assets/gardening/live-02-poster-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 2155047,
+          "sha256": "76930e6b88d4d56402836a5863ad39336e0648dcb87202b3fc6f34049d5f12bb",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1ALc5zYEpc",
+            "source_url": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+            "creator": "大侠的楼顶菜园",
+            "source_sha256": "2c59da2e4cd6aed5d9d48eff15f8b5b7c5db97af5a84aec8fcacb95978ccc2c2",
+            "source_file": "artifacts/source-research-063/garden-rooftop.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 147,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "One more for the basket",
+            "zh": "再摘一颗放进篮子"
+          }
+        },
+        {
+          "id": "gardening-photo-02",
+          "type": "photo",
+          "src": "assets/gardening/photo-02.jpg",
+          "poster": "assets/gardening/photo-02.jpg",
+          "figmaPoster": "assets/gardening/photo-02-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 235974,
+          "sha256": "f0b77b0de76ede42452f0d8bf122e788011f7f2f91651e88a435e540b769c3c4",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1ALc5zYEpc",
+            "source_url": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+            "creator": "大侠的楼顶菜园",
+            "source_sha256": "2c59da2e4cd6aed5d9d48eff15f8b5b7c5db97af5a84aec8fcacb95978ccc2c2",
+            "source_file": "artifacts/source-research-063/garden-rooftop.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 184,
+            "duration_seconds": null,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "A morning of small harvests",
+            "zh": "把今天的收获带回家"
+          }
+        },
+        {
+          "id": "gardening-video-01",
+          "type": "video",
+          "src": "assets/gardening/video-01.mp4",
+          "poster": "assets/gardening/video-01-poster.jpg",
+          "figmaPoster": "assets/gardening/video-01-poster-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": 10,
+          "audibleAudio": true,
+          "hasAudio": true,
+          "bytes": 5860518,
+          "sha256": "795e72c9f44543d1e838bb39a6da9e007e828084df17f2c2c83e89fc7ec50915",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1ALc5zYEpc",
+            "source_url": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+            "creator": "大侠的楼顶菜园",
+            "source_sha256": "2c59da2e4cd6aed5d9d48eff15f8b5b7c5db97af5a84aec8fcacb95978ccc2c2",
+            "source_file": "artifacts/source-research-063/garden-rooftop.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 139,
+            "duration_seconds": 10,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Original published soundtrack",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "Picking the ripest berries",
+            "zh": "挑选已经成熟的果实"
+          }
+        }
+      ],
+      "demoPresentation": {
+        "day": "2026-08-18",
+        "time": "09:15",
+        "place": {
+          "en": "Rooftop garden",
+          "zh": "屋顶菜园"
+        },
+        "notice": "Authored presentation only, not source EXIF."
+      }
+    },
+    {
+      "id": "model-making",
+      "title": {
+        "en": "One piece at a time",
+        "zh": "一片一片，拼出喜欢的样子"
+      },
+      "summary": {
+        "en": "Small parts spread the work into manageable steps: align, press, turn, and check. Little by little, the model takes shape between both hands. A quiet stretch at the desk becomes time spent making something of my own.",
+        "zh": "对齐、按下、转过来再看一眼。小零件在双手之间慢慢组合，熟悉的轮廓一点点出现。桌前这段安静的时间，被认真花在了喜欢的事情上。"
+      },
+      "teaser": {
+        "en": "Small pieces, quiet focus.",
+        "zh": "拼起喜欢的小事。"
+      },
+      "tags": [
+        {
+          "en": "Model making",
+          "zh": "模型拼装"
+        },
+        {
+          "en": "Making things",
+          "zh": "动手制作"
+        }
+      ],
+      "demoOnly": true,
+      "period": {
+        "en": "Demo",
+        "zh": "演示"
+      },
+      "myStory": "",
+      "hero": {
+        "id": "model-making-hero",
+        "type": "live",
+        "src": "assets/model-making/hero.mp4",
+        "poster": "assets/model-making/hero-poster.jpg",
+        "figmaPoster": "assets/model-making/hero-poster-figma.jpg",
+        "width": 720,
+        "height": 1280,
+        "duration": 2,
+        "audibleAudio": false,
+        "hasAudio": false,
+        "bytes": 424262,
+        "sha256": "3641dd454e8e94e14d7d5d1661910d711c5c1ba713519dd3dd74351d3f0abfc4",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "objectPosition": "50% 50%",
+        "coverPosition": "50% 50%",
+        "objectFit": "cover",
+        "provenance": {
+          "source_id": "BV1Jc6BBBEgQ",
+          "source_url": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+          "creator": "年糕拼拼拼",
+          "source_sha256": "af9c4264ce0bb6a022bd9f96c0d0d9cc6b042ee68fdd62b6057f78f71b7b9648",
+          "source_file": "artifacts/source-research-063/model-pov-hd.mp4",
+          "origin": "internal_reference_video_segment",
+          "start_seconds": 34,
+          "duration_seconds": 2,
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1080,
+            "height": 1920
+          },
+          "nativeCropToPortrait": true,
+          "upscaled": false,
+          "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+          "camera_rig_verified": false,
+          "nexleap_hardware_capture": false,
+          "audio": "Silent derivative",
+          "usage": "Internal demo reference; commercial license not established"
+        },
+        "excludedFromBodyCount": true,
+        "sourceMaterialId": "model-making-live-01"
+      },
+      "materials": [
+        {
+          "id": "model-making-live-01",
+          "type": "live",
+          "src": "assets/model-making/live-01.mp4",
+          "poster": "assets/model-making/live-01-poster.jpg",
+          "figmaPoster": "assets/model-making/live-01-poster-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 665836,
+          "sha256": "ddd61f85e475d518251a4aeedb3881f2a5b81654e306f251b1357b0276692990",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1Jc6BBBEgQ",
+            "source_url": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+            "creator": "年糕拼拼拼",
+            "source_sha256": "af9c4264ce0bb6a022bd9f96c0d0d9cc6b042ee68fdd62b6057f78f71b7b9648",
+            "source_file": "artifacts/source-research-063/model-pov-hd.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 34,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "Finding the right fit",
+            "zh": "找到刚好的位置"
+          }
+        },
+        {
+          "id": "model-making-photo-01",
+          "type": "photo",
+          "src": "assets/model-making/photo-01.jpg",
+          "poster": "assets/model-making/photo-01.jpg",
+          "figmaPoster": "assets/model-making/photo-01-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 71596,
+          "sha256": "28dbefb4140cb17322d8ff33754f434b68ac8deab56fae871e800271c9335470",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1Jc6BBBEgQ",
+            "source_url": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+            "creator": "年糕拼拼拼",
+            "source_sha256": "af9c4264ce0bb6a022bd9f96c0d0d9cc6b042ee68fdd62b6057f78f71b7b9648",
+            "source_file": "artifacts/source-research-063/model-pov-hd.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 42,
+            "duration_seconds": null,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "A shape begins to emerge",
+            "zh": "轮廓慢慢出现"
+          }
+        },
+        {
+          "id": "model-making-live-02",
+          "type": "live",
+          "src": "assets/model-making/live-02.mp4",
+          "poster": "assets/model-making/live-02-poster.jpg",
+          "figmaPoster": "assets/model-making/live-02-poster-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": 3,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 663951,
+          "sha256": "adc2c1960d215fc5b0b51741a68349a955c69bceb51e96e04bec8daf4102c43b",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1Jc6BBBEgQ",
+            "source_url": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+            "creator": "年糕拼拼拼",
+            "source_sha256": "af9c4264ce0bb6a022bd9f96c0d0d9cc6b042ee68fdd62b6057f78f71b7b9648",
+            "source_file": "artifacts/source-research-063/model-pov-hd.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 92,
+            "duration_seconds": 3,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "The smaller details",
+            "zh": "专注在小细节里"
+          }
+        },
+        {
+          "id": "model-making-photo-02",
+          "type": "photo",
+          "src": "assets/model-making/photo-02.jpg",
+          "poster": "assets/model-making/photo-02.jpg",
+          "figmaPoster": "assets/model-making/photo-02-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": null,
+          "audibleAudio": false,
+          "hasAudio": false,
+          "bytes": 78596,
+          "sha256": "fd927fb6a5f9eb3825d053c13e4c3e3b2bf708fab45542fa1f79c449c40f443d",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1Jc6BBBEgQ",
+            "source_url": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+            "creator": "年糕拼拼拼",
+            "source_sha256": "af9c4264ce0bb6a022bd9f96c0d0d9cc6b042ee68fdd62b6057f78f71b7b9648",
+            "source_file": "artifacts/source-research-063/model-pov-hd.mp4",
+            "origin": "video_frame_extraction",
+            "start_seconds": 288,
+            "duration_seconds": null,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Silent derivative",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "Another piece complete",
+            "zh": "又完成一个部件"
+          }
+        },
+        {
+          "id": "model-making-video-01",
+          "type": "video",
+          "src": "assets/model-making/video-01.mp4",
+          "poster": "assets/model-making/video-01-poster.jpg",
+          "figmaPoster": "assets/model-making/video-01-poster-figma.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": 10,
+          "audibleAudio": true,
+          "hasAudio": true,
+          "bytes": 2272416,
+          "sha256": "cfc0dabd31a9eee4cbf396f9f1db67687b9afd9c5af2d4896ada2525889d2d7b",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "objectPosition": "50% 50%",
+          "coverPosition": "50% 50%",
+          "objectFit": "cover",
+          "provenance": {
+            "source_id": "BV1Jc6BBBEgQ",
+            "source_url": "https://www.bilibili.com/video/BV1Jc6BBBEgQ/",
+            "creator": "年糕拼拼拼",
+            "source_sha256": "af9c4264ce0bb6a022bd9f96c0d0d9cc6b042ee68fdd62b6057f78f71b7b9648",
+            "source_file": "artifacts/source-research-063/model-pov-hd.mp4",
+            "origin": "internal_reference_video_segment",
+            "start_seconds": 90,
+            "duration_seconds": 10,
+            "source_dimensions": [
+              1080,
+              1920
+            ],
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "width": 1080,
+              "height": 1920
+            },
+            "nativeCropToPortrait": true,
+            "upscaled": false,
+            "pov_status": "SELECTED_FIRST_PERSON_ACTION_VIEW",
+            "camera_rig_verified": false,
+            "nexleap_hardware_capture": false,
+            "audio": "Original published soundtrack",
+            "usage": "Internal demo reference; commercial license not established"
+          },
+          "caption": {
+            "en": "A few focused minutes",
+            "zh": "专心拼好这一小段"
+          }
+        }
+      ],
+      "demoPresentation": {
+        "day": "2026-08-17",
+        "time": "20:30",
+        "place": {
+          "en": "At my desk",
+          "zh": "我的桌边"
+        },
+        "notice": "Authored presentation only, not source EXIF."
+      }
+    }
+  ],
+  "rawSourcesCommitted": false,
+  "phoneInstalledThisBatch": false
+}

@@ -1,0 +1,44 @@
+{
+  "manifestSHA256": "49787382e14b9649fbf98cff3940d29bee4d00143754990ee58deb68331bf4ef",
+  "chapters": [
+    {
+      "id": "hiking",
+      "bodyCount": 5,
+      "types": [
+        "live",
+        "photo",
+        "live",
+        "photo",
+        "video"
+      ],
+      "day": "2026-08-16"
+    },
+    {
+      "id": "cycling",
+      "bodyCount": 5,
+      "types": [
+        "live",
+        "photo",
+        "live",
+        "photo",
+        "video"
+      ],
+      "day": "2026-08-16"
+    },
+    {
+      "id": "citywalk",
+      "bodyCount": 5,
+      "types": [
+        "live",
+        "photo",
+        "live",
+        "photo",
+        "video"
+      ],
+      "day": "2026-08-16"
+    }
+  ],
+  "missing": [],
+  "hashMismatches": [],
+  "status": "PASS"
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "manifestSHA256": "0b3ca3a13a34481a25d69a7d1e0b8cabfe38dde6680680b9bd6db0eb8213f16e",
+  "unit": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+          "deviceName": "iPhone 16 Pro",
+          "modelName": "iPhone 16 Pro",
+          "osBuildNumber": "22D8075",
+          "osVersion": "18.3.1",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 0,
+        "passedTests": 16,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "DiaryOneInternal · Built with macOS 27.0.1",
+    "expectedFailures": 0,
+    "failedTests": 0,
+    "finishTime": 1793346788.03,
+    "passedTests": 16,
+    "result": "Passed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1793346779.029,
+    "statistics": [],
+    "testFailures": [],
+    "title": "Test - DiaryOneInternal",
+    "topInsights": [
+      {
+        "category": "Longest Test Runs",
+        "impact": "72% of duration",
+        "text": "1 longest test run with outlier durations exceeding 0.41s (three standard deviations)"
+      }
+    ],
+    "totalTestCount": 16
+  },
+  "ui": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+          "deviceName": "iPhone 16 Pro",
+          "modelName": "iPhone 16 Pro",
+          "osBuildNumber": "22D8075",
+          "osVersion": "18.3.1",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 0,
+        "passedTests": 1,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "DiaryOne · Built with macOS 27.0.1",
+    "expectedFailures": 0,
+    "failedTests": 0,
+    "finishTime": 1793346811.944,
+    "passedTests": 1,
+    "result": "Passed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1793346788.973,
+    "statistics": [],
+    "testFailures": [],
+    "title": "Test - DiaryOne",
+    "topInsights": [],
+    "totalTestCount": 1
+  },
+  "environment": "iPhone 16 Pro simulator iOS 18.3.1; no physical iPhone installation",
+  "limits": [
+    "These checks do not verify real backend, hardware, algorithm quality, or completed cross-app sharing.",
+    "Prior Dead/temp resource failure recovered after simulator restart; failed log retained in artifacts."
+  ],
+  "dateRegression": "Sea detail shows Aug 15; stable note reference remains Aug 19. UI assertions passed."
+}

@@ -1,0 +1,514 @@
+{
+  "mutatedNodeIds": [
+    "10072:1257"
+  ],
+  "before": [
+    {
+      "type": "IMAGE",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "scaleMode": "FILL",
+      "scalingFactor": 0.5,
+      "rotation": 0,
+      "filters": {
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "temperature": 0,
+        "tint": 0,
+        "highlights": 0,
+        "shadows": 0
+      },
+      "imageTransform": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "imageHash": "aaa2fbccf1e29e7c5244ddf9a35846b85931b40a"
+    }
+  ],
+  "after": [
+    {
+      "type": "IMAGE",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "scaleMode": "FILL",
+      "scalingFactor": 0.5,
+      "rotation": 0,
+      "filters": {
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "temperature": 0,
+        "tint": 0,
+        "highlights": 0,
+        "shadows": 0
+      },
+      "imageTransform": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "imageHash": "65502e61252b5a0a38a0865a66f4b350fdd6dacf"
+    }
+  ],
+  "frames": [
+    {
+      "id": "10061:364",
+      "name": "Demo / Life / accepted POV pack / Light / EN",
+      "count": 170,
+      "counts": {
+        "FRAME": 58,
+        "INSTANCE": 7,
+        "TEXT": 28,
+        "RECTANGLE": 55,
+        "GROUP": 3,
+        "VECTOR": 17,
+        "ELLIPSE": 2
+      },
+      "fonts": [
+        "SF Pro"
+      ],
+      "images": [
+        {
+          "id": "I10061:371;8072:453",
+          "name": "Poster image 1",
+          "type": "RECTANGLE",
+          "width": 135.5,
+          "height": 154.0625
+        },
+        {
+          "id": "I10061:371;8072:454",
+          "name": "Poster image 2",
+          "type": "RECTANGLE",
+          "width": 135.5,
+          "height": 154.0625
+        },
+        {
+          "id": "10061:375",
+          "name": "Chapter / citywalk / bundled demo",
+          "type": "INSTANCE",
+          "width": 273,
+          "height": 364
+        },
+        {
+          "id": "10061:380",
+          "name": "Chapter / cycling / bundled demo",
+          "type": "INSTANCE",
+          "width": 273,
+          "height": 364
+        },
+        {
+          "id": "10061:510",
+          "name": "Chapter / hiking / bundled demo",
+          "type": "INSTANCE",
+          "width": 273,
+          "height": 364
+        }
+      ]
+    },
+    {
+      "id": "10072:912",
+      "name": "064 / Life / sea-fishing",
+      "count": 120,
+      "counts": {
+        "FRAME": 41,
+        "TEXT": 14,
+        "VECTOR": 10,
+        "INSTANCE": 3,
+        "RECTANGLE": 50,
+        "ELLIPSE": 2
+      },
+      "fonts": [
+        "SF Pro"
+      ],
+      "images": [
+        {
+          "id": "10072:923",
+          "name": "Chapter / sea-fishing / bundled demo",
+          "type": "INSTANCE",
+          "width": 273,
+          "height": 364
+        }
+      ]
+    },
+    {
+      "id": "10072:1079",
+      "name": "064 / Life / gardening",
+      "count": 120,
+      "counts": {
+        "FRAME": 41,
+        "TEXT": 14,
+        "VECTOR": 10,
+        "INSTANCE": 3,
+        "RECTANGLE": 50,
+        "ELLIPSE": 2
+      },
+      "fonts": [
+        "SF Pro"
+      ],
+      "images": [
+        {
+          "id": "10072:1090",
+          "name": "Chapter / gardening / bundled demo",
+          "type": "INSTANCE",
+          "width": 273,
+          "height": 364
+        }
+      ]
+    },
+    {
+      "id": "10072:1246",
+      "name": "064 / Life / paper-craft",
+      "count": 120,
+      "counts": {
+        "FRAME": 41,
+        "TEXT": 14,
+        "VECTOR": 10,
+        "INSTANCE": 3,
+        "RECTANGLE": 50,
+        "ELLIPSE": 2
+      },
+      "fonts": [
+        "SF Pro"
+      ],
+      "images": [
+        {
+          "id": "10072:1257",
+          "name": "Chapter / paper-craft / bundled demo",
+          "type": "INSTANCE",
+          "width": 273,
+          "height": 364
+        }
+      ]
+    },
+    {
+      "id": "10067:726",
+      "name": "064 / Demo / sea-fishing",
+      "count": 165,
+      "counts": {
+        "FRAME": 55,
+        "ELLIPSE": 3,
+        "RECTANGLE": 21,
+        "TEXT": 30,
+        "INSTANCE": 28,
+        "GROUP": 6,
+        "VECTOR": 20,
+        "LINE": 2
+      },
+      "fonts": [
+        "SF Pro"
+      ],
+      "images": [
+        {
+          "id": "10067:728",
+          "name": "Hero Cover",
+          "type": "FRAME",
+          "width": 393,
+          "height": 284
+        },
+        {
+          "id": "10067:754",
+          "name": "Demo / live / sea-fishing-live-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:761;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:763",
+          "name": "Demo / photo / sea-fishing-photo-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:770;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:772",
+          "name": "Demo / live / sea-fishing-live-02",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:779;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:781",
+          "name": "Demo / photo / sea-fishing-photo-02",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:788;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:790",
+          "name": "Demo / video / sea-fishing-video-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:798;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "I10067:806;10007:29278;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 63.85150909423828,
+          "height": 18.889404296875
+        }
+      ]
+    },
+    {
+      "id": "10067:892",
+      "name": "064 / Demo / gardening",
+      "count": 165,
+      "counts": {
+        "FRAME": 55,
+        "ELLIPSE": 3,
+        "RECTANGLE": 21,
+        "TEXT": 30,
+        "INSTANCE": 28,
+        "GROUP": 6,
+        "VECTOR": 20,
+        "LINE": 2
+      },
+      "fonts": [
+        "SF Pro"
+      ],
+      "images": [
+        {
+          "id": "10067:894",
+          "name": "Hero Cover",
+          "type": "FRAME",
+          "width": 393,
+          "height": 284
+        },
+        {
+          "id": "10067:920",
+          "name": "Demo / live / gardening-live-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:927;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:929",
+          "name": "Demo / photo / gardening-photo-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:936;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:938",
+          "name": "Demo / live / gardening-live-02",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:945;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:947",
+          "name": "Demo / photo / gardening-photo-02",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:954;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:956",
+          "name": "Demo / video / gardening-video-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:964;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "I10067:972;10007:29278;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 63.85150909423828,
+          "height": 18.889404296875
+        }
+      ]
+    },
+    {
+      "id": "10067:1058",
+      "name": "064 / Demo / paper-craft",
+      "count": 165,
+      "counts": {
+        "FRAME": 55,
+        "ELLIPSE": 3,
+        "RECTANGLE": 21,
+        "TEXT": 30,
+        "INSTANCE": 28,
+        "GROUP": 6,
+        "VECTOR": 20,
+        "LINE": 2
+      },
+      "fonts": [
+        "SF Pro"
+      ],
+      "images": [
+        {
+          "id": "10067:1060",
+          "name": "Hero Cover",
+          "type": "FRAME",
+          "width": 393,
+          "height": 284
+        },
+        {
+          "id": "10067:1086",
+          "name": "Demo / live / paper-craft-live-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:1093;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:1095",
+          "name": "Demo / photo / paper-craft-photo-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:1102;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:1104",
+          "name": "Demo / live / paper-craft-live-02",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:1111;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:1113",
+          "name": "Demo / photo / paper-craft-photo-02",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:1120;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "10067:1122",
+          "name": "Demo / video / paper-craft-video-01",
+          "type": "FRAME",
+          "width": 353,
+          "height": 470.6666564941406
+        },
+        {
+          "id": "I10067:1130;10007:29270;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 57.91183090209961,
+          "height": 17.13224983215332
+        },
+        {
+          "id": "I10067:1138;10007:29278;8072:354",
+          "name": "Rectangle",
+          "type": "RECTANGLE",
+          "width": 63.85150909423828,
+          "height": 18.889404296875
+        }
+      ]
+    }
+  ]
+}

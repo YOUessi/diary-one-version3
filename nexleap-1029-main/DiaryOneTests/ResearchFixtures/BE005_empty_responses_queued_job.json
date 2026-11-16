@@ -1,0 +1,17 @@
+{
+  "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+  "cancel_effect": "NONE",
+  "cancel_requested": false,
+  "client_attempt_id": "820ebb1b-99f6-44c6-b75e-470af5dbfb02",
+  "contract_id": "diary_one_jobs_draft_v0.2",
+  "error_code": null,
+  "external_effect_state": "NOT_STARTED",
+  "input_manifest_sha256": "a22dff8a8245dd4d3602b9ff73711502613eb9bf8b4cbfca78ee42686d348eaa",
+  "job_id": "e5d9c8e4-9a4c-49cb-b432-060152bc1c86",
+  "principal_id": "be005-fixture-principal-001",
+  "processing_profile_id": "be005_r2_v163_fixture_v1",
+  "result": null,
+  "revision": 1,
+  "service_scope_id": "be005-r2-fixture-scope-001",
+  "state": "QUEUED"
+}

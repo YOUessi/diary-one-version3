@@ -1,0 +1,20 @@
+{
+  "sealedAtUTC": "2026-10-29T16:10:09.870493+00:00",
+  "bundleIdentifier": "com.nexleap.diaryone.internal",
+  "marketingVersion": "1.1",
+  "build": "1029.2",
+  "displayName": "Nexleap",
+  "codesignStrictVerification": "passed",
+  "configuration": "Release",
+  "compilationConditions": [
+    "DIARY_ONE_INTERNAL",
+    "NEXLEAP_FRONTEND_REVIEW"
+  ],
+  "executableSHA256": "b249cdc10f84df7675388695e581de6b473077b474ae1b8648f250ad9e116386",
+  "infoPlistSHA256": "532b1b30036097f71f4dc92789baa2cbd3a075d086f713e5dd048f6f2e0f1d12",
+  "sourceFingerprintSHA256": "444a26cb403ba1f48b584651cc5f98c583a2eaa13adb24ae5320797dcc50182b",
+  "inputFileCount": 245,
+  "localPackage": "artifacts/releases/nexleap-1029-1029.2/Nexleap.app",
+  "installationStatus": "built; installation pending",
+  "notes": "Playback and illustrative location fix. Four new chapters and four-day media staging remain pending. Bundle retains the existing three approved forward-POV demo chapters; no private Folder 1 bundle. Signing material and build package remain local and git-ignored."
+}

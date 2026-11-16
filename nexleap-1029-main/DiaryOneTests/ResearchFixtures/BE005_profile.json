@@ -1,0 +1,62 @@
+{
+  "profile_schema": "DIARY_ONE_BACKEND_FIXTURE_EXECUTION_PROFILE_V1",
+  "processing_profile_id": "be005_r2_v163_fixture_v1",
+  "algorithm_handoff_profile_id": "codex_app_20260904_r2_v1_63_bundle_v04",
+  "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+  "algorithm_profile_sha256": "517167650043b32179a15b1eebcbe96b38cfdc456cc97777f65adff3536f5bc0",
+  "input_schema_sha256": "217eae77733df52bf50505525a70a9e0cf754f69c59d68055afb471a81d99726",
+  "result_schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+  "input_bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V04",
+  "gateway": {
+    "provider": "fixture",
+    "model": "codex-app-handoff-placeholder-only-r2",
+    "real_model_calls": false,
+    "external_endpoint": null,
+    "credentials": false
+  },
+  "allowed_scenarios": [
+    "visible",
+    "partial_delivery",
+    "all_copy_blocked",
+    "partial_perception_blocked",
+    "all_perception_blocked",
+    "empty",
+    "highlight",
+    "fallback",
+    "soft_length_retained"
+  ],
+  "input_admission": "EXACT_PINNED_R2_SYNTHETIC_BUNDLE_AND_JPEG_BYTES_ONLY",
+  "limits": {
+    "max_request_bytes": 327680,
+    "max_request_context_bytes": 8192,
+    "max_manifest_bytes": 32768,
+    "max_input_bytes": 262144,
+    "max_result_bytes": 1048576,
+    "max_assets": 5,
+    "max_frames": 5,
+    "max_queued_jobs": 4,
+    "max_active_attempts": 4
+  },
+  "execution": {
+    "isolated_python_child": true,
+    "environment_allowlist_only": true,
+    "network_prohibited": true,
+    "import_x01_server": false,
+    "automatic_retry": false,
+    "worker_result_serialization": "UTF8_JSON_SORT_KEYS_INDENT_2_PLUS_LF_ONCE"
+  },
+  "activation": {
+    "offline_fixture_only": true,
+    "network_listener": false,
+    "live_allowed": false,
+    "quality_accepted": false,
+    "production_ready": false
+  },
+  "contract_id": "diary_one_jobs_draft_v0.2",
+  "internal_limits": {
+    "max_stored_blob_bytes": 16777216,
+    "worker_timeout_seconds": 30,
+    "max_running_jobs": 1
+  }
+}
+

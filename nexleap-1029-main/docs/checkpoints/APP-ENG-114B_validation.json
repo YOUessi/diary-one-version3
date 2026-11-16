@@ -1,0 +1,122 @@
+{
+  "artifact_kind": "APP114B_BE007_EXACT_RESPONSE_CONSUMPTION_ACCEPTANCE_V1",
+  "recorded_at": "2026-09-05T11:12:37+08:00",
+  "status": "APP114_OFFLINE_ADMISSION_AND_RECOVERY_PASS_APP115_NOT_PROVEN",
+  "app114_offline_admission_and_recovery_complete": true,
+  "app115_worker_result_and_diary_publish_complete": false,
+  "input_checkpoint": {
+    "commit": "dbbb34f6aed1b22f1e47f3ad8acdebc1f0b16340",
+    "tree": "f58070243b3e1c9661a2df3dd6b7695f656d9ae5",
+    "tag": "app114-b-be007-response-input-20260905",
+    "tag_object": "d23c722609db91f30d8cbb8c632e4f3d95150d54"
+  },
+  "backend_acceptance_input": {
+    "commit": "e23d0eb3f809aab6c868049c41e66ea5cbfa59d6",
+    "tree": "c3605b7f5b8206c61fc8118b888536ebb810138f",
+    "tag": "be007-app112-synthetic-admission-r1",
+    "tag_object": "e38d710cc88b38381eca763f94bdd38a08cf55f9",
+    "attempt_state": "ACCEPTED",
+    "job_state": "QUEUED",
+    "external_effect_state": "NOT_STARTED"
+  },
+  "implementation": {
+    "commit": "39e65138ee18fea49622dd638ddeeb1549290aad",
+    "tree": "ec9fbbc02d264ab5124b041396e7a391b3c1531d",
+    "parent": "dbbb34f6aed1b22f1e47f3ad8acdebc1f0b16340",
+    "tag": "app114-b-be007-response-impl-20260905",
+    "tag_object": "5151bc06208508b6a673ec1e33656a0282af5575",
+    "xcode_project_changed": false,
+    "production_files_changed": [
+      {
+        "path": "DiaryOneProductIntegration/JobRecoveryCoordinator.swift",
+        "sha256": "1fcd5a55a5b32640c4d05a91f7a38e5d16718f11df6dbe99ed3ad0c772c061d8",
+        "git_blob": "8a3b4333e5733469f79fa43865f4a503a259e40c",
+        "effect": "INJECTABLE_ATTEMPT_ID_FOR_EXACT_TESTS_WITH_FRESH_UUID_AS_PRODUCTION_DEFAULT"
+      }
+    ],
+    "test_file": {
+      "path": "DiaryOneTests/APP114BBackendResponseTests.swift",
+      "sha256": "601efcaeb4b30a7cbd4b8656ab086aba5049fb3193bae593920b6f763b8f2bf0",
+      "git_blob": "8e96ffe239cb5405e6660934b39676aee5a69172"
+    }
+  },
+  "exact_backend_responses": [
+    {
+      "path": "DiaryOneTests/ResearchFixtures/BE007R2_post_202.json",
+      "bytes": 669,
+      "sha256": "bd5a178edf30a555f4598407172e9433f9f7bf98c9e842740390fde57dd6b613"
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/BE007R2_recovery_attempt_200.json",
+      "bytes": 366,
+      "sha256": "89b71cadc1eff258d3e5bb37c05f990119f40135ae8965101abffa5896cb0e4c"
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/BE007R2_recovery_job_200.json",
+      "bytes": 652,
+      "sha256": "74a347ce2dd677ca0baf1c011715099b646c76babf06f8934b78163bc68eaa32"
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/BE007R2_result_not_ready_409.json",
+      "bytes": 136,
+      "sha256": "6fc8e612509a952b183a08795c7179c35e29464de330b00826f1c4cebce151d9"
+    },
+    {
+      "path": "DiaryOneTests/ResearchFixtures/BE007R2_replay_200.json",
+      "bytes": 668,
+      "sha256": "3e3fd4e5d3da0494ac32d57a773bf7b872afc5fb6703f11b6d1224376540422a"
+    }
+  ],
+  "selected_tests": {
+    "methods": 3,
+    "passed": 3,
+    "failed": 0,
+    "network_calls": 0,
+    "jobs_post_count": 1,
+    "reopen_post_count": 0,
+    "changed_response_fail_closed": true,
+    "user_media_used": false
+  },
+  "full_regression": {
+    "clean_committed_input": true,
+    "input_commit": "39e65138ee18fea49622dd638ddeeb1549290aad",
+    "expanded_cases": 826,
+    "test_methods": 359,
+    "failed": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "consumer_release": "PASS",
+    "project_guard": "PASS",
+    "project_guard_sha256": "77a5ceff608d2d84b1d5f118dcba779075b07367fc4cea3396b08662ed3b0d2c",
+    "protected_project_sha256": "1368c052d19bc3342b895368154975f7bfbbc6ff9e752f8dceadd49c2eb3933e",
+    "be004_provenance": "PASS_38_ORIGINAL_JSON_RESOURCES",
+    "be005_provenance": "PASS_126_ORIGINAL_JSON_RESOURCES",
+    "unit_summary_path": "docs/checkpoints/APP-ENG-114B_unit_summary.json",
+    "unit_summary_bytes": 1149,
+    "unit_summary_sha256": "7936b817c7331db59c82d7ba2a6d50467ccf0ec25a19663551f8320d7c4a8a70",
+    "transient_evidence_directory": "/private/tmp/DiaryOneJobRecovery-Gate.xhYH2n"
+  },
+  "failure_history": [
+    {
+      "stage": "PRECOMMIT_SELECTED_TEST_COMPILE",
+      "classification": "TEST_ONLY_ASYNC_XCTEST_AUTOCLOSURE",
+      "resolution": "AWAIT_VALUES_BEFORE_ASSERTION"
+    },
+    {
+      "stage": "PRECOMMIT_SELECTED_TEST_RUNTIME",
+      "classification": "TEST_ONLY_PACKAGE_DIRECTORY_DID_NOT_MATCH_RECEIPT_STORE_LAYOUT",
+      "resolution": "USE_THE_PINNED_R2_EVIDENCE_DIRECTORY_LAYOUT"
+    }
+  ],
+  "explicit_exclusions": {
+    "urlsession_or_live_network": false,
+    "backend_listener": false,
+    "worker_or_algorithm_execution": false,
+    "model_api_call": false,
+    "result_available": false,
+    "diary_publish": false,
+    "real_or_phone_media": false,
+    "device_install": false,
+    "production_readiness": false
+  }
+}

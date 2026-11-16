@@ -1,0 +1,43 @@
+{
+  "recordedAtUTC": "2026-10-30T09:05:16.791130+00:00",
+  "recordedAtShanghai": "2026-10-30T17:05:16.791130+08:00",
+  "device": {
+    "name": "GD iPhone",
+    "model": "iPhone 16 Plus"
+  },
+  "bundleIdentifier": "com.nexleap.diaryone.internal",
+  "previousBuild": "1029.2",
+  "installedVersion": "1.1",
+  "installedBuild": "1029.3",
+  "releaseCommit": "26408050b02519db17940d926afc296979efcfc5",
+  "releaseTag": "nexleap-1029-build-1029.3",
+  "signatureVerification": "passed",
+  "executableSHA256": "2e8155c3683618f5f0a0414482ac29084dc04e1efb187592d1ac4b6c1030f192",
+  "manifestSHA256": "0b3ca3a13a34481a25d69a7d1e0b8cabfe38dde6680680b9bd6db0eb8213f16e",
+  "installation": "success; in-place upgrade, no uninstall or reset",
+  "versionReadback": "passed",
+  "launch": "success",
+  "userData": "No uninstall, clear, import, upload or settings mutation performed. Personal archive integrity was not inspected. Existing demo enable preference unchanged.",
+  "media": {
+    "revision": "064-varied-scenes",
+    "chapters": [
+      "hiking",
+      "cycling",
+      "citywalk",
+      "sea-fishing",
+      "gardening",
+      "paper-craft"
+    ],
+    "days": [
+      "2026-08-16",
+      "2026-08-15",
+      "2026-08-14",
+      "2026-08-13"
+    ],
+    "verifiedHeroAndBodyAssets": 36,
+    "additionalRecap": "Existing 30-second Aug 16 recap retained",
+    "privateFolder1Included": false
+  },
+  "acceptanceBoundary": "Physical-device installation, version readback and launch verified. Interactive physical-device acceptance remains separate. No backend or algorithm integration claim.",
+  "rawEvidence": "artifacts/phone-install-1029-3"
+}

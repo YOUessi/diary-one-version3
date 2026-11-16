@@ -1,0 +1,513 @@
+{
+  "status": "PASS",
+  "manifestSHA256": "0b3ca3a13a34481a25d69a7d1e0b8cabfe38dde6680680b9bd6db0eb8213f16e",
+  "assetCount": 36,
+  "bodyVideoIntervalOverlaps": [],
+  "assets": [
+    {
+      "chapter": "hiking",
+      "file": "assets/hiking/hero.mp4",
+      "sha256": "7e05bb2e536fb24c1d69a6ccf02e8c1768f471c438a03571f9f9341c7dba45e3",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 2.0,
+      "source": null,
+      "selection": null,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "hiking",
+      "file": "assets/hiking/live-01.mp4",
+      "sha256": "b7cfb1e27f5cc44484a5fdbae2d70db4275c9490def7c54c0ded15c0ecb9b9d8",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 3.0,
+      "source": "https://www.pexels.com/video/autumn-walk-on-forest-trail-pov-29142354/",
+      "selection": 1.5,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "hiking",
+      "file": "assets/hiking/photo-01.jpg",
+      "sha256": "3ab36576b422894666cf3da18907c58422de7d8a8cb71455b214ddc0cb2c00b8",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/autumn-walk-on-forest-trail-pov-29142354/",
+      "selection": 18.2,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "hiking",
+      "file": "assets/hiking/live-02.mp4",
+      "sha256": "dcdc3c6db37cad698c0720387d1417d03eb827ee04c4b382c5f146b91a85a2a1",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 3.0,
+      "source": "https://www.pexels.com/video/autumn-walk-on-forest-trail-pov-29142354/",
+      "selection": 6,
+      "scene": "Forward forest path, distinct interval from first Live",
+      "hasAudio": false
+    },
+    {
+      "chapter": "hiking",
+      "file": "assets/hiking/photo-02.jpg",
+      "sha256": "db314330b4fd99004dfbf07ab72cb7d299cf044fd301656dc81d8eea2f95b693",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+      "selection": 26,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "hiking",
+      "file": "assets/hiking/video-01.mp4",
+      "sha256": "ba05d8719736f94ab4938cb9f074efab839e621aeb4a00eab6e08f17acadd4af",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 10.0,
+      "source": "https://www.pexels.com/video/a-hiker-walking-on-the-edge-of-a-cliff-4606798/",
+      "selection": 16,
+      "scene": null,
+      "hasAudio": true
+    },
+    {
+      "chapter": "cycling",
+      "file": "assets/cycling/hero.mp4",
+      "sha256": "0849850040cd239e04d7d2d3a5786c561e28435e9266e7ef41119c37632ccbdd",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 2.0,
+      "source": null,
+      "selection": null,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "cycling",
+      "file": "assets/cycling/live-01.mp4",
+      "sha256": "cfed18f0983102246164b9711d9d9b1dd1e91130cb93e3d9e08b0a3a69a0b315",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 3.0,
+      "source": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+      "selection": 0,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "cycling",
+      "file": "assets/cycling/photo-01.jpg",
+      "sha256": "de1927e34a8ba3a96eb25d4973cd46faf4ba3945122aff8bccebfd57441c6a7a",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+      "selection": 14,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "cycling",
+      "file": "assets/cycling/live-02.mp4",
+      "sha256": "596136d184dab1d993179fff6860058be612769a507ecb8ece6f59f1db32b0fc",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 3.0,
+      "source": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+      "selection": 55,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "cycling",
+      "file": "assets/cycling/photo-02.jpg",
+      "sha256": "c8067a21adf8ff18e83515e3511663e733c05a8f966783f032fb730eb24b0d4e",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+      "selection": 110,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "cycling",
+      "file": "assets/cycling/video-01.mp4",
+      "sha256": "5166e7101b1dfd30f0aa133e978100aa6a535afda15bcb307fff7be6c3920e3d",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 10.0,
+      "source": "https://www.pexels.com/video/pov-cycling-through-scenic-autumn-pathway-34607594/",
+      "selection": 95,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "citywalk",
+      "file": "assets/citywalk/hero.mp4",
+      "sha256": "e194509d0fb9c2ed97ed261680ebc0faba3bfbfb1361b3348a49434325e4cd45",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 2.0,
+      "source": null,
+      "selection": null,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "citywalk",
+      "file": "assets/citywalk/live-01.mp4",
+      "sha256": "a8b860498ca8583d6ddbef6345c30f0b3b07172f950c7baf61c135df402ccc25",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 3.0,
+      "source": "https://www.pexels.com/video/bustling-city-street-with-walking-pedestrians-38087429/",
+      "selection": 0.5,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "citywalk",
+      "file": "assets/citywalk/photo-01.jpg",
+      "sha256": "c09ba62b565d4f99b948379e4d089d28b2ee33c621e4a63cb87a5460f2472017",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/bustling-city-street-with-walking-pedestrians-38087429/",
+      "selection": 5.5,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "citywalk",
+      "file": "assets/citywalk/live-02.mp4",
+      "sha256": "f89fd99e9287134c48fa705e64ab080577903f27a7414732e70633048b453674",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 2.93,
+      "source": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+      "selection": 12,
+      "scene": "Street continuation after the manual video interval",
+      "hasAudio": false
+    },
+    {
+      "chapter": "citywalk",
+      "file": "assets/citywalk/photo-02.jpg",
+      "sha256": "a67d1615dc9e6ac5be17871051cd56c69c29970ebed8cd0ccbe71e5b0069abc5",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+      "selection": 1,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "citywalk",
+      "file": "assets/citywalk/video-01.mp4",
+      "sha256": "9672a31e4bbebcc992e20db1c0ca233ad5422ec5981664eeafbe59c3ade032d0",
+      "size": [
+        1080,
+        1920
+      ],
+      "duration": 10.0,
+      "source": "https://www.pexels.com/video/busy-street-scene-in-urban-istanbul-28899417/",
+      "selection": 2,
+      "scene": null,
+      "hasAudio": false
+    },
+    {
+      "chapter": "sea-fishing",
+      "file": "assets/sea-fishing/hero.mp4",
+      "sha256": "6cae9c93498730969857d1cfc04ee9ebe03df3c463800104720c6d8d504d2568",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 2.0,
+      "source": "https://www.bilibili.com/video/BV1yK9pY1EaN/",
+      "selection": 14.2,
+      "scene": "Daylight offshore setting",
+      "hasAudio": false
+    },
+    {
+      "chapter": "sea-fishing",
+      "file": "assets/sea-fishing/live-01.mp4",
+      "sha256": "0d4bf7cbe36bf87e3fc6b82f6d662893a5f3fd7ed7818cfd6e7c2b6117de7c64",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 3.0,
+      "source": "https://www.bilibili.com/video/BV1yK9pY1EaN/",
+      "selection": 38,
+      "scene": "Rod and blue water",
+      "hasAudio": false
+    },
+    {
+      "chapter": "sea-fishing",
+      "file": "assets/sea-fishing/photo-01.jpg",
+      "sha256": "1cf127eba2f09455aa50f427f90b3b0542cc96929f9f05397d18d146bf71b791",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": null,
+      "source": "https://www.bilibili.com/video/BV1yK9pY1EaN/",
+      "selection": 23,
+      "scene": "Night boats environment",
+      "hasAudio": false
+    },
+    {
+      "chapter": "sea-fishing",
+      "file": "assets/sea-fishing/live-02.mp4",
+      "sha256": "a81b88829e761eb04d1b480e15c103e708756020283f21244b01f2d91709e451",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 3.0,
+      "source": "https://www.bilibili.com/video/BV1yK9pY1EaN/",
+      "selection": 81,
+      "scene": "Landing action",
+      "hasAudio": false
+    },
+    {
+      "chapter": "sea-fishing",
+      "file": "assets/sea-fishing/photo-02.jpg",
+      "sha256": "549313300c01b43abad1820535dfda84cb99ae0d2b62d0d231e6ae2c300d1702",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": null,
+      "source": "https://www.bilibili.com/video/BV1yK9pY1EaN/",
+      "selection": 86,
+      "scene": "Fish detail",
+      "hasAudio": false
+    },
+    {
+      "chapter": "sea-fishing",
+      "file": "assets/sea-fishing/video-01.mp4",
+      "sha256": "b851fa32c05a696180ce7621157aa589f7c92b57757a5bbb6a5b3151cea539c2",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 10.0,
+      "source": "https://www.bilibili.com/video/BV1yK9pY1EaN/",
+      "selection": 70,
+      "scene": "Fish approaches and net enters",
+      "hasAudio": true
+    },
+    {
+      "chapter": "gardening",
+      "file": "assets/gardening/hero.mp4",
+      "sha256": "9f16acbcb0c672e8d9db63760326701930d95f835495ca578256d3a0dc560dab",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 1.97,
+      "source": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+      "selection": 118,
+      "scene": "Harvest basket overview",
+      "hasAudio": false
+    },
+    {
+      "chapter": "gardening",
+      "file": "assets/gardening/live-01.mp4",
+      "sha256": "d5abdab8cfe4e6f0e525a436b58fd96e6e7a61778134e9f75a53993001510ef0",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 2.97,
+      "source": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+      "selection": 38,
+      "scene": "Leaf care",
+      "hasAudio": false
+    },
+    {
+      "chapter": "gardening",
+      "file": "assets/gardening/photo-01.jpg",
+      "sha256": "3e01cd382e19413328b5e1dcc5580df924637184e887d4c7925bd4a524e03385",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": null,
+      "source": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+      "selection": 5,
+      "scene": "Rooftop environment",
+      "hasAudio": false
+    },
+    {
+      "chapter": "gardening",
+      "file": "assets/gardening/live-02.mp4",
+      "sha256": "9330c06ef28d072781471b6886b63721a5a85c42ef6850e7954bb6daa374d3b5",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 2.97,
+      "source": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+      "selection": 164,
+      "scene": "Seedling tray",
+      "hasAudio": false
+    },
+    {
+      "chapter": "gardening",
+      "file": "assets/gardening/photo-02.jpg",
+      "sha256": "2938dab765013a849cd41a7475ba3acbfb1c33fbac853c0b9d5c24f35289010e",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": null,
+      "source": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+      "selection": 151,
+      "scene": "Harvest result",
+      "hasAudio": false
+    },
+    {
+      "chapter": "gardening",
+      "file": "assets/gardening/video-01.mp4",
+      "sha256": "f453346ddcd248912cebb0ef9990a58b7b735ab7d81dc5c134fa96888a4768b3",
+      "size": [
+        720,
+        1280
+      ],
+      "duration": 10.0,
+      "source": "https://www.bilibili.com/video/BV1ALc5zYEpc/",
+      "selection": 130,
+      "scene": "Strawberry picking process",
+      "hasAudio": true
+    },
+    {
+      "chapter": "paper-craft",
+      "file": "assets/paper-craft/hero.mp4",
+      "sha256": "c1d2052e40f93b398154452cbb8167aa305a8c076146ae94f11601424e3fea51",
+      "size": [
+        540,
+        960
+      ],
+      "duration": 2.0,
+      "source": "https://www.pexels.com/video/a-person-making-origami-6364305/",
+      "selection": 10,
+      "scene": "Opening the folded paper",
+      "hasAudio": false
+    },
+    {
+      "chapter": "paper-craft",
+      "file": "assets/paper-craft/live-01.mp4",
+      "sha256": "c89b7c5154f3227a4e1d332d02a4f51656cb94708a68a22796ba516c2c9fb961",
+      "size": [
+        540,
+        960
+      ],
+      "duration": 3.0,
+      "source": "https://www.pexels.com/video/a-person-making-origami-6364305/",
+      "selection": 1,
+      "scene": "First crease",
+      "hasAudio": false
+    },
+    {
+      "chapter": "paper-craft",
+      "file": "assets/paper-craft/photo-01.jpg",
+      "sha256": "c7cf71c81b7f933f3bf10f061e92782925c2e8e138ba2f6df48d53a79dbff4c7",
+      "size": [
+        540,
+        960
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/a-person-making-origami-6364305/",
+      "selection": 0,
+      "scene": "Finished paper shapes",
+      "hasAudio": false
+    },
+    {
+      "chapter": "paper-craft",
+      "file": "assets/paper-craft/live-02.mp4",
+      "sha256": "70ecd8f838c2ce5b40c3413edbb15d495dc8b8448541d179042860dae24cdfa3",
+      "size": [
+        540,
+        960
+      ],
+      "duration": 3.0,
+      "source": "https://www.pexels.com/video/a-person-making-origami-6364305/",
+      "selection": 14,
+      "scene": "Turning and opening",
+      "hasAudio": false
+    },
+    {
+      "chapter": "paper-craft",
+      "file": "assets/paper-craft/photo-02.jpg",
+      "sha256": "1ff70f40b4fea1d5cd9b5100d791e6de9e6313585bc3bd08fbef7b6869c595c5",
+      "size": [
+        540,
+        960
+      ],
+      "duration": null,
+      "source": "https://www.pexels.com/video/a-person-making-origami-6364305/",
+      "selection": 4,
+      "scene": "Paper and tools",
+      "hasAudio": false
+    },
+    {
+      "chapter": "paper-craft",
+      "file": "assets/paper-craft/video-01.mp4",
+      "sha256": "b464580e20700320349d80a37d047f2a4e28d6843e4c1963f009d0647a659b5d",
+      "size": [
+        540,
+        960
+      ],
+      "duration": 10.0,
+      "source": "https://www.pexels.com/video/a-person-making-origami-6364305/",
+      "selection": 20,
+      "scene": "Continuous construction",
+      "hasAudio": false
+    }
+  ],
+  "limits": "Temporal non-overlap is not a perceptual uniqueness guarantee. Similar surroundings remain in continuous activities. Physical camera mounting is unverified."
+}

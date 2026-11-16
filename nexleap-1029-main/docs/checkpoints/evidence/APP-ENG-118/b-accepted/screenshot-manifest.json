@@ -1,0 +1,158 @@
+[
+  {
+    "test": "APP118ImportPresentationUITests/testChineseDarkStatusAndEmptyLibrary()",
+    "file": "B388D274-1E84-4FBC-A1BB-50B65FED06D2.png",
+    "name": "APP118-Empty-NoSpinner_0_C7ECBF2F-F6F9-426C-BE6E-8BCDA656AD47.png",
+    "timestamp": 1792737574.677
+  },
+  {
+    "test": "APP118ImportPresentationUITests/testChineseDarkStatusAndEmptyLibrary()",
+    "file": "872A30C8-F467-4F5E-B26A-02A122CB62C4.png",
+    "name": "APP118-Stored-ZH-Dark_0_D7FB28DD-46E5-4141-9C38-26EE5DF8C937.png",
+    "timestamp": 1792737570.611
+  },
+  {
+    "test": "APP118ImportPresentationUITests/testImportProgressIsAnExplainedInlineBar()",
+    "file": "0E1C022D-8C4F-49F4-9FAA-045387D98E95.png",
+    "name": "APP118-Importing-EN-Light_0_060B63DE-D411-4A57-B8EA-5C50BDA95629.png",
+    "timestamp": 1792737579.145
+  },
+  {
+    "test": "APP118ImportPresentationUITests/testLocalImportStatesHaveNoUnexplainedSpinnerAndOpenDetails()",
+    "file": "EE70247A-9C96-4CDF-9729-FB7042F78548.png",
+    "name": "APP118-duplicates-EN-Light_0_73E18C33-A939-4E4F-BC2A-56D3BF30903E.png",
+    "timestamp": 1792737607.359
+  },
+  {
+    "test": "APP118ImportPresentationUITests/testLocalImportStatesHaveNoUnexplainedSpinnerAndOpenDetails()",
+    "file": "BB48B55B-2C1B-42A1-83F0-60BED5C70CAD.png",
+    "name": "APP118-cancelled-EN-Light_0_67AF50D3-07FB-4C1D-B00D-2A8CCC9A0ADD.png",
+    "timestamp": 1792737601.528
+  },
+  {
+    "test": "APP118ImportPresentationUITests/testLocalImportStatesHaveNoUnexplainedSpinnerAndOpenDetails()",
+    "file": "71CDB114-D698-40C1-8D05-9D92D2BB9F29.png",
+    "name": "APP118-failed-EN-Light_0_5F740833-3B0D-45AE-897D-0295D910CF26.png",
+    "timestamp": 1792737595.46
+  },
+  {
+    "test": "APP118ImportPresentationUITests/testLocalImportStatesHaveNoUnexplainedSpinnerAndOpenDetails()",
+    "file": "3953FAE5-6242-4ADC-9E43-B7BA64ED6145.png",
+    "name": "APP118-stored-EN-Light_0_41BA7A4A-8806-43AB-AF52-C777AC8A0790.png",
+    "timestamp": 1792737589.546
+  },
+  {
+    "test": "APP118ImportPresentationUITests/testLocalImportStatesHaveNoUnexplainedSpinnerAndOpenDetails()",
+    "file": "0935B192-FF14-49D2-A560-8B0E00F73AE4.png",
+    "name": "APP118-saved-EN-Light_0_E36C6F5D-3BE2-47B7-846D-6CCDC46761B9.png",
+    "timestamp": 1792737583.59
+  },
+  {
+    "test": "APP118SettingsUITests/testMemorySearchUsesUpdatedPromptAtEntryAndDestination()",
+    "file": "D5A6A9ED-D1F4-4E48-8F95-4853ABE4A652.png",
+    "name": "APP118-Memory-Search-EN-Light_0_51A56CAF-80DC-4DD3-B553-9FAFA829A364.png",
+    "timestamp": 1792737635.886
+  },
+  {
+    "test": "APP118SettingsUITests/testNotificationChoicesPersistWithoutPermissionPrompt()",
+    "file": "AD8A0066-AB5B-4F2C-B0A9-4A366B904F85.png",
+    "name": "APP118-Notifications-After-Tap_0_28088E69-81DD-44E3-845F-B8093F24E65B.png",
+    "timestamp": 1792737646.995
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsChineseDark()",
+    "file": "0A49CAAC-0395-449C-B09E-9691C5D0610D.png",
+    "name": "APP118-help-ZH-Dark_0_D43424E6-FEF2-4769-B1B1-68EF98EF3963.png",
+    "timestamp": 1792737680.891
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsChineseDark()",
+    "file": "E0E9B265-1513-44A8-A3DB-AD0DDE679EBB.png",
+    "name": "APP118-language-ZH-Dark_0_E248D0AF-335F-4E8E-833F-4CC3430843C3.png",
+    "timestamp": 1792737674.519
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsChineseDark()",
+    "file": "AC614A66-8BCC-4B5B-BC74-566F60E64AF3.png",
+    "name": "APP118-notifications-ZH-Dark_0_D4078198-9076-4103-B4A2-66A13007C5A5.png",
+    "timestamp": 1792737668.244
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsChineseDark()",
+    "file": "FB57FC1C-E5FB-432B-AF18-682C772ABBE0.png",
+    "name": "APP118-privacy-ZH-Dark_0_4F16444B-D0B7-4F66-8C80-502F4BBED19A.png",
+    "timestamp": 1792737660.838
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsEnglishLight()",
+    "file": "F62467B3-E963-404B-A67B-5D060AB651A7.png",
+    "name": "APP118-help-EN-Light_0_BE4C728F-EFBE-4C47-A7EC-8CF2E6FEB17C.png",
+    "timestamp": 1792737713.627
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsEnglishLight()",
+    "file": "5440608D-E986-4229-8814-E43CCA5DDABC.png",
+    "name": "APP118-language-EN-Light_0_1570599E-A3DF-426D-9DE6-0AAFD4A00068.png",
+    "timestamp": 1792737707.299
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsEnglishLight()",
+    "file": "05917900-E89C-411C-BE26-FCBEE462BCB1.png",
+    "name": "APP118-notifications-EN-Light_0_533C3674-327C-4380-BA27-D2F4F22FABB7.png",
+    "timestamp": 1792737700.999
+  },
+  {
+    "test": "APP118SettingsUITests/testSettingsInteriorsEnglishLight()",
+    "file": "BED292FF-63ED-4953-A561-1381C74BC431.png",
+    "name": "APP118-privacy-EN-Light_0_3364047A-C68E-4DA2-9F45-14EAF631318B.png",
+    "timestamp": 1792737693.647
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "7BF277BF-ED5D-48A2-8CF9-A96D1AE38531.png",
+    "name": "APP118-B-account-Dark_0_31B7F009-9CD2-4C29-9A58-7E1FA3519EC7.png",
+    "timestamp": 1792737739.169
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "E6700826-9E04-4999-91A6-7C7D4CAE6A67.png",
+    "name": "APP118-B-device-Dark_0_6D7F2EBC-A6E2-4422-909A-F3F2342C0C75.png",
+    "timestamp": 1792737737.067
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "BA3059EE-13B3-4275-ABBE-30412EA19798.png",
+    "name": "APP118-B-memory-Dark_0_D14AAD16-9B08-4580-AA4F-4BF8BCED4101.png",
+    "timestamp": 1792737735.023
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "CBFF7586-B427-49D3-B899-63B874C44F1D.png",
+    "name": "APP118-B-diary-Dark_0_E1F0CCF5-EC4D-4642-B567-0EC2A6228CC7.png",
+    "timestamp": 1792737733.021
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "D1B34D52-EDD6-4E64-80E2-560D67B85964.png",
+    "name": "APP118-B-account-Light_0_4763FD93-DEE7-4F8F-BDBF-FF96F67C6F57.png",
+    "timestamp": 1792737727.433
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "6FCB935E-0A42-46C1-8365-48E55EE3ABE2.png",
+    "name": "APP118-B-device-Light_0_25DE0D57-7E2D-47FF-B9FE-01EF4594A2BE.png",
+    "timestamp": 1792737725.346
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "DB844632-5FD7-4102-8F72-786F5891B8E8.png",
+    "name": "APP118-B-memory-Light_0_BF6C5E0F-D47A-44DE-A47E-C11EBE4A8EFE.png",
+    "timestamp": 1792737723.292
+  },
+  {
+    "test": "APP118TabIconBUITests/testChosenFamilyOnEveryTabInLightAndDark()",
+    "file": "EB7BCF5A-2D7E-4FC9-BABE-F9DEA34E3A7F.png",
+    "name": "APP118-B-diary-Light_0_FB1769D0-F8F2-46A3-9D0A-18567D324D73.png",
+    "timestamp": 1792737721.304
+  }
+]

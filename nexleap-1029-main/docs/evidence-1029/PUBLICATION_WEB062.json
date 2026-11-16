@@ -1,0 +1,36 @@
+{
+  "verifiedAt": "2026-10-30T10:37:24.734413+08:00",
+  "status": "PUBLISHED_CHECKPOINT_NOT_FINAL_MEDIA_RELEASE",
+  "repository": "https://github.com/Nexleap-Tech/nexleap-1029",
+  "remoteBranch": "main",
+  "verifiedRemoteCommit": "5e57ad70352f6797d58b22f14bbd42cf828bb9b2",
+  "tag": "nexleap-1029-web-checkpoint-20261030",
+  "tagObject": "b7d174cf0707671f05815957f0cd0a065d290fd9",
+  "tagCommit": "5e57ad70352f6797d58b22f14bbd42cf828bb9b2",
+  "preBatchCommit": "b25640b",
+  "priorRemoteCommit": "59a5b5afc4c357daa9df204b8d76e5b1c7002fc1",
+  "push": "normal fast-forward; atomic branch + new tag; no force; read back with ls-remote",
+  "webURL": "http://127.0.0.1:8280/WebDemo/index.html",
+  "webChecksPassed": 78,
+  "nativeTestsPassed": 16,
+  "nativeTestsFailed": 0,
+  "manifestSHA256": "49787382e14b9649fbf98cff3940d29bee4d00143754990ee58deb68331bf4ef",
+  "figmaFileKey": "wAN41az3LOhcp2Jb1peZqv",
+  "figmaMaterialPage": "10034:2",
+  "figmaHomeFrames": [
+    "10061:364",
+    "10061:730",
+    "10061:1096",
+    "10061:1462"
+  ],
+  "mediaStillPending": [
+    "professional offshore boat fishing",
+    "gardening",
+    "skateboarding",
+    "football"
+  ],
+  "fourDayScheduleApplied": false,
+  "phoneInstall": "NOT_RUN_USER_DEFERRED",
+  "privateMediaUploaded": false,
+  "receiptScope": "Verified payload commit and tag. This receipt is appended in a subsequent documentation-only commit; the code tag remains immutable."
+}

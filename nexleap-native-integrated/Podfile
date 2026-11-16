@@ -1,0 +1,15 @@
+platform :ios, '17.0'
+use_frameworks!
+project 'DiaryOne.xcodeproj'
+
+target 'DiaryOne' do
+  pod 'onnxruntime-objc', '1.20.0'
+end
+
+target 'DiaryOneInternal' do
+  pod 'onnxruntime-objc', '1.20.0'
+  pod 'GoogleSignIn', '8.0.0'
+  target 'DiaryOneTests' do
+    inherit! :search_paths
+  end
+end

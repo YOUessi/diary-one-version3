@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>DiaryOneBFFBaseURL</key>
+    <string>https://bff.diary.luxe</string>
+    <key>DiaryOneCloudImportEnabled</key>
+    <true/>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Save only the memories you choose to your photo library.</string>
+    <key>UILaunchScreen</key>
+    <dict>
+        <key>UIColorName</key>
+        <string>NexleapLaunchBackground</string>
+    </dict>
+</dict>
+</plist>

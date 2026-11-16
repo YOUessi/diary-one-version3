@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-23",
+  "scope": "iPhone simulator only; not a physical-device install",
+  "simulator_id": "5533BC47-F129-4D4B-9187-8301DF2AEC4D",
+  "simulator": "iPhone 16 Pro, iOS 18.3.1",
+  "build_app": "/private/tmp/Nexleap038LaunchDerived/Build/Products/Debug-iphonesimulator/DiaryOneInternal.app",
+  "installed_app": "/Users/gordonhsing/Library/Developer/CoreSimulator/Devices/5533BC47-F129-4D4B-9187-8301DF2AEC4D/data/Containers/Bundle/Application/DA86AC09-A6EA-456C-8927-B72584DE4930/DiaryOneInternal.app",
+  "installed_app_after_ui_tests": "/Users/gordonhsing/Library/Developer/CoreSimulator/Devices/5533BC47-F129-4D4B-9187-8301DF2AEC4D/data/Containers/Bundle/Application/6F1427B9-A35C-45BB-96B7-2FC947C7BFCA/DiaryOneInternal.app",
+  "build_configuration": "Debug",
+  "explicit_compilation_conditions": ["DEBUG", "DIARY_ONE_INTERNAL", "NEXLEAP_FRONTEND_REVIEW"],
+  "build_log": "artifacts/APP-ENG-118/logs/Nexleap038FinalFrontendBuild.log",
+  "install_command": "xcrun simctl install 5533BC47-F129-4D4B-9187-8301DF2AEC4D /private/tmp/Nexleap038LaunchDerived/Build/Products/Debug-iphonesimulator/DiaryOneInternal.app",
+  "install_exit_code": 0,
+  "bundle_identifier": "com.nexleap.diaryone.internal",
+  "display_name": "Nexleap",
+  "version": "1.1",
+  "build": "1023",
+  "system_launch_color_name": "NexleapLaunchBackground",
+  "verified_built_and_installed_sha256": {
+    "DiaryOneInternal": "845ccb5b2819797b1a6f2873f41c8bd93511e7fa03408e0e0ab060412b1108e8",
+    "DiaryOneInternal.debug.dylib": "520a371472caa9f2da86e2953d8485955b466e4b01aba7668f746850103982ed",
+    "Info.plist": "2b412ce27df2547b69d9793f208da8c84f9c24de8da1f013570cb21726c61025"
+  },
+  "all_three_hashes_reverified_after_ui_tests": true,
+  "ui_runner_derived_data": "/private/tmp/Nexleap038LaunchDerived",
+  "note": "The debug dylib hash verifies actual Swift code, not only the executable stub. UI tests use the DiaryOne scheme and launch Internal by bundle ID. XCTest may reinstall the Internal found beside its UI runner even after an explicit manual install. Therefore the runner and final app use the same DerivedData, and all three hashes were verified both before and after these tests; a changed simulator container UUID is not a changed binary."
+}

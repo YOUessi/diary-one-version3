@@ -1,0 +1,99 @@
+const imgNexleapOriginalWordmark = "https://www.figma.com/api/mcp/asset/79c4ad94-1eea-47e6-a460-a3aaad713057.png";
+const imgEllipse = "https://www.figma.com/api/mcp/asset/ad0d152d-6844-497d-9ecf-b2118e25544c.svg";
+
+type NexleapTextFieldProps = {
+  className?: string;
+  state?: "Empty";
+  value?: string;
+};
+
+function NexleapTextField({ className, state = "Empty", value = "Email address" }: NexleapTextFieldProps) {
+  return (
+    <div className={className || "bg-[var(--surface,white)] content-stretch flex h-[52px] items-center px-[var(--d1-layout-content-gap,16px)] relative rounded-[var(--d1-radius-media,12px)] w-[353px]"} data-node-id="6005:142">
+      <p className="[word-break:break-word] flex-[1_0_0] font-['SF_Pro:Regular'] font-normal leading-[25px] min-w-px relative text-[17px] text-[color:var(--secondary,#625f59)]" data-node-id="6005:145" style={{ fontVariationSettings: '"wdth" 100' }}>
+        {value}
+      </p>
+    </div>
+  );
+}
+
+export default function EnEmailCode() {
+  return (
+    <div className="bg-[var(--base,#faf9f6)] relative size-full" data-node-id="6014:22497" data-annotations="验证码与计时为演示，不是生产安全策略。后端负责真实发送、有效期、重试与风控。" data-name="EN / Email code">
+      <div className="absolute bg-[var(--base,#faf9f6)] h-[44px] left-0 overflow-clip top-0 w-[393px]" data-node-id="6014:22498" data-name="iOS Status Bar">
+        <p className="[word-break:break-word] absolute font-['SF_Pro:Regular'] font-normal leading-[17px] left-[24px] text-[12px] text-[color:var(--ink,#171717)] top-[14px] w-[50px]" data-node-id="6014:22499" style={{ fontVariationSettings: '"wdth" 100' }}>
+          9:41
+        </p>
+        <div className="absolute content-stretch flex gap-[4px] h-[18px] items-center left-[297px] overflow-clip top-[13px] w-[72px]" data-node-id="8117:15413" data-name="System Indicators">
+          <div className="bg-[var(--ink,#171717)] h-[6px] relative rounded-[1px] shrink-0 w-[3px]" data-node-id="8117:15414" data-name="Rectangle" />
+          <div className="bg-[var(--ink,#171717)] h-[9px] relative rounded-[1px] shrink-0 w-[3px]" data-node-id="8117:15415" data-name="Rectangle" />
+          <div className="bg-[var(--ink,#171717)] h-[12px] relative rounded-[1px] shrink-0 w-[3px]" data-node-id="8117:15416" data-name="Rectangle" />
+          <div className="relative shrink-0 size-[10px]" data-node-id="8117:15417" data-name="Ellipse">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse} />
+          </div>
+          <div className="border border-[var(--ink,#171717)] border-solid h-[10px] overflow-clip relative rounded-[3px] shrink-0 w-[22px]" data-node-id="8117:15418" data-name="Frame">
+            <div className="absolute bg-[var(--ink,#171717)] h-[6px] left-px rounded-[1px] top-px w-[15px]" data-node-id="8117:15419" data-name="Rectangle" />
+          </div>
+        </div>
+      </div>
+      <div className="absolute h-[774px] left-0 overflow-x-clip overflow-y-auto top-[44px] w-[393px]" data-node-id="6014:22500" data-name="Scroll viewport">
+        <div className="absolute content-stretch flex flex-col gap-[var(--d1-layout-section-gap,32px)] items-start left-0 overflow-clip pb-[32px] pt-[20px] px-[var(--d1-layout-page-gutter,20px)] top-0 w-[393px]" data-node-id="6014:22501" data-name="Screen content">
+          <div className="h-[39px] mix-blend-multiply relative shrink-0 w-[132px]" data-node-id="6014:22503" data-name="Nexleap original wordmark">
+            <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgNexleapOriginalWordmark} />
+          </div>
+          <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="6014:22504" style={{ fontVariationSettings: '"wdth" 100' }}>
+            FRONTEND DEMO
+          </p>
+          <div className="content-stretch flex flex-col gap-[var(--d1-layout-content-gap,16px)] items-start overflow-clip relative shrink-0 w-[353px]" data-node-id="6014:22505" data-name="Verify code">
+            <a className="content-stretch cursor-pointer flex items-center justify-center overflow-clip relative shrink-0 size-[44px]" data-node-id="6014:22506" data-name="code.en.back">
+              <SFSymbol>{`Image(systemName: "chevron.left")`}</SFSymbol>
+            </a>
+            <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[38px] relative shrink-0 text-[32px] text-[color:var(--ink,#171717)] tracking-[-0.4px] w-[353px]" data-node-id="6014:22508" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Enter your code
+            </p>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[25px] relative shrink-0 text-[17px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="6014:22509" style={{ fontVariationSettings: '"wdth" 100' }}>
+              •••@example.com
+            </p>
+            <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[20px] relative shrink-0 text-[14px] text-[color:var(--secondary,#625f59)] w-[353px]" data-node-id="6014:22510" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Demo code: 123456 · No email was sent.
+            </p>
+            <NexleapTextField className="bg-[var(--surface,white)] content-stretch cursor-pointer flex h-[52px] items-center px-[var(--d1-layout-content-gap,16px)] relative rounded-[var(--d1-radius-media,12px)] shrink-0 w-[353px]" value="1 2 3 4 5 6" />
+            <a className="bg-[var(--ink,#171717)] content-stretch cursor-pointer flex h-[44px] items-center justify-center relative rounded-[var(--d1-radius-card,12px)] shrink-0 w-[353px]" data-node-id="6014:22513" data-name="code.en.continue">
+              <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--button-ink,white)] text-left whitespace-nowrap" data-node-id="I6014:22513;2480:3" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Continue
+              </p>
+            </a>
+            <div className="content-stretch flex h-[44px] items-center justify-center opacity-45 relative rounded-[var(--d1-radius-card,12px)] shrink-0 w-[353px]" data-node-id="6014:22515" data-name="code.en.resend">
+              <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] whitespace-nowrap" data-node-id="I6014:22515;2480:3" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Resend in 30s
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute bg-[var(--ink,#171717)] h-[5px] left-[129.5px] rounded-[3px] top-[837px] w-[134px]" data-node-id="6014:22502" data-name="Home Indicator" />
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / Metadata / 12–17 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 17, letterSpacing: 0), Nexleap / Action / 15–20 Semibold: Font(family: "SF Pro", style: Semibold, size: 15, weight: 590, lineHeight: 20, letterSpacing: 0), Nexleap / Page / 32–38 Semibold: Font(family: "SF Pro", style: Semibold, size: 32, weight: 590, lineHeight: 38, letterSpacing: -0.4000000059604645), Nexleap / Body EN / 17–25 Regular: Font(family: "SF Pro", style: Regular, size: 17, weight: 400, lineHeight: 25, letterSpacing: 0), Nexleap / Description / 14–20 Regular: Font(family: "SF Pro", style: Regular, size: 14, weight: 400, lineHeight: 20, letterSpacing: 0), Nexleap / Label/Action / 15–20 Semibold: Font(family: "SF Pro", style: Semibold, size: 15, weight: 590, lineHeight: 20, letterSpacing: 0).
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Nexleap/Text field
+**Node ID:** 6005:144
+
+Email and code input in NexleapEntryView. Native input; no credential stored in Figma.
+
+## Nexleap/Primary action
+**Node ID:** 2480:2
+
+Primary action, minimum 48pt height. Label exposed; one primary action per section.
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+Some elements have annotation data attributes. They provide extra information about how the element should be implemented.IMPORTANT: Do not ignore these annotation attributes. They should not appear in your final code.

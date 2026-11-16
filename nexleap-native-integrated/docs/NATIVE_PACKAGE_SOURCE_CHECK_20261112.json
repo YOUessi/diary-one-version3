@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "integration_runtime_present",
+      "passed": true
+    },
+    {
+      "name": "live_app_entry",
+      "passed": true
+    },
+    {
+      "name": "source_cloud_configuration",
+      "passed": true
+    },
+    {
+      "name": "pod_platform_matches_ios17_project",
+      "passed": true
+    },
+    {
+      "name": "integrated_scheme_target_and_tests",
+      "passed": true
+    },
+    {
+      "name": "source_asset_image_encoder.onnx",
+      "passed": true
+    },
+    {
+      "name": "source_asset_prompts.f32.bin",
+      "passed": true
+    },
+    {
+      "name": "pods_configuration_debug",
+      "passed": true
+    },
+    {
+      "name": "pods_configuration_release",
+      "passed": true
+    }
+  ],
+  "pods_required": false,
+  "archive_checked": false,
+  "swift_compilation_verified": false,
+  "signing_verified": false,
+  "live_cloud_verified": false,
+  "testflight_published": false
+}

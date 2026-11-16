@@ -1,0 +1,680 @@
+{
+  "ahas": [],
+  "bundle_manifest_sha256": "3977d8ad9d77522b42e4fd4ffc79b1df83b2ec4b24379bf807b4ad1561a1dd57",
+  "chapter_media_policy_version": "DIARY_ONE_X02_CHAPTER_MEDIA_V01",
+  "chapters": [],
+  "coverage_status": "PARTIAL_UNRESOLVED",
+  "cross_run_semantic_cache_used": false,
+  "decision_trace": {
+    "aha_candidates": [],
+    "aha_set_selection": {
+      "algorithm": "V04_1_AHA_LEXICOGRAPHIC_RELATION_AWARE_SET_SELECTION",
+      "candidate_rank_inputs": {},
+      "chapter_conflicts": [],
+      "discovery_candidate_count": 0,
+      "eligible_candidate_count": 0,
+      "event_candidate_count": 0,
+      "membership_order_separate_from_output_order": true,
+      "pair_conflict_policy_version": "DIARY_ONE_X02_AHA_PAIR_CONFLICT_V02",
+      "pair_ledger": [],
+      "publication_order_basis": "IMPORT_SEQUENCE_INDEX_THEN_CANDIDATE_ID_NOT_CHRONOLOGY",
+      "published_sequence_candidate_ids": [],
+      "rank_fields": [
+        "event_salience",
+        "fact_support",
+        "event_specificity",
+        "novelty",
+        "presentation_quality_tiebreak"
+      ],
+      "ranked_candidate_ids": [],
+      "rejections": {},
+      "search_contract": "EVENT_AND_DISCOVERY_AHA_PATHS_V02",
+      "search_outcome": "NO_GROUNDED_AHA_AFTER_SEARCH",
+      "selected_candidate_ids": [],
+      "suppressed_by_candidate_id": {},
+      "target_note": "One to two Ahas is the ordinary quality target and two to three is the rich-day target. Zero requires the explicit audited no-grounded-candidate outcome; no fabrication quota is enforced."
+    },
+    "blocked_memories": [],
+    "boundary_edges": [
+      {
+        "boundary_evidence": [
+          "LOW_EVIDENCE_SIDE"
+        ],
+        "continuity_evidence": [],
+        "decision": "DEFER",
+        "edge_id": "edge_000_001",
+        "left_observation_id": "ddca210b-9b27-51a0-9286-693d18897f00",
+        "reason_code": "INSUFFICIENT_CLOSED_SEMANTIC_EVIDENCE",
+        "right_observation_id": "a70746d0-dca1-5668-925a-a28ebd14f2a4"
+      }
+    ],
+    "chapter_candidates": [],
+    "chapter_set_selection": {
+      "algorithm": "STORYLINE_V03_MODEL_GROUPS_BOUNDED_SET_SEARCH",
+      "candidate_input_truncated": false,
+      "candidate_rank_inputs": {},
+      "eligible_candidate_count": 0,
+      "evaluated_set_count": 1,
+      "objective": {
+        "beat_role_diversity": 0,
+        "covered_asset_count_telemetry": 0,
+        "marginal_storyline_value": 0.0,
+        "quality_mean_sum": 0.0
+      },
+      "objective_order": [
+        "MODEL_PROPOSED_STRUCTURE_VALID_CANDIDATES_ONLY",
+        "MINIMUM_VALUE_AND_POSITION_THRESHOLDS",
+        "TOTAL_MARGINAL_STORYLINE_VALUE",
+        "TRUSTED_QUALITY_MEAN",
+        "BEAT_ROLE_DIVERSITY",
+        "ASSET_COVERAGE_TELEMETRY_ONLY",
+        "DETERMINISTIC_ORDER_TIEBREAK"
+      ],
+      "pair_ledger": [],
+      "position_value_thresholds": [
+        0.52,
+        0.56,
+        0.6,
+        0.72
+      ],
+      "search_status": "EXACT_WITHIN_PREVIEW_POLICY",
+      "selected_candidate_ids": [],
+      "target_note": "Three to four Chapters is a quality target, never an output quota."
+    },
+    "contains_hidden_reasoning": false,
+    "content_handoff": {
+      "additional_model_steps": 0,
+      "fact_validation_scope_unchanged": true,
+      "guidance_scope": "EDITORIAL_HINTS_NOT_FACT_EVIDENCE",
+      "media_comparison_inputs": [],
+      "policy_version": "DIARY_ONE_X02_CONTENT_BRIEF_V01",
+      "prepared_first_writer_input_sha256": "ccd1511c68f839e462f9fef4648aade219d31ede5d1df94861903d77b72b825d",
+      "prepared_first_writer_prompt_sha256": "d30d4a80cb1294fe674d732c58d2e7b3d26a31c13e04bee4942d9904b09c1154",
+      "prepared_first_writer_scope": []
+    },
+    "counts": {
+      "accepted_observation_count": 0,
+      "aha_candidate_count": 0,
+      "asset_count": 2,
+      "chapter_candidate_count": 0,
+      "failed_observation_count": 2,
+      "field_degraded_observation_count": 0,
+      "insufficient_evidence_observation_count": 0,
+      "moment_count": 2,
+      "published_preview_aha_count": 0,
+      "published_preview_chapter_count": 0,
+      "selected_aha_count_before_writer": 0,
+      "selected_chapter_count_before_writer": 0
+    },
+    "evidence_selection": {
+      "input_order_bias_prevention": true,
+      "selected": [
+        {
+          "asset_id": "e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5_00",
+          "media_kind": "PHOTO",
+          "reason_code": "PHOTO_SINGLE_MIDDLE_FRAME",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "selection_order": 0,
+          "source_asset_id": "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+          "source_timestamp_ms": null,
+          "window_count": 1,
+          "window_index": 0
+        },
+        {
+          "asset_id": "003793d3-3536-5885-b4e7-14cd7e74104d",
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_003793d3-3536-5885-b4e7-14cd7e74104d_00",
+          "media_kind": "PHOTO",
+          "reason_code": "PHOTO_SINGLE_MIDDLE_FRAME",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "selection_order": 1,
+          "source_asset_id": "asset_003793d3-3536-5885-b4e7-14cd7e74104d",
+          "source_timestamp_ms": null,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "strategy": "PHOTO_ONE_FRAME_VIDEO_DURATION_AWARE_WINDOWS_IN_BOUNDED_DYNAMIC_BATCHES"
+    },
+    "observation_candidates": [
+      {
+        "detail": "",
+        "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+        "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+        "json_field_path": "$.observations",
+        "observation_id": "ddca210b-9b27-51a0-9286-693d18897f00",
+        "prior_failed_attempt": {
+          "detail": "",
+          "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+          "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+          "json_field_path": "$.observations",
+          "observation_id": "ddca210b-9b27-51a0-9286-693d18897f00",
+          "reason_codes": [
+            "MISSING_OBSERVATION"
+          ],
+          "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+          "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+          "source_asset_id": "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+          "terminal_status": "FAILED",
+          "validation_rule_id": "X02V03_MISSING_OBSERVATION",
+          "validation_status": "REJECTED"
+        },
+        "reason_codes": [
+          "MISSING_OBSERVATION"
+        ],
+        "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+        "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+        "source_asset_id": "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+        "terminal_status": "FAILED",
+        "validation_rule_id": "X02V03_MISSING_OBSERVATION",
+        "validation_status": "REJECTED"
+      },
+      {
+        "detail": "",
+        "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+        "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+        "json_field_path": "$.observations",
+        "observation_id": "a70746d0-dca1-5668-925a-a28ebd14f2a4",
+        "prior_failed_attempt": {
+          "detail": "",
+          "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+          "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+          "json_field_path": "$.observations",
+          "observation_id": "a70746d0-dca1-5668-925a-a28ebd14f2a4",
+          "reason_codes": [
+            "MISSING_OBSERVATION"
+          ],
+          "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+          "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+          "source_asset_id": "asset_003793d3-3536-5885-b4e7-14cd7e74104d",
+          "terminal_status": "FAILED",
+          "validation_rule_id": "X02V03_MISSING_OBSERVATION",
+          "validation_status": "REJECTED"
+        },
+        "reason_codes": [
+          "MISSING_OBSERVATION"
+        ],
+        "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+        "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+        "source_asset_id": "asset_003793d3-3536-5885-b4e7-14cd7e74104d",
+        "terminal_status": "FAILED",
+        "validation_rule_id": "X02V03_MISSING_OBSERVATION",
+        "validation_status": "REJECTED"
+      }
+    ],
+    "observation_roles": [
+      {
+        "observation_id": "ddca210b-9b27-51a0-9286-693d18897f00",
+        "reason_code": "NO_ACCEPTED_OBSERVATION_EVIDENCE",
+        "role": "DROP",
+        "source_asset_id": "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5"
+      },
+      {
+        "observation_id": "a70746d0-dca1-5668-925a-a28ebd14f2a4",
+        "reason_code": "NO_ACCEPTED_OBSERVATION_EVIDENCE",
+        "role": "DROP",
+        "source_asset_id": "asset_003793d3-3536-5885-b4e7-14cd7e74104d"
+      }
+    ],
+    "perception_batching": {
+      "attempts": [
+        {
+          "asset_count": 2,
+          "asset_ids": [
+            "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+            "asset_003793d3-3536-5885-b4e7-14cd7e74104d"
+          ],
+          "attempt_id": "perception_attempt_001",
+          "attempt_kind": "ROOT",
+          "evidence_bytes": 27091,
+          "frame_count": 2,
+          "parent_attempt_id": null,
+          "provider_call_attempted": true,
+          "reason_code": "ITEM_LEVEL_VALIDATION_FAILURE_ISOLATED",
+          "recovery_action": "ITEM_LEVEL_RETRY",
+          "status": "VALIDATED_WITH_ITEM_FAILURES",
+          "terminal_unresolved_asset_ids": []
+        },
+        {
+          "asset_count": 1,
+          "asset_ids": [
+            "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5"
+          ],
+          "attempt_id": "perception_attempt_002",
+          "attempt_kind": "ITEM_RETRY",
+          "evidence_bytes": 13612,
+          "frame_count": 1,
+          "parent_attempt_id": "perception_attempt_001",
+          "provider_call_attempted": true,
+          "reason_code": "ITEM_LEVEL_VALIDATION_FAILURE_ISOLATED",
+          "recovery_action": "TERMINAL_ITEM_FAILURE",
+          "status": "VALIDATED_WITH_ITEM_FAILURES",
+          "terminal_unresolved_asset_ids": [
+            "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5"
+          ]
+        },
+        {
+          "asset_count": 1,
+          "asset_ids": [
+            "asset_003793d3-3536-5885-b4e7-14cd7e74104d"
+          ],
+          "attempt_id": "perception_attempt_003",
+          "attempt_kind": "ITEM_RETRY",
+          "evidence_bytes": 13479,
+          "frame_count": 1,
+          "parent_attempt_id": "perception_attempt_001",
+          "provider_call_attempted": true,
+          "reason_code": "ITEM_LEVEL_VALIDATION_FAILURE_ISOLATED",
+          "recovery_action": "TERMINAL_ITEM_FAILURE",
+          "status": "VALIDATED_WITH_ITEM_FAILURES",
+          "terminal_unresolved_asset_ids": [
+            "asset_003793d3-3536-5885-b4e7-14cd7e74104d"
+          ]
+        }
+      ],
+      "circuit_breaker_tripped": false,
+      "coverage_status": "PARTIAL_UNRESOLVED",
+      "max_assets": 3,
+      "max_evidence_bytes": 4194304,
+      "max_frames": 18,
+      "model_call_attempt_count": 4,
+      "planned_batch_count": 1,
+      "policy": "V04_1_BOUNDED_ASSETS_FRAMES_BYTES_WITH_FAILURE_ISOLATION",
+      "run_max_model_call_attempts": 96,
+      "single_asset_retry_limit": 1,
+      "unresolved_asset_ids": [
+        "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+        "asset_003793d3-3536-5885-b4e7-14cd7e74104d"
+      ]
+    },
+    "runtime_policies": {
+      "aha_pair_conflict": "DIARY_ONE_X02_AHA_PAIR_CONFLICT_V02",
+      "chapter_selection_response": "DIARY_ONE_X02_CHAPTER_SELECTION_RESPONSE_V02",
+      "content_brief": "DIARY_ONE_X02_CONTENT_BRIEF_V01",
+      "subject_granularity": "DIARY_ONE_X02_SUBJECT_GRANULARITY_V02",
+      "writer_exit": "DIARY_ONE_X02_WRITER_EXIT_V02"
+    },
+    "s10_aha_media": [],
+    "s10_chapter_media": [],
+    "scope_note": "Shows supplied evidence, model-visible structured outputs, deterministic gates, lineage, and reason codes. It does not expose or invent model chain-of-thought.",
+    "stage_statuses": [
+      {
+        "reason_codes": [
+          "APP_LIBRARY_BUNDLE_GATE_PASSED",
+          "SOURCE_ORDER_PRESERVED",
+          "ORIGINAL_MEDIA_NOT_UPLOADED"
+        ],
+        "stage": "S00_S02_INTAKE",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "ONE_TERMINAL_STATUS_PER_ASSET",
+          "PER_ASSET_FAILURE_ISOLATION",
+          "ONLY_EXPLICIT_ASSET_LOCAL_FAILURE_OR_HTTP_413_MAY_SPLIT",
+          "TIMEOUT_OR_HTTP_5XX_MAY_RETRY_ORIGINAL_BATCH_ONCE_WITHOUT_SPLIT",
+          "BOUNDED_SINGLE_ASSET_RETRY",
+          "V04_1_RUN_MODEL_CALL_CIRCUIT_BREAKER",
+          "VALID_GROUNDED_FACTS_SURVIVE_NONCRITICAL_FIELD_ERRORS",
+          "DIARY_ONE_X02_FACT_RETENTION_V01"
+        ],
+        "stage": "S04_OBSERVATION_LITE",
+        "status": "COMPLETED_WITH_UNRESOLVED_ASSETS"
+      },
+      {
+        "reason_codes": [
+          "ADJACENT_DUAL_EVIDENCE_LEDGER",
+          "JOIN_SPLIT_DEFER_DECISIONS"
+        ],
+        "stage": "S03_S05_CONTINUITY_BOUNDARY",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "EXACTLY_ONE_ROLE_PER_OBSERVATION"
+        ],
+        "stage": "S06_ROLE_ASSIGNMENT",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "MODEL_OWNED_CONTENT_GROUPING",
+          "STRUCTURE_AND_REFERENCE_CHECKS_NOT_SEMANTIC_VERIFICATION",
+          "TAGS_AND_IMPORT_ORDER_DO_NOT_OVERRIDE_MEMBERSHIP",
+          "NO_DETERMINISTIC_TAG_GROUP_FALLBACK",
+          "EVENT_AND_DISCOVERY_AHA_PATHS_SEARCHED"
+        ],
+        "stage": "S07_CANDIDATE_GENERATION",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "MODEL_GROUPS_WITH_EXISTING_VALUE_THRESHOLDS_NOT_QUALITY_VERIFIED",
+          "INVALID_CANDIDATES_EXCLUDED_BEFORE_OVERLAP",
+          "NO_OUTPUT_QUOTA",
+          "NO_GROUNDED_AHA_AFTER_SEARCH"
+        ],
+        "stage": "S08_S09_EDITORIAL_SET",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "FINAL_CHAPTER_MEDIA_THREE_TO_FIVE_NO_FILL_QUOTA",
+          "ONE_STATIC_PREVIEW_HERO",
+          "HQ_MATERIALIZATION_NOT_EXECUTED"
+        ],
+        "stage": "S10_MEDIA_EDITORIAL",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "MODEL_NATURAL_COPY_WITH_FORMAT_AND_REFERENCE_CHECKS",
+          "DETERMINISTIC_ALLOWED_TITLE_GATE",
+          "WRITER_SINGLE_PASS_NO_MODEL_REWRITE",
+          "SAME_SELECTED_MEMORY_DETERMINISTIC_GROUNDED_FALLBACK",
+          "NO_WRITER_TIME_CANDIDATE_REPLACEMENT"
+        ],
+        "stage": "S11_GROUNDED_NARRATIVE",
+        "status": "SKIPPED_NO_SELECTED_MEMORY"
+      },
+      {
+        "reason_codes": [
+          "NO_SILENT_CROSS_STAGE_REPAIR",
+          "UNSUPPORTED_COPY_OR_TAG_BLOCKED"
+        ],
+        "stage": "S12_FINAL_VALIDATION",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "OUTSIDE_STAGED_WEB_PREVIEW"
+        ],
+        "stage": "S13_HQ_EXPORT",
+        "status": "NOT_EXECUTED"
+      }
+    ],
+    "trace_type": "AUDITABLE_STAGE_DECISION_EVIDENCE",
+    "writer_items": []
+  },
+  "delivery_state": "PIPELINE_BLOCKED",
+  "evaluation_run_mode": "FRESH_FULL_RUN",
+  "experiment": "X02_STAGED_REAL_MEDIA_PREVIEW",
+  "experimental": true,
+  "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+  "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+  "leaderboard_eligible": false,
+  "moments": [
+    {
+      "activity_codes": [
+        "UNKNOWN"
+      ],
+      "asset_ids": [
+        "e379b5d7-9a34-5d93-8f54-a8d7e45d4db5"
+      ],
+      "episode_codes": [
+        "UNKNOWN"
+      ],
+      "id": "68920b11-aa43-5a8f-b7e1-8d3917fcfc63",
+      "observation_ids": [
+        "ddca210b-9b27-51a0-9286-693d18897f00"
+      ],
+      "roles": [
+        "DROP"
+      ],
+      "sequence_index": 0,
+      "setting_codes": [
+        "UNKNOWN"
+      ],
+      "source_asset_ids": [
+        "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5"
+      ],
+      "time_label": "第1项"
+    },
+    {
+      "activity_codes": [
+        "UNKNOWN"
+      ],
+      "asset_ids": [
+        "003793d3-3536-5885-b4e7-14cd7e74104d"
+      ],
+      "episode_codes": [
+        "UNKNOWN"
+      ],
+      "id": "af9e82a2-59dc-54fb-a3f9-c33cbbf67100",
+      "observation_ids": [
+        "a70746d0-dca1-5668-925a-a28ebd14f2a4"
+      ],
+      "roles": [
+        "DROP"
+      ],
+      "sequence_index": 1,
+      "setting_codes": [
+        "UNKNOWN"
+      ],
+      "source_asset_ids": [
+        "asset_003793d3-3536-5885-b4e7-14cd7e74104d"
+      ],
+      "time_label": "第2项"
+    }
+  ],
+  "observation_semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+  "observation_semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+  "observations": [
+    {
+      "activity_code": "UNKNOWN",
+      "asset_id": "e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+      "degraded_fields": [],
+      "episode_code": "UNKNOWN",
+      "event_kind": "NONE",
+      "event_salience": "NONE",
+      "evidence_frame_ids": [],
+      "facts": [],
+      "id": "ddca210b-9b27-51a0-9286-693d18897f00",
+      "limitations": [
+        "MISSING_OBSERVATION"
+      ],
+      "media_kind": "PHOTO",
+      "motifs": [],
+      "quality_score": 0.0,
+      "setting_code": "UNKNOWN",
+      "source_asset_id": "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+      "status": "FAILED",
+      "subject_codes": []
+    },
+    {
+      "activity_code": "UNKNOWN",
+      "asset_id": "003793d3-3536-5885-b4e7-14cd7e74104d",
+      "degraded_fields": [],
+      "episode_code": "UNKNOWN",
+      "event_kind": "NONE",
+      "event_salience": "NONE",
+      "evidence_frame_ids": [],
+      "facts": [],
+      "id": "a70746d0-dca1-5668-925a-a28ebd14f2a4",
+      "limitations": [
+        "MISSING_OBSERVATION"
+      ],
+      "media_kind": "PHOTO",
+      "motifs": [],
+      "quality_score": 0.0,
+      "setting_code": "UNKNOWN",
+      "source_asset_id": "asset_003793d3-3536-5885-b4e7-14cd7e74104d",
+      "status": "FAILED",
+      "subject_codes": []
+    }
+  ],
+  "output_mode": "PIPELINE_BLOCKED",
+  "production_ready": false,
+  "schema_version": "DIARY_ONE_X02_STAGED_PREVIEW_V04_1",
+  "selected_memory_outcomes": [],
+  "semantic_day_state": "UNRESOLVED_DAY",
+  "session_id": "88fe9b4e-1c3d-5070-bccd-512f78d423ad",
+  "storyline_contract_sha256": "21b3d7e404bc0209cd99d062ecc493e769d13517603bae913c19eb7474d99cca",
+  "storyline_contract_version": "DIARY_ONE_X02_STORYLINE_V03",
+  "time_reliability": {
+    "capture_time_reliable": false,
+    "interval_reliable": false,
+    "timezone_reliable": false
+  },
+  "timeline_basis": "SYNTHETIC_SEQUENCE_ONLY",
+  "timeline_date": null,
+  "trace": {
+    "asset_count": 2,
+    "cross_run_semantic_cache_used": false,
+    "estimated_cost_usd": 0.0,
+    "evaluation_run_mode": "FRESH_FULL_RUN",
+    "evidence_frame_count": 2,
+    "evidence_profile_version": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "execution_mode": "STAGED_REAL_MEDIA_PREVIEW_NOT_PRODUCTION",
+    "input_bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V04",
+    "input_tokens": 0,
+    "latency_seconds": 0.0,
+    "model": "codex-app-handoff-placeholder-only-r2",
+    "model_call_attempted_count": 4,
+    "model_call_circuit_breaker_tripped": false,
+    "model_call_completed_count": 0,
+    "model_call_failed_count": 0,
+    "model_calls": 0,
+    "model_evidence_bytes": 27091,
+    "model_frame_count": 4,
+    "originals_uploaded": 0,
+    "output_tokens": 0,
+    "pipeline_version": "X02_STAGED_REAL_MEDIA_PREVIEW_V04_1",
+    "provider": "fixture",
+    "request_id": "request-4",
+    "request_ids": [
+      "request-1",
+      "request-2",
+      "request-3",
+      "request-4"
+    ],
+    "run_id": "83cdc801-3c2f-4034-9f96-8c6c9db3c3a2",
+    "run_max_model_call_attempts": 96,
+    "s13_status": "NOT_EXECUTED_IN_WEB_PREVIEW",
+    "stage_metric_scope": "Measured staged-preview work. Tokens and cost are attributed to the exact model call that incurred them; deterministic stages report zero model usage.",
+    "stage_metrics": [
+      {
+        "duration_ms": 0.234,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S00_S02_BUNDLE_LOAD"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r2",
+        "model_calls": 0,
+        "model_frame_count": 2,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-1",
+        "stage": "S04_PERCEPTION_BATCH_001"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r2",
+        "model_calls": 0,
+        "model_frame_count": 1,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-2",
+        "stage": "S04_PERCEPTION_BATCH_002"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r2",
+        "model_calls": 0,
+        "model_frame_count": 1,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-3",
+        "stage": "S04_PERCEPTION_BATCH_003"
+      },
+      {
+        "duration_ms": 0.04,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S04_DETERMINISTIC_VALIDATION"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r2",
+        "model_calls": 0,
+        "model_frame_count": 0,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-4",
+        "stage": "S05_S07_STRUCTURE_PROPOSAL"
+      },
+      {
+        "duration_ms": 0.05,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S03_S07_DETERMINISTIC_STRUCTURE"
+      },
+      {
+        "duration_ms": 0.014,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S08_S09_SET_SELECTION"
+      },
+      {
+        "duration_ms": 0.001,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S10_MEDIA_EDITORIAL"
+      },
+      {
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S11_DETERMINISTIC_VALIDATION"
+      },
+      {
+        "duration_ms": 0.002,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S12_FINAL_VALIDATION"
+      }
+    ],
+    "total_duration_ms": 0.761,
+    "uploaded_bytes": 27091
+  },
+  "unresolved_asset_ids": [
+    "asset_e379b5d7-9a34-5d93-8f54-a8d7e45d4db5",
+    "asset_003793d3-3536-5885-b4e7-14cd7e74104d"
+  ],
+  "validation_scope": "STAGED_PREVIEW_ONLY",
+  "writer_surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02"
+}

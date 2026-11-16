@@ -1,0 +1,19 @@
+Exported 3 attachments for: APP114BE007MultipartExportTests/testExportExactAPP112PayloadUnderBE007Identity():
+File: 589070DF-3B15-4370-B6E6-95E66CB9DF4B, suggested name: "producer_meta_0_3790679C-B47C-43E8-B9E3-15C3CC4BDB5A.json"
+File: 85F39597-738F-427A-87BC-ACE272D85913, suggested name: "content_type_0_223A896B-4E6C-4538-A938-64206F99B5BA.txt"
+File: D5B1B3CC-BCE2-47E0-9352-ED0EFD239401, suggested name: "request_0_A94EDFC2-403C-4AFC-A81D-49DE13EE28A9.multipart"
+
+Generated manifest file with attachment details: /private/tmp/DiaryOneAPP114A-Handoff.yXYedS/xcresult-attachments/manifest.json
+handoff=/private/tmp/DiaryOneAPP114A-Handoff.yXYedS/handoff
+generator_commit=d73ebc7e27682a86ec66b19b04cdd83cc152396f
+generator_tree=9bd2a046ace6fdff9dbbe2ef33a801194786d9f5
+generator_parent=b979cb68efb8012b6ee8e8384d9ba97f88666da3
+client_attempt_id=427f134d-d535-46ca-8ab8-904d14712ad5
+context_sha256=88a2ef3ae741224f87080fde60068e79d999519a08fa910a34291def16f16e8e
+request_sha256=339f51f0414912ed95507151a9af70032a1a27357d7393850c928abdc01c804f
+content_type_sha256=eea1cb67f2c24a0838d5cac6d5eef0f64d1e1b365ac1387a4a971a157d2a8d7f
+meta_sha256=4f21d0f3e27260d9ce1066e0282122fc6405116cfcb329144673e353c066f049
+inventory_sha256=873e2841c11257c4924ec6a2a2e62acca1ec9c3f4fe5ac0c5f9e8a93edcf4ddb
+canonical_handoff_count=1
+full_suite_capture_artifact_selected=false
+phase_a_claim=APP114-A_HANDOFF_CAPTURE_PASS_BACKEND_202_NOT_PROVEN_APP114_INCOMPLETE

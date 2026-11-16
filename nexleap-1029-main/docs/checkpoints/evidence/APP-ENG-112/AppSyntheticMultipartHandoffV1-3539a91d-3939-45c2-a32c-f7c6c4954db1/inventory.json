@@ -1,0 +1,22 @@
+{
+  "artifact_kind": "AppSyntheticMultipartHandoffInventoryV1",
+  "complete": true,
+  "files": [
+    {
+      "bytes": 79,
+      "path": "content_type.txt",
+      "sha256": "21cc315599ae73b0c1d79200fe55bfa9fe64643a73c499657f04131238e242b8"
+    },
+    {
+      "bytes": 2886,
+      "path": "meta.json",
+      "sha256": "c56d3e67783d77e8dcb18b7028651821d08d60aba7889db7081b224a40597f75"
+    },
+    {
+      "bytes": 31456,
+      "path": "request.multipart",
+      "sha256": "1c5a64f371c560651f1ca64cc02120d47a55efed25465d5c0c07ea3fdf58b47b"
+    }
+  ],
+  "self_excluding": true
+}

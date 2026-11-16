@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'self'; img-src 'self' file: data: blob:; media-src 'self' file: blob:; style-src 'self' file: 'unsafe-inline'; script-src 'self' file:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Nexleap · Interactive demo 1029</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="ui033.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="ui035.css">
+  <link rel="stylesheet" href="ui036.css">
+  <link rel="stylesheet" href="ui037.css">
+  <link rel="stylesheet" href="ui038.css">
+  <link rel="stylesheet" href="ui039.css">
+  <link rel="stylesheet" href="ui051.css">
+  <script src="assets/catalog.js" defer></script>
+  <script src="assets/brand/export-assets.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="i18n051.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="icon-proposals.js" defer></script>
+  <script src="demo.js" defer></script>
+<link rel="stylesheet" href="device052.css"><link rel="stylesheet" href="lifestyle052.css"><link rel="stylesheet" href="polish052.css"><link rel="stylesheet" href="device053.css"><link rel="stylesheet" href="catalog.css"></head>
+<body>
+  <aside class="demo-guide" data-no-translate>
+    <p class="eyebrow">NEXLEAP · INTERACTIVE / 1029</p>
+    <h1>把生活，<br>重新看一遍。</h1>
+    <p>点击右侧手机，体验完整页面与动效。<br>基于 Nexleap-1029；与原生 App 共用素材清单。</p>
+    <div class="lab-row"><label>语言<select id="language-lab"><option value="en">English</option><option value="zh-CN">简体中文</option></select></label><label>外观<select id="theme-lab"><option value="light">浅色</option><option value="dark">深色</option></select></label><label>屏幕宽度<select id="width-lab"><option value="393">393 · 标准</option><option value="375">375 · 小屏</option><option value="430">430 · 大屏</option></select></label><label>保存 / 设备确认<select id="outcome-lab"><option value="success">成功</option><option value="failure">失败</option></select></label></div>
+    <div class="lab-divider"><p class="lab-caption">流程入口</p><div class="lab-links"><button type="button" data-action="first-use">首次使用 / 登录</button><button type="button" data-action="replay-launch">重播开屏 · 2.5s</button><button type="button" data-lab-route="preferences">标签偏好</button><button type="button" data-lab-route="plans">云空间方案</button></div></div>
+    <div class="scenario-controls"><label for="device-scenario">设备状态 · 仅演示</label><select id="device-scenario"><option value="disconnected">未连接</option><option value="connecting">连接中</option><option value="connected">已连接</option><option value="syncing">正在同步</option><option value="failed">同步中断</option><option value="low-battery">低电量</option><option value="charging">充电中</option><option value="storage-full">存储已满</option></select></div>
+    <div class="lab-links"><button type="button" id="dial-prev" disabled>圆盘向下 20°</button><button type="button" id="dial-next" disabled>圆盘向上 20°</button><button type="button" data-action="firmware-preview-053">固件升级弹窗 · 演示</button></div>
+    <div class="import-lab"><label for="import-scenario">导入状态 · 仅演示</label><select id="import-scenario"><option value="idle">没有导入任务</option><option value="importing">正在导入</option><option value="complete">导入完成</option><option value="waiting">等待处理接口</option><option value="failed">导入失败</option><option value="cancelled">已取消</option></select></div>
+    <p class="lab-caption">这些控制不属于正式 App。付款、硬件与算法只演示状态；没有上传。日期、地点和文字是演示编排，不代表真实记录。</p>
+    <div class="lab-route"><span>当前页面</span><code id="lab-route">Life</code></div>
+    <button type="button" class="lab-wide" id="reset-051">重置这份 Demo</button><p id="storage-note" class="fine" role="status"></p>
+    <a class="review-link" href="handoff.html">本版范围、动效与验证记录 →</a>
+  </aside>
+  <div class="device-shell">
+    <div id="phone" class="phone" aria-label="Nexleap interactive demo">
+      <div id="screen" class="screen" tabindex="-1"></div>
+      <nav id="tabbar" class="tabbar" aria-label="Main navigation"></nav>
+      <div class="home-indicator" aria-hidden="true"></div>
+      <div id="modal-root"></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+    <p class="mobile-demo-note">Design preview · local fixtures · no uploads</p>
+    <details class="mobile-lab"><summary>Demo controls</summary><div id="mobile-controls"></div></details>
+  </div>
+</body>
+</html>

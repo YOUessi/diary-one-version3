@@ -1,0 +1,23 @@
+{
+  "cloud_archive_sha256": "66032751d79cd292970440cc8852a9178b63621870cb09ba83c0b7baf4e6ed19",
+  "cloud_commit": "56d941fdc9fe58bf9973ff811c87fa6743e27ef7",
+  "files": [
+    {
+      "bytes": 602,
+      "name": "Cloud005_identity.json",
+      "sha256": "2feef85f5fb3513c6cb8b0b4f77a6f2d75ca6b8e632e0daf2afed58ba0103379"
+    },
+    {
+      "bytes": 601,
+      "name": "Cloud005_service_info.json",
+      "sha256": "9a77cd57890676101a4cd007e81e8fe556d95c40bc8a989c54797c041c03e147"
+    },
+    {
+      "bytes": 602,
+      "name": "Cloud005_service_info_occupied.json",
+      "sha256": "f3ee9e06df7803ef4d558edfad72b45b9c9c607abe2dcf97f41be6fc158db1ca"
+    }
+  ],
+  "kind": "APP_CLOUD_005_ORIGINAL_SERVICE_INFO_AND_EXECUTION_IDENTITY",
+  "scope": "OFFLINE_CONTRACT_ONLY_NOT_LIVE_HTTP_OR_RESULT_ACCEPTANCE"
+}

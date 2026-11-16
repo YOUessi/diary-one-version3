@@ -1,0 +1,64 @@
+{
+  "recordedAtUTC": "2026-10-29T16:11:17.072842+00:00",
+  "build": "1029.2",
+  "unitTestCount": 21,
+  "uiTestCount": 5,
+  "tests": [
+    {
+      "bundle": "artifacts/qa-1029-2/FinalUnit.xcresult",
+      "log": "artifacts/qa-1029-2/final-unit.log",
+      "logSHA256": "e55fe4d04b7b0ff61ebc9bf344f2fa2fc1c0ab9bcec5d0fdee54ffc8019c32d7",
+      "tests": 21,
+      "failures": 0
+    },
+    {
+      "bundle": "artifacts/qa-1029-2/FinalPlayback.xcresult",
+      "log": "artifacts/qa-1029-2/final-playback.log",
+      "logSHA256": "4bad6df9c3961581d6f1d0f303620b90b32c8256c61b7b03fc741cfd56d6a74c",
+      "tests": 3,
+      "failures": 0
+    },
+    {
+      "bundle": "artifacts/qa-1029-2/SmallScreenR4.xcresult",
+      "log": "artifacts/qa-1029-2/small-screen-r4.log",
+      "logSHA256": "417d068b143a4001af47431ffc6645fcb0cf3c4c1310d75c0e2ede967083a9dd",
+      "tests": 2,
+      "failures": 0
+    }
+  ],
+  "visualReview": "Actual playback, source proportions, no black side bands in captured final screenshots; toolbar visible; location labels shown. Targeted simulator verification only.",
+  "simulators": [
+    "iPhone 16 Pro / iOS 18.3.1",
+    "iPhone SE 3rd generation / iOS 18.3.1"
+  ],
+  "screenshots": [
+    {
+      "path": "docs/evidence-1029/media-fix-1029-2/recap-iphone16pro.png",
+      "sha256": "0d8e0b99500b236e8e3d47c4c338a6975acf33ced007030886b08808c54c2e89"
+    },
+    {
+      "path": "docs/evidence-1029/media-fix-1029-2/captured-iphone16pro.png",
+      "sha256": "17785138c6672594a2328278050d9bef8f5b44b11354b1a79f3f8367709aab79"
+    },
+    {
+      "path": "docs/evidence-1029/media-fix-1029-2/chapter-inline-iphone16pro.png",
+      "sha256": "760ae9298dd2aea6eb5ea01c4e05b71a97f7b73634db567545a909388ea4d252"
+    },
+    {
+      "path": "docs/evidence-1029/media-fix-1029-2/life-location-iphone16pro.png",
+      "sha256": "760a01361625c2e28402b5769661a095f50ca4b16fa702c0e02e1a106905b378"
+    },
+    {
+      "path": "docs/evidence-1029/media-fix-1029-2/recap-iphonese.png",
+      "sha256": "43d3b9b0f39a6d2b5f6f9c68efe67bd69e5ae2b065dc78c5d535f26360908d82"
+    },
+    {
+      "path": "docs/evidence-1029/media-fix-1029-2/captured-iphonese.png",
+      "sha256": "395e7a4fc08b45f8b517c2eb041633a0ce9e7ce1158ce0ae7ed3691fab5d347c"
+    }
+  ],
+  "initialFailuresRetained": "artifacts/qa-1029-2; playback activation race and small-screen close-hit failure fixed and reverified",
+  "newMediaStatus": "Sea fishing, gardening, skateboarding, football not acquired or integrated; four-day fixture support tested with synthetic data only",
+  "figmaModified": false,
+  "realBackendIntegration": false
+}

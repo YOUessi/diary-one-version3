@@ -1,0 +1,116 @@
+{
+  "artifact_kind": "DIARY_ONE_SERVICE_INFO_V02_SHARED_CASES",
+  "valid": {
+    "path": "service_info.valid.json",
+    "expected": "ACCEPT_FIXED_IDENTITY"
+  },
+  "invalid": [
+    {
+      "case_id": "missing_limit",
+      "path": "invalid/missing_limit.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "extra_limit",
+      "path": "invalid/extra_limit.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "old_four_limits",
+      "path": "invalid/old_four_limits.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "old_seven_limits",
+      "path": "invalid/old_seven_limits.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "old_contract",
+      "path": "invalid/old_contract.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "zero",
+      "path": "invalid/zero.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "negative",
+      "path": "invalid/negative.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "string_integer",
+      "path": "invalid/string_integer.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "boolean_integer",
+      "path": "invalid/boolean_integer.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "oversize_integer",
+      "path": "invalid/oversize_integer.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "manifest_above_input",
+      "path": "invalid/manifest_above_input.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "input_above_request",
+      "path": "invalid/input_above_request.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "context_above_request",
+      "path": "invalid/context_above_request.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "queued_above_active",
+      "path": "invalid/queued_above_active.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "duplicate_profile",
+      "path": "invalid/duplicate_profile.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "empty_profiles",
+      "path": "invalid/empty_profiles.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "invalid_hash",
+      "path": "invalid/invalid_hash.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "extra_top_field",
+      "path": "invalid/extra_top_field.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "decimal_integer",
+      "path": "invalid/decimal_integer.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "exponent_integer",
+      "path": "invalid/exponent_integer.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    },
+    {
+      "case_id": "duplicate_json_key",
+      "path": "invalid/duplicate_json_key.json",
+      "expected": "REJECT_BEFORE_MULTIPART"
+    }
+  ],
+  "notes": "All negative cases are raw bytes, not JSON objects to re-encode; raw numeric spellings and duplicate keys must survive."
+}
+

@@ -1,0 +1,200 @@
+[
+  {
+    "target": "10067:728",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/sea-fishing/hero-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "9adeed6cfd0db9f2c768a82e3fea7be8857510f8",
+      "sizeBytes": 137521,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:728"
+    }
+  },
+  {
+    "target": "10067:754",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/sea-fishing/live-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "321ede29a5cdb637b9b492dee21c0b66a517ecb6",
+      "sizeBytes": 47384,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:754"
+    }
+  },
+  {
+    "target": "10067:763",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/sea-fishing/photo-01-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "d5ce687db683e3a57d24a79cd45373724be12875",
+      "sizeBytes": 154040,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:763"
+    }
+  },
+  {
+    "target": "10067:772",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/sea-fishing/live-02-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "bcb4e070f92e242aad92a7329c0a2529f78135ba",
+      "sizeBytes": 106631,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:772"
+    }
+  },
+  {
+    "target": "10067:781",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/sea-fishing/photo-02-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "0ca76a015096dadd9d1ec8c35f4db80b8d2b4f23",
+      "sizeBytes": 44441,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:781"
+    }
+  },
+  {
+    "target": "10067:790",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/sea-fishing/video-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "ab7303415fe9a83a1aa77e707c7ad44314f9a24a",
+      "sizeBytes": 57552,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:790"
+    }
+  },
+  {
+    "target": "10067:894",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/gardening/hero-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "f84359796f630739f18190c23ce87b76f306e343",
+      "sizeBytes": 268398,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:894"
+    }
+  },
+  {
+    "target": "10067:920",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/gardening/live-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "859b54646b259d934b7070be6e65c1a6a8862e78",
+      "sizeBytes": 348075,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:920"
+    }
+  },
+  {
+    "target": "10067:929",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/gardening/photo-01-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "b72829fa54c95bcb02ca8ed69200faa24acfc777",
+      "sizeBytes": 306757,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:929"
+    }
+  },
+  {
+    "target": "10067:938",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/gardening/live-02-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "11b7a6d9f3ff4ef4198ba2310fc4d7e02d17be52",
+      "sizeBytes": 361476,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:938"
+    }
+  },
+  {
+    "target": "10067:947",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/gardening/photo-02-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "bb8442e79985f074b3015ce27fc2cf1024976c12",
+      "sizeBytes": 245333,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:947"
+    }
+  },
+  {
+    "target": "10067:956",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/gardening/video-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "74882377e65ccab35ceeb4a30bbe13aa7bd73ff5",
+      "sizeBytes": 240878,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:956"
+    }
+  },
+  {
+    "target": "10067:1060",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/hero-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "aaa2fbccf1e29e7c5244ddf9a35846b85931b40a",
+      "sizeBytes": 35152,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1060"
+    }
+  },
+  {
+    "target": "10067:1086",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/live-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "9d47be30a53c33bb5a885bcc1a1b8a103eaa9a18",
+      "sizeBytes": 38813,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1086"
+    }
+  },
+  {
+    "target": "10067:1095",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/photo-01-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "e9ed3523b217e346e4ef9f6890a4788cc7492a11",
+      "sizeBytes": 39596,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1095"
+    }
+  },
+  {
+    "target": "10067:1104",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/live-02-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "f4840b9d426ed69f72116d413d99bf06ac881fa3",
+      "sizeBytes": 20201,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1104"
+    }
+  },
+  {
+    "target": "10067:1113",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/photo-02-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "e13539f8e9da03a6658cafe67785574a190eee3a",
+      "sizeBytes": 43519,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1113"
+    }
+  },
+  {
+    "target": "10067:1122",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/paper-craft/video-01-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "be655ef1ec3ef9d7fc5619500a0f1a656f031df5",
+      "sizeBytes": 31557,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10067:1122"
+    }
+  }
+]

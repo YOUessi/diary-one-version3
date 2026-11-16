@@ -1,0 +1,24 @@
+[
+  {
+    "target": "10034:239",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/live-02-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "8a5618a3db07ef1a733de4f44de3749fc648deee",
+      "sizeBytes": 337091,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10034:239"
+    }
+  },
+  {
+    "target": "10039:360",
+    "file": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/live-02-poster-figma.jpg",
+    "result": {
+      "success": true,
+      "imageHash": "355a787873fbc284b87a63656e67ff6d2c869fbe",
+      "sizeBytes": 257455,
+      "contentType": "image/jpeg",
+      "placedOnNodeId": "10039:360"
+    }
+  }
+]

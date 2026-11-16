@@ -1,0 +1,191 @@
+{
+  "assets": [
+    {
+      "asset_id": "asset_8d7ca83d-6bd6-5672-a8af-164722eb15b3",
+      "evidence_sampling_profile": "PHOTO_SINGLE_FRAME",
+      "evidence_window_count": 1,
+      "frames": [
+        {
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_8d7ca83d-6bd6-5672-a8af-164722eb15b3_00",
+          "height": 1024,
+          "relative_path": "evidence/8d7ca83d-6bd6-5672-a8af-164722eb15b3.jpg",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "sha256": "366f7a2bde0e641737f8b5cbbe443bae3fc213978cedb62143a451161b4e50c2",
+          "source_timestamp_ms": null,
+          "spatial_transform": "ASPECT_FIT_LETTERBOX",
+          "width": 768,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "logical_asset_duration_ms": 9000,
+      "materialized_video": false,
+      "media_kind": "PHOTO",
+      "media_source": "PHONE_LIBRARY_DAY_TEST",
+      "original_bytes": 10000,
+      "original_duration_ms": null,
+      "original_file_extension": "jpg",
+      "original_height": 1080,
+      "original_included": false,
+      "original_sha256": "692358c2375062e624b32d6b8d4da271d13a31eb9bc5894b680412ce12417fbe",
+      "original_width": 1920,
+      "sequence_index": 0
+    },
+    {
+      "asset_id": "asset_1dc11670-5a3c-52e6-b617-87ac685458bf",
+      "evidence_sampling_profile": "PHOTO_SINGLE_FRAME",
+      "evidence_window_count": 1,
+      "frames": [
+        {
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_1dc11670-5a3c-52e6-b617-87ac685458bf_00",
+          "height": 1024,
+          "relative_path": "evidence/1dc11670-5a3c-52e6-b617-87ac685458bf.jpg",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "sha256": "032302f654fda288d151b7b0a63584f08ffe0f72b8b4eb159d42a021d5fa600e",
+          "source_timestamp_ms": null,
+          "spatial_transform": "ASPECT_FIT_LETTERBOX",
+          "width": 768,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "logical_asset_duration_ms": 9000,
+      "materialized_video": false,
+      "media_kind": "PHOTO",
+      "media_source": "PHONE_LIBRARY_DAY_TEST",
+      "original_bytes": 10000,
+      "original_duration_ms": null,
+      "original_file_extension": "jpg",
+      "original_height": 1080,
+      "original_included": false,
+      "original_sha256": "733b50b90adb51176a86e4074dee0bbd50e8bc7f056720f2171b0bf4344209b7",
+      "original_width": 1920,
+      "sequence_index": 1
+    },
+    {
+      "asset_id": "asset_8207eedd-7ab5-5e69-9735-1aca94dac011",
+      "evidence_sampling_profile": "PHOTO_SINGLE_FRAME",
+      "evidence_window_count": 1,
+      "frames": [
+        {
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_8207eedd-7ab5-5e69-9735-1aca94dac011_00",
+          "height": 1024,
+          "relative_path": "evidence/8207eedd-7ab5-5e69-9735-1aca94dac011.jpg",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "sha256": "ccec1e176fb62d31692b140ab941a53bd9ac99e2a8a95eb44beccc28bdff0e7f",
+          "source_timestamp_ms": null,
+          "spatial_transform": "ASPECT_FIT_LETTERBOX",
+          "width": 768,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "logical_asset_duration_ms": 9000,
+      "materialized_video": false,
+      "media_kind": "PHOTO",
+      "media_source": "PHONE_LIBRARY_DAY_TEST",
+      "original_bytes": 10000,
+      "original_duration_ms": null,
+      "original_file_extension": "jpg",
+      "original_height": 1080,
+      "original_included": false,
+      "original_sha256": "53dfdce74a85961c94df9c28c9ad42be185c8fc9812bf87a33bd9bf7fd338f6e",
+      "original_width": 1920,
+      "sequence_index": 2
+    },
+    {
+      "asset_id": "asset_dfdead31-e329-5462-90ae-7b7b6f2728b3",
+      "evidence_sampling_profile": "PHOTO_SINGLE_FRAME",
+      "evidence_window_count": 1,
+      "frames": [
+        {
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_dfdead31-e329-5462-90ae-7b7b6f2728b3_00",
+          "height": 1024,
+          "relative_path": "evidence/dfdead31-e329-5462-90ae-7b7b6f2728b3.jpg",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "sha256": "dda32fbd7bc15560bf2c77ec40950140818d20fdcc0bbd857e077c6dd0c5c030",
+          "source_timestamp_ms": null,
+          "spatial_transform": "ASPECT_FIT_LETTERBOX",
+          "width": 768,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "logical_asset_duration_ms": 9000,
+      "materialized_video": false,
+      "media_kind": "PHOTO",
+      "media_source": "PHONE_LIBRARY_DAY_TEST",
+      "original_bytes": 10000,
+      "original_duration_ms": null,
+      "original_file_extension": "jpg",
+      "original_height": 1080,
+      "original_included": false,
+      "original_sha256": "2f1d39fd7d9feca88f9de6b1858866f6d0b81186296dc85ccee0e7c4c0bf0d63",
+      "original_width": 1920,
+      "sequence_index": 3
+    },
+    {
+      "asset_id": "asset_1a21a775-f95e-5700-aed6-9a9c3e988124",
+      "evidence_sampling_profile": "PHOTO_SINGLE_FRAME",
+      "evidence_window_count": 1,
+      "frames": [
+        {
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_1a21a775-f95e-5700-aed6-9a9c3e988124_00",
+          "height": 1024,
+          "relative_path": "evidence/1a21a775-f95e-5700-aed6-9a9c3e988124.jpg",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "sha256": "213cd1541664e356eb4227dbb88b4b9142f348cbd79bd0a1fb5a34b602201bfe",
+          "source_timestamp_ms": null,
+          "spatial_transform": "ASPECT_FIT_LETTERBOX",
+          "width": 768,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "logical_asset_duration_ms": 9000,
+      "materialized_video": false,
+      "media_kind": "PHOTO",
+      "media_source": "PHONE_LIBRARY_DAY_TEST",
+      "original_bytes": 10000,
+      "original_duration_ms": null,
+      "original_file_extension": "jpg",
+      "original_height": 1080,
+      "original_included": false,
+      "original_sha256": "9cb58620e70c2c60d57f80da4fb9752009b3ac150fde6b10238c71a90afad181",
+      "original_width": 1920,
+      "sequence_index": 4
+    }
+  ],
+  "bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V04",
+  "device": {
+    "device_id": "SYNTHETIC_HANDOFF_NO_USER_DEVICE",
+    "firmware_version": "NOT_APPLICABLE",
+    "hardware_revision": "PHONE_LIBRARY_TEST",
+    "sdk_version": "CONTRACT_FIXTURE_ONLY"
+  },
+  "normalization": {
+    "aspect_ratio": "3:4",
+    "canonical_frame_offsets_ms": [
+      1500,
+      4500,
+      7500
+    ],
+    "evidence_profile_version": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "height": 1024,
+    "orientation": "PORTRAIT",
+    "spatial_transform": "ASPECT_FIT_LETTERBOX",
+    "temporal_transform": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "width": 768
+  },
+  "research_only": true,
+  "session": {
+    "exported_at": "2026-09-04T00:00:00Z",
+    "session_id": "96df58c5-b6d5-5368-bb3b-63a5507d3d4f",
+    "timezone": "TEST_DAY_NO_TIMEZONE"
+  }
+}

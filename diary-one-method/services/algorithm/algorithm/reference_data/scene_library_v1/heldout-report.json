@@ -1,0 +1,1332 @@
+{
+  "space": {
+    "model_sha256": "7ea0ab32ddbbd1c51b6158f12ccb669968de37125dd7455f04b6e1988cb9a141",
+    "preprocessing": "MOBILECLIP_PIL_RGB_SHORT269_CENTER256_V1",
+    "dimension": 512
+  },
+  "entities": 26,
+  "reference_vectors": 110,
+  "distinct_reference_images": 55,
+  "heldout_images": 23,
+  "heldout_views": 46,
+  "top1_correct_views": 38,
+  "candidate_gate_pass_views": 12,
+  "negative_control_views": 20,
+  "negative_controls_rejected": 20,
+  "disclaimer": "Small same-dataset pilot, not a production accuracy or unknown-rejection benchmark",
+  "results": [
+    {
+      "entity_id": "sydney-opera-house",
+      "reference_id": "gldv2-index-116cca2389061a1b",
+      "entity_type": "LANDMARK",
+      "view": "RAW",
+      "image_sha256": "40b6cf01cfdfa8375a6f15dafd445639e64e6bc1f388d3bffd1be5098ae31e03",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "sydney-opera-house",
+          "score": 0.9090499557569611
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.4789512938015996
+        },
+        {
+          "entity_id": "tower-bridge",
+          "score": 0.4528218925600623
+        }
+      ],
+      "margin": 0.4300986619553615,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "sydney-opera-house",
+      "reference_id": "gldv2-index-116cca2389061a1b",
+      "entity_type": "LANDMARK",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "40b6cf01cfdfa8375a6f15dafd445639e64e6bc1f388d3bffd1be5098ae31e03",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "sydney-opera-house",
+          "score": 0.9323635814051059
+        },
+        {
+          "entity_id": "tower-bridge",
+          "score": 0.4969113491018665
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.49592854986175794
+        }
+      ],
+      "margin": 0.4354522323032394,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "tower-bridge",
+      "reference_id": "gldv2-index-3a6a60172f140700",
+      "entity_type": "LANDMARK",
+      "view": "RAW",
+      "image_sha256": "9c599770d10a4ccc5647e06fe38dc8a00c4fa446856eb43ef202ca8ab1f6d615",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "tower-bridge",
+          "score": 0.7466937155334525
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.53363848394544
+        },
+        {
+          "entity_id": "sydney-opera-house",
+          "score": 0.5070753148607139
+        }
+      ],
+      "margin": 0.21305523158801254,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "tower-bridge",
+      "reference_id": "gldv2-index-3a6a60172f140700",
+      "entity_type": "LANDMARK",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "9c599770d10a4ccc5647e06fe38dc8a00c4fa446856eb43ef202ca8ab1f6d615",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "tower-bridge",
+          "score": 0.749618860823489
+        },
+        {
+          "entity_id": "sydney-opera-house",
+          "score": 0.5607825993798061
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.5561454024130686
+        }
+      ],
+      "margin": 0.18883626144368293,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "eiffel-tower",
+      "reference_id": "gldv2-index-28bfa65bfe072d33",
+      "entity_type": "LANDMARK",
+      "view": "RAW",
+      "image_sha256": "9872949a5dfebdd6740864e10a4a89dad7637fb924da69d9745b84b66f49583f",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.47408870042621487
+        },
+        {
+          "entity_id": "tower-bridge",
+          "score": 0.4683294584486463
+        },
+        {
+          "entity_id": "colosseum",
+          "score": 0.3857105989693162
+        }
+      ],
+      "margin": 0.005759241977568552,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "eiffel-tower",
+      "reference_id": "gldv2-index-28bfa65bfe072d33",
+      "entity_type": "LANDMARK",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "9872949a5dfebdd6740864e10a4a89dad7637fb924da69d9745b84b66f49583f",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.5327524763995803
+        },
+        {
+          "entity_id": "tower-bridge",
+          "score": 0.44702363201607503
+        },
+        {
+          "entity_id": "colosseum",
+          "score": 0.42650009560700297
+        }
+      ],
+      "margin": 0.08572884438350531,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "great-wall",
+      "reference_id": "commons-great-wall-6909926",
+      "entity_type": "LANDMARK",
+      "view": "RAW",
+      "image_sha256": "f97f492bb9f46e6c189cf2bf4d4ce91b739ec27b8259b6dbb8647dd7ef0fd3ec",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "great-wall",
+          "score": 0.8572349853763075
+        },
+        {
+          "entity_id": "colosseum",
+          "score": 0.4235367981535182
+        },
+        {
+          "entity_id": "taj-mahal",
+          "score": 0.40462849390884736
+        }
+      ],
+      "margin": 0.4336981872227893,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "great-wall",
+      "reference_id": "commons-great-wall-6909926",
+      "entity_type": "LANDMARK",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "f97f492bb9f46e6c189cf2bf4d4ce91b739ec27b8259b6dbb8647dd7ef0fd3ec",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "great-wall",
+          "score": 0.8530677981892684
+        },
+        {
+          "entity_id": "taj-mahal",
+          "score": 0.4053737508831417
+        },
+        {
+          "entity_id": "colosseum",
+          "score": 0.4034409822620423
+        }
+      ],
+      "margin": 0.44769404730612666,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "taj-mahal",
+      "reference_id": "commons-taj-mahal-88587906",
+      "entity_type": "LANDMARK",
+      "view": "RAW",
+      "image_sha256": "fb25e48551ca89c48d45573df7a80dac294208676ccac6968de4b1194b6eb810",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "taj-mahal",
+          "score": 0.8001212102823714
+        },
+        {
+          "entity_id": "colosseum",
+          "score": 0.5115895911007863
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.47262382299419886
+        }
+      ],
+      "margin": 0.2885316191815851,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "taj-mahal",
+      "reference_id": "commons-taj-mahal-88587906",
+      "entity_type": "LANDMARK",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "fb25e48551ca89c48d45573df7a80dac294208676ccac6968de4b1194b6eb810",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "taj-mahal",
+          "score": 0.7843314788158546
+        },
+        {
+          "entity_id": "colosseum",
+          "score": 0.574220609160355
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.5111633889421987
+        }
+      ],
+      "margin": 0.21011086965549963,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "colosseum",
+      "reference_id": "commons-colosseum-76483199",
+      "entity_type": "LANDMARK",
+      "view": "RAW",
+      "image_sha256": "b69ba15155932d9426dd0012f5ff8bb721064235fcffc7605db990b64854b1a2",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "colosseum",
+          "score": 0.5220539618227371
+        },
+        {
+          "entity_id": "great-wall",
+          "score": 0.4239589490350901
+        },
+        {
+          "entity_id": "sydney-opera-house",
+          "score": 0.4209112567601801
+        }
+      ],
+      "margin": 0.09809501278764698,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "colosseum",
+      "reference_id": "commons-colosseum-76483199",
+      "entity_type": "LANDMARK",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "b69ba15155932d9426dd0012f5ff8bb721064235fcffc7605db990b64854b1a2",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "colosseum",
+          "score": 0.486159608460751
+        },
+        {
+          "entity_id": "great-wall",
+          "score": 0.4235267128274248
+        },
+        {
+          "entity_id": "sydney-opera-house",
+          "score": 0.42073840633373416
+        }
+      ],
+      "margin": 0.06263289563332619,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "statue-of-liberty",
+      "reference_id": "commons-statue-of-liberty-4800579",
+      "entity_type": "LANDMARK",
+      "view": "RAW",
+      "image_sha256": "0639ec15e6ecd63a489765e3a8065e2be8ee2d9ffaf5c9fa8e010dd410ff1018",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "statue-of-liberty",
+          "score": 0.9133653501205844
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.44946586318106785
+        },
+        {
+          "entity_id": "tower-bridge",
+          "score": 0.38585978191106535
+        }
+      ],
+      "margin": 0.46389948693951655,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "statue-of-liberty",
+      "reference_id": "commons-statue-of-liberty-4800579",
+      "entity_type": "LANDMARK",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "0639ec15e6ecd63a489765e3a8065e2be8ee2d9ffaf5c9fa8e010dd410ff1018",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "statue-of-liberty",
+          "score": 0.9102657860446388
+        },
+        {
+          "entity_id": "eiffel-tower",
+          "score": 0.4740272760876844
+        },
+        {
+          "entity_id": "sydney-opera-house",
+          "score": 0.4259032619957136
+        }
+      ],
+      "margin": 0.4362385099569544,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "living-room",
+      "reference_id": "commons-living-room-92852200",
+      "entity_type": "HOME_SCENE",
+      "view": "RAW",
+      "image_sha256": "efecf59cbc0c4e3c72a07aaa21b83abd8a19f95c4e06e2003e2b948cfc69c836",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "dining-room",
+          "score": 0.546947147964461
+        },
+        {
+          "entity_id": "living-room",
+          "score": 0.5153668196590163
+        },
+        {
+          "entity_id": "kitchen",
+          "score": 0.4965867883252266
+        }
+      ],
+      "margin": 0.03158032830544466,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "living-room",
+      "reference_id": "commons-living-room-92852200",
+      "entity_type": "HOME_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "efecf59cbc0c4e3c72a07aaa21b83abd8a19f95c4e06e2003e2b948cfc69c836",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "dining-room",
+          "score": 0.5357300732432474
+        },
+        {
+          "entity_id": "living-room",
+          "score": 0.5173328752465296
+        },
+        {
+          "entity_id": "kitchen",
+          "score": 0.4876408741182087
+        }
+      ],
+      "margin": 0.018397197996717796,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "bedroom",
+      "reference_id": "commons-bedroom-25741441",
+      "entity_type": "HOME_SCENE",
+      "view": "RAW",
+      "image_sha256": "e97e22bcd88a87407119115241cfe4feda06578d6b0d3f6919580517224e721e",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "dining-room",
+          "score": 0.6241114147693492
+        },
+        {
+          "entity_id": "bedroom",
+          "score": 0.5498554366814863
+        },
+        {
+          "entity_id": "living-room",
+          "score": 0.3841578984375663
+        }
+      ],
+      "margin": 0.07425597808786288,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "bedroom",
+      "reference_id": "commons-bedroom-25741441",
+      "entity_type": "HOME_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "e97e22bcd88a87407119115241cfe4feda06578d6b0d3f6919580517224e721e",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "dining-room",
+          "score": 0.6550767424340833
+        },
+        {
+          "entity_id": "bedroom",
+          "score": 0.5432309104550044
+        },
+        {
+          "entity_id": "living-room",
+          "score": 0.42117862800310313
+        }
+      ],
+      "margin": 0.11184583197907894,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "cooking",
+      "reference_id": "commons-cooking-86400156",
+      "entity_type": "HOME_SCENE",
+      "view": "RAW",
+      "image_sha256": "03e3bc56e38b87ee2b2b5e16d87d8bc7c4491123e4947678df9e4817b9e8efb2",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "cooking",
+          "score": 0.4635617860965549
+        },
+        {
+          "entity_id": "kitchen",
+          "score": 0.3470008878761579
+        },
+        {
+          "entity_id": "dining-room",
+          "score": 0.270334235309187
+        }
+      ],
+      "margin": 0.116560898220397,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "cooking",
+      "reference_id": "commons-cooking-86400156",
+      "entity_type": "HOME_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "03e3bc56e38b87ee2b2b5e16d87d8bc7c4491123e4947678df9e4817b9e8efb2",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "cooking",
+          "score": 0.5499049259069466
+        },
+        {
+          "entity_id": "kitchen",
+          "score": 0.35380475159176394
+        },
+        {
+          "entity_id": "dining-room",
+          "score": 0.3193330153496502
+        }
+      ],
+      "margin": 0.19610017431518267,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "kitchen",
+      "reference_id": "commons-kitchen-6988271",
+      "entity_type": "HOME_SCENE",
+      "view": "RAW",
+      "image_sha256": "a5f4faa880414ffcf65290aaf775fdd0a78cc91fde9921d71a6fdee9702b3297",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "living-room",
+          "score": 0.46543600612447633
+        },
+        {
+          "entity_id": "bedroom",
+          "score": 0.33942845296173285
+        },
+        {
+          "entity_id": "cooking",
+          "score": 0.30546563999959814
+        }
+      ],
+      "margin": 0.12600755316274348,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "kitchen",
+      "reference_id": "commons-kitchen-6988271",
+      "entity_type": "HOME_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "a5f4faa880414ffcf65290aaf775fdd0a78cc91fde9921d71a6fdee9702b3297",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "living-room",
+          "score": 0.4934843750939421
+        },
+        {
+          "entity_id": "bedroom",
+          "score": 0.36814245274047097
+        },
+        {
+          "entity_id": "cooking",
+          "score": 0.3270493980647846
+        }
+      ],
+      "margin": 0.12534192235347114,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "dining-room",
+      "reference_id": "commons-dining-room-135023429",
+      "entity_type": "HOME_SCENE",
+      "view": "RAW",
+      "image_sha256": "301fea33739390fd68004a465dd142031f89959fac6b625cac12deda4a5c1521",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "dining-room",
+          "score": 0.8388084124601043
+        },
+        {
+          "entity_id": "kitchen",
+          "score": 0.41115862715709095
+        },
+        {
+          "entity_id": "bedroom",
+          "score": 0.3440857438575934
+        }
+      ],
+      "margin": 0.42764978530301334,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "dining-room",
+      "reference_id": "commons-dining-room-135023429",
+      "entity_type": "HOME_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "301fea33739390fd68004a465dd142031f89959fac6b625cac12deda4a5c1521",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "dining-room",
+          "score": 0.8116227553901462
+        },
+        {
+          "entity_id": "kitchen",
+          "score": 0.4070389998074102
+        },
+        {
+          "entity_id": "home-desk",
+          "score": 0.38649879251927194
+        }
+      ],
+      "margin": 0.40458375558273596,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "cafe",
+      "reference_id": "commons-cafe-50461154",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "e5349ed5f8b7d9f7d5d57dc7c36686c43335ef3dd15b117bafb04e75745b53de",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "restaurant",
+          "score": 0.6468939307487627
+        },
+        {
+          "entity_id": "cafe",
+          "score": 0.6448752803057972
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.44779623002408364
+        }
+      ],
+      "margin": 0.002018650442965453,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "cafe",
+      "reference_id": "commons-cafe-50461154",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "e5349ed5f8b7d9f7d5d57dc7c36686c43335ef3dd15b117bafb04e75745b53de",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "cafe",
+          "score": 0.6696785265717073
+        },
+        {
+          "entity_id": "restaurant",
+          "score": 0.6382109412404293
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.5095920793173728
+        }
+      ],
+      "margin": 0.031467585331278025,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "restaurant",
+      "reference_id": "commons-restaurant-196341610",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "3843a98465080dc9be80e2c22c1938c0f63fa50231d2ac12688ecab71d8a47ee",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "restaurant",
+          "score": 0.5790211067734595
+        },
+        {
+          "entity_id": "cafe",
+          "score": 0.5528210844665709
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.503453695221154
+        }
+      ],
+      "margin": 0.02620002230688867,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "restaurant",
+      "reference_id": "commons-restaurant-196341610",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "3843a98465080dc9be80e2c22c1938c0f63fa50231d2ac12688ecab71d8a47ee",
+      "top1_correct": false,
+      "ranked": [
+        {
+          "entity_id": "cafe",
+          "score": 0.6140849379892729
+        },
+        {
+          "entity_id": "restaurant",
+          "score": 0.5912167984958483
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.5144644966960289
+        }
+      ],
+      "margin": 0.02286813949342459,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "park",
+      "reference_id": "commons-park-145157810",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "26620e7b52222f4fb78e980f5a7b756baaab3c2a0a571ea6d7f15d302d6239f0",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "park",
+          "score": 0.7313357918060635
+        },
+        {
+          "entity_id": "beach",
+          "score": 0.43760495022554224
+        },
+        {
+          "entity_id": "library",
+          "score": 0.30670373206957396
+        }
+      ],
+      "margin": 0.2937308415805212,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "park",
+      "reference_id": "commons-park-145157810",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "26620e7b52222f4fb78e980f5a7b756baaab3c2a0a571ea6d7f15d302d6239f0",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "park",
+          "score": 0.7287743398642679
+        },
+        {
+          "entity_id": "beach",
+          "score": 0.43511338408141986
+        },
+        {
+          "entity_id": "library",
+          "score": 0.3106352609994486
+        }
+      ],
+      "margin": 0.293660955782848,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "beach",
+      "reference_id": "commons-beach-139346594",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "1bb3b9cf7aa8fbf6812173154a6ac2417c5f2a3b34f953a634be91b7de1d46d7",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "beach",
+          "score": 0.5740401866220405
+        },
+        {
+          "entity_id": "park",
+          "score": 0.32089039556597576
+        },
+        {
+          "entity_id": "railway-station",
+          "score": 0.24704391504995982
+        }
+      ],
+      "margin": 0.2531497910560647,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "beach",
+      "reference_id": "commons-beach-139346594",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "1bb3b9cf7aa8fbf6812173154a6ac2417c5f2a3b34f953a634be91b7de1d46d7",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "beach",
+          "score": 0.5798591645313916
+        },
+        {
+          "entity_id": "park",
+          "score": 0.3562108737297074
+        },
+        {
+          "entity_id": "railway-station",
+          "score": 0.2854670503523114
+        }
+      ],
+      "margin": 0.22364829080168425,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "airport",
+      "reference_id": "commons-airport-33194042",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "91a763fd9c6a640ba8d35e59445f8eb0bb3ab36a8b97c32d9bc925c6bcb6e059",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "airport",
+          "score": 0.6904084757538969
+        },
+        {
+          "entity_id": "supermarket",
+          "score": 0.41638355458266635
+        },
+        {
+          "entity_id": "museum",
+          "score": 0.35575110579052704
+        }
+      ],
+      "margin": 0.2740249211712305,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "airport",
+      "reference_id": "commons-airport-33194042",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "91a763fd9c6a640ba8d35e59445f8eb0bb3ab36a8b97c32d9bc925c6bcb6e059",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "airport",
+          "score": 0.6932475877314888
+        },
+        {
+          "entity_id": "supermarket",
+          "score": 0.38701774872215344
+        },
+        {
+          "entity_id": "cafe",
+          "score": 0.3703079919635923
+        }
+      ],
+      "margin": 0.3062298390093353,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "railway-station",
+      "reference_id": "commons-railway-station-35156015",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "35cf48bd1b4268f0a38be14a5297be270be8b94c8175a68bc1d01a3d1277f505",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "railway-station",
+          "score": 0.7066840818179857
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.2942587864005935
+        },
+        {
+          "entity_id": "park",
+          "score": 0.24829729432009784
+        }
+      ],
+      "margin": 0.4124252954173922,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "railway-station",
+      "reference_id": "commons-railway-station-35156015",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "35cf48bd1b4268f0a38be14a5297be270be8b94c8175a68bc1d01a3d1277f505",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "railway-station",
+          "score": 0.7256167467752179
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.34909847164776586
+        },
+        {
+          "entity_id": "park",
+          "score": 0.3321333312435604
+        }
+      ],
+      "margin": 0.37651827512745206,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "supermarket",
+      "reference_id": "commons-supermarket-16707110",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "a31d839749b5d008ac2b565ff495b3e7244477824d4b5e5362e5ab10abc3badc",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "supermarket",
+          "score": 0.6493892754481403
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.32885620074652633
+        },
+        {
+          "entity_id": "museum",
+          "score": 0.30829798548822357
+        }
+      ],
+      "margin": 0.32053307470161396,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "supermarket",
+      "reference_id": "commons-supermarket-16707110",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "a31d839749b5d008ac2b565ff495b3e7244477824d4b5e5362e5ab10abc3badc",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "supermarket",
+          "score": 0.6773664939877042
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.38295657906419067
+        },
+        {
+          "entity_id": "museum",
+          "score": 0.37639627921296415
+        }
+      ],
+      "margin": 0.29440991492351354,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "library",
+      "reference_id": "commons-library-64578250",
+      "entity_type": "PLACE_SCENE",
+      "view": "RAW",
+      "image_sha256": "b5e27c41b24d7e8a1818e7e9947bf253af2534a236fd2d6e8b8971c637ac322b",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "library",
+          "score": 0.6738375449918943
+        },
+        {
+          "entity_id": "supermarket",
+          "score": 0.41509592051617183
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.3875880893381758
+        }
+      ],
+      "margin": 0.25874162447572246,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "library",
+      "reference_id": "commons-library-64578250",
+      "entity_type": "PLACE_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "b5e27c41b24d7e8a1818e7e9947bf253af2534a236fd2d6e8b8971c637ac322b",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "library",
+          "score": 0.5693721751101697
+        },
+        {
+          "entity_id": "supermarket",
+          "score": 0.4264801077594942
+        },
+        {
+          "entity_id": "airport",
+          "score": 0.3923993148381213
+        }
+      ],
+      "margin": 0.1428920673506755,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "cycling",
+      "reference_id": "commons-cycling-34672033",
+      "entity_type": "SPORT_SCENE",
+      "view": "RAW",
+      "image_sha256": "28d03947268b0dbedeba535c6cbf8f82b624b4407f06cbadb1497a9d4e5e5d4c",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "cycling",
+          "score": 0.6056968926872465
+        },
+        {
+          "entity_id": "skiing",
+          "score": 0.27766305264689145
+        },
+        {
+          "entity_id": "hiking",
+          "score": 0.2690251628104062
+        }
+      ],
+      "margin": 0.328033840040355,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "cycling",
+      "reference_id": "commons-cycling-34672033",
+      "entity_type": "SPORT_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "28d03947268b0dbedeba535c6cbf8f82b624b4407f06cbadb1497a9d4e5e5d4c",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "cycling",
+          "score": 0.6073449981395767
+        },
+        {
+          "entity_id": "hiking",
+          "score": 0.29581497719660627
+        },
+        {
+          "entity_id": "yoga",
+          "score": 0.2507211836276007
+        }
+      ],
+      "margin": 0.3115300209429704,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "yoga",
+      "reference_id": "commons-yoga-45911850",
+      "entity_type": "SPORT_SCENE",
+      "view": "RAW",
+      "image_sha256": "f3fbc9d257b31658b2d428236be81f692d978ebc5677c13bc3e27283e64161b5",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "yoga",
+          "score": 0.5118689028861519
+        },
+        {
+          "entity_id": "skiing",
+          "score": 0.2867413425232922
+        },
+        {
+          "entity_id": "cycling",
+          "score": 0.13896699812507768
+        }
+      ],
+      "margin": 0.22512756036285975,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "yoga",
+      "reference_id": "commons-yoga-45911850",
+      "entity_type": "SPORT_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "f3fbc9d257b31658b2d428236be81f692d978ebc5677c13bc3e27283e64161b5",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "yoga",
+          "score": 0.5479302970408694
+        },
+        {
+          "entity_id": "skiing",
+          "score": 0.30260004842553717
+        },
+        {
+          "entity_id": "cycling",
+          "score": 0.16731483687905946
+        }
+      ],
+      "margin": 0.2453302486153322,
+      "passes_candidate_gate": false
+    },
+    {
+      "entity_id": "skiing",
+      "reference_id": "commons-skiing-47090241",
+      "entity_type": "SPORT_SCENE",
+      "view": "RAW",
+      "image_sha256": "7fa3da712fe3075e944abd49c9a77dc226796fa5bb54fa90213057dc28e8f5fa",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "skiing",
+          "score": 0.836851124966612
+        },
+        {
+          "entity_id": "cycling",
+          "score": 0.34604559642105137
+        },
+        {
+          "entity_id": "hiking",
+          "score": 0.3388207900247016
+        }
+      ],
+      "margin": 0.4908055285455606,
+      "passes_candidate_gate": true
+    },
+    {
+      "entity_id": "skiing",
+      "reference_id": "commons-skiing-47090241",
+      "entity_type": "SPORT_SCENE",
+      "view": "EVIDENCE_LETTERBOX",
+      "image_sha256": "7fa3da712fe3075e944abd49c9a77dc226796fa5bb54fa90213057dc28e8f5fa",
+      "top1_correct": true,
+      "ranked": [
+        {
+          "entity_id": "skiing",
+          "score": 0.8217729090516896
+        },
+        {
+          "entity_id": "hiking",
+          "score": 0.36770011069093844
+        },
+        {
+          "entity_id": "cycling",
+          "score": 0.3558229111195882
+        }
+      ],
+      "margin": 0.4540727983607512,
+      "passes_candidate_gate": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "image_id": "commons-kitchen-155315030",
+      "reason": "同源近似视角、历史复制、类属不清或不优先用于首批多样性参考",
+      "view": "RAW",
+      "entity_type": "HOME_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "dining-room",
+      "top_score": 0.41011513733053606
+    },
+    {
+      "image_id": "commons-kitchen-155315030",
+      "reason": "同源近似视角、历史复制、类属不清或不优先用于首批多样性参考",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "HOME_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "dining-room",
+      "top_score": 0.4566834143050015
+    },
+    {
+      "image_id": "commons-kitchen-199834437",
+      "reason": "同源近似视角、历史复制、类属不清或不优先用于首批多样性参考",
+      "view": "RAW",
+      "entity_type": "HOME_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "dining-room",
+      "top_score": 0.43848277962173876
+    },
+    {
+      "image_id": "commons-kitchen-199834437",
+      "reason": "同源近似视角、历史复制、类属不清或不优先用于首批多样性参考",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "HOME_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "dining-room",
+      "top_score": 0.45674351483135545
+    },
+    {
+      "image_id": "commons-kitchen-122706491",
+      "reason": "同源近似视角、历史复制、类属不清或不优先用于首批多样性参考",
+      "view": "RAW",
+      "entity_type": "HOME_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "dining-room",
+      "top_score": 0.33970596893906674
+    },
+    {
+      "image_id": "commons-kitchen-122706491",
+      "reason": "同源近似视角、历史复制、类属不清或不优先用于首批多样性参考",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "HOME_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "dining-room",
+      "top_score": 0.3652997528187321
+    },
+    {
+      "image_id": "commons-hiking-61279036",
+      "reason": "视角近似、动作证据不足、器材或空场地、印刷物，或首批保留多样性时未采用",
+      "view": "RAW",
+      "entity_type": "SPORT_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "hiking",
+      "top_score": 0.37295806166394685
+    },
+    {
+      "image_id": "commons-hiking-61279036",
+      "reason": "视角近似、动作证据不足、器材或空场地、印刷物，或首批保留多样性时未采用",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "SPORT_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "hiking",
+      "top_score": 0.3890867641814981
+    },
+    {
+      "image_id": "commons-swimming-187698031",
+      "reason": "未达到首批动作或场景参考的审核条件，保留为候选池记录",
+      "view": "RAW",
+      "entity_type": "SPORT_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "yoga",
+      "top_score": 0.29581115735504104
+    },
+    {
+      "image_id": "commons-swimming-187698031",
+      "reason": "未达到首批动作或场景参考的审核条件，保留为候选池记录",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "SPORT_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "yoga",
+      "top_score": 0.2825742821504302
+    },
+    {
+      "image_id": "commons-swimming-12330451",
+      "reason": "未达到首批动作或场景参考的审核条件，保留为候选池记录",
+      "view": "RAW",
+      "entity_type": "SPORT_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "cycling",
+      "top_score": 0.349331511441853
+    },
+    {
+      "image_id": "commons-swimming-12330451",
+      "reason": "未达到首批动作或场景参考的审核条件，保留为候选池记录",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "SPORT_SCENE",
+      "passes_candidate_gate": false,
+      "top_entity": "cycling",
+      "top_score": 0.31560914527669426
+    },
+    {
+      "image_id": "gldv2-index-039b2a076dbd3b9d",
+      "reason": "View from Eiffel Tower; the tower itself is absent",
+      "view": "RAW",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "eiffel-tower",
+      "top_score": 0.5288660656316281
+    },
+    {
+      "image_id": "gldv2-index-039b2a076dbd3b9d",
+      "reason": "View from Eiffel Tower; the tower itself is absent",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "eiffel-tower",
+      "top_score": 0.6028349798574777
+    },
+    {
+      "image_id": "gldv2-index-2a3b85d229c13048",
+      "reason": "View from Eiffel Tower; the tower itself is absent",
+      "view": "RAW",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "eiffel-tower",
+      "top_score": 0.5582737571314501
+    },
+    {
+      "image_id": "gldv2-index-2a3b85d229c13048",
+      "reason": "View from Eiffel Tower; the tower itself is absent",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "eiffel-tower",
+      "top_score": 0.6138616771276368
+    },
+    {
+      "image_id": "gldv2-index-424de221ed089cb2",
+      "reason": "The Met logo, not a reference of the museum building or an artwork",
+      "view": "RAW",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "eiffel-tower",
+      "top_score": 0.3005629156973202
+    },
+    {
+      "image_id": "gldv2-index-424de221ed089cb2",
+      "reason": "The Met logo, not a reference of the museum building or an artwork",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "eiffel-tower",
+      "top_score": 0.2998113102033898
+    },
+    {
+      "image_id": "gldv2-index-720b1e6ba11580e7",
+      "reason": "A document page, not a reference of the museum building or an artwork",
+      "view": "RAW",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "tower-bridge",
+      "top_score": 0.2563556372064301
+    },
+    {
+      "image_id": "gldv2-index-720b1e6ba11580e7",
+      "reason": "A document page, not a reference of the museum building or an artwork",
+      "view": "EVIDENCE_LETTERBOX",
+      "entity_type": "LANDMARK",
+      "passes_candidate_gate": false,
+      "top_entity": "tower-bridge",
+      "top_score": 0.24502744686079572
+    }
+  ],
+  "per_type": {
+    "LANDMARK": {
+      "heldout_views": 14,
+      "top1_correct_views": 14,
+      "candidate_gate_pass_views": 8,
+      "wrong_gate_pass_views": 0
+    },
+    "HOME_SCENE": {
+      "heldout_views": 10,
+      "top1_correct_views": 4,
+      "candidate_gate_pass_views": 2,
+      "wrong_gate_pass_views": 0
+    },
+    "PLACE_SCENE": {
+      "heldout_views": 16,
+      "top1_correct_views": 14,
+      "candidate_gate_pass_views": 0,
+      "wrong_gate_pass_views": 0
+    },
+    "SPORT_SCENE": {
+      "heldout_views": 6,
+      "top1_correct_views": 6,
+      "candidate_gate_pass_views": 2,
+      "wrong_gate_pass_views": 0
+    }
+  },
+  "ranking_scope": "WITHIN_ENTITY_TYPE; distinct scene types may co-occur"
+}

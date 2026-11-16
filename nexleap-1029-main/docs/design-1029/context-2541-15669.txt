@@ -1,0 +1,181 @@
+const imgEllipse = "https://www.figma.com/api/mcp/asset/8b4b4a3d-e57e-4865-97a9-69c950fe76cf.svg";
+const imgFrame = "https://www.figma.com/api/mcp/asset/a051ff02-e472-4d93-9966-a0886501491d.svg";
+const imgWatermarkOnDefaultPending = "https://www.figma.com/api/mcp/asset/9f2135bc-fa08-4ce6-bff0-2d082f124036.svg";
+
+export default function ScrollViewport() {
+  return (
+    <div className="relative size-full" data-node-id="2541:15669" data-name="Scroll viewport">
+      <div className="absolute content-stretch flex flex-col gap-[var(--d1-space-0,0px)] items-start left-0 overflow-clip pb-[128px] top-0 w-[353px]" data-node-id="10007:28906" data-name="1029 / Account ordered content">
+        <p className="[word-break:break-word] font-['SF_Pro:Semibold'] font-[590] leading-[38px] relative shrink-0 text-[30px] text-[color:var(--ink,#171717)] w-[353px]" data-node-id="10007:28907" style={{ fontVariationSettings: '"wdth" 100' }}>
+          Account
+        </p>
+        <div className="content-stretch flex flex-col gap-[var(--d1-space-0,0px)] items-start overflow-clip pb-[24px] pt-[28px] relative shrink-0 w-[353px]" data-node-id="10007:28908" data-name="Profile breathing room">
+          <div className="bg-[var(--surface,white)] content-stretch flex flex-col gap-[var(--d1-space-16,16px)] items-start overflow-clip p-[16px] relative rounded-[var(--d1-radius-16,16px)] shrink-0 w-[353px]" data-node-id="10007:28909" data-name="Original profile card restored">
+            <div className="content-stretch flex gap-[var(--d1-space-12,12px)] h-[64px] items-center relative shrink-0 w-[321px]" data-node-id="10007:28910" data-name="Identity">
+              <a className="block cursor-pointer overflow-clip relative shrink-0 size-[56px]" data-node-id="10007:28911" data-name="Choose avatar">
+                <div className="absolute left-0 size-[56px] top-0" data-node-id="10007:28912" data-name="Ellipse">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse} />
+                </div>
+                <p className="-translate-x-1/2 [word-break:break-word] absolute font-['SF_Pro:Semibold'] font-[590] leading-[28px] left-[28px] text-[22px] text-[color:var(--ink,#171717)] text-center top-[14px] w-[56px]" data-node-id="10007:28913" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  G
+                </p>
+                <div className="absolute bg-[var(--button-bg,#171717)] border-2 border-[var(--surface,white)] border-solid left-[37px] overflow-clip rounded-[11px] size-[22px] top-[37px]" data-node-id="10007:28914" data-name="Photo badge">
+                  <div className="absolute left-[3px] size-[12px] top-[3px]" data-node-id="10007:28915" data-name="Frame">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame} />
+                  </div>
+                </div>
+              </a>
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-4,4px)] items-start overflow-clip relative shrink-0 w-[197px]" data-node-id="10007:28919" data-name="Name and local status">
+                <p className="font-['SF_Pro:Medium'] font-[510] leading-[23px] relative shrink-0 text-[17px] text-[color:var(--ink,#171717)] w-[197px]" data-node-id="10007:28920" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Gordon
+                </p>
+                <p className="font-['SF_Pro:Regular'] font-normal leading-[17px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[197px]" data-node-id="10007:28921" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Local test profile
+                </p>
+              </div>
+              <a className="absolute content-stretch cursor-pointer flex items-center justify-center left-[277px] overflow-clip size-[44px] top-[10px]" data-node-id="10007:28982" data-name="Edit profile · 44pt hit target">
+                <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--secondary,#625f59)] text-right w-[44px]" data-node-id="10007:28922" style={{ fontVariationSettings: '"wdth" 100' }}>
+                  Edit
+                </p>
+              </a>
+            </div>
+            <div className="bg-[var(--border,#e3dfd7)] h-px relative shrink-0 w-[321px]" data-node-id="10007:28923" data-name="Profile divider · aligned" />
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[var(--d1-space-8,8px)] items-start overflow-clip relative shrink-0 text-[color:var(--secondary,#625f59)] w-[321px]" data-node-id="10007:28924" data-name="What matters to me">
+              <p className="font-['SF_Pro:Medium'] font-[510] leading-[17px] relative shrink-0 text-[12px] tracking-[0.5px] w-[321px]" data-node-id="10007:28925" style={{ fontVariationSettings: '"wdth" 100' }}>
+                WHAT MATTERS TO ME
+              </p>
+              <p className="font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[13px] w-[321px]" data-node-id="10007:28926" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Choose the interests I want to remember.
+              </p>
+            </div>
+            <a className="content-stretch cursor-pointer flex gap-[var(--d1-space-0,0px)] h-[44px] items-center relative shrink-0 w-[321px]" data-node-id="10007:28927" data-name="Choose interests · 44pt touch target">
+              <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[20px] relative shrink-0 text-[15px] text-[color:var(--secondary,#625f59)] text-left w-[321px]" data-node-id="10007:28928" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Choose interests
+              </p>
+            </a>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--d1-space-0,0px)] items-start overflow-clip px-[16px] relative shrink-0 w-[353px]" data-node-id="10007:28929" data-name="Storage plan">
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28930" data-name="Divider" />
+          <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[52px] items-center relative shrink-0 w-[321px]" data-node-id="10007:28931" data-name="Storage plan">
+            <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] text-left w-[192px]" data-node-id="10007:28932" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Storage plan
+            </p>
+            <p className="leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-right w-[103px]" data-node-id="10007:28933" style={{ fontVariationSettings: '"wdth" 100' }}>
+              60 GB · Free
+            </p>
+            <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--secondary,#625f59)] text-left w-[10px]" data-node-id="10007:28934" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ›
+            </p>
+          </a>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--d1-space-0,0px)] items-start overflow-clip pt-[20px] px-[16px] relative shrink-0 w-[353px]" data-node-id="10007:28935" data-name="App settings">
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28936" data-name="Divider" />
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[321px]" data-node-id="10007:28937" style={{ fontVariationSettings: '"wdth" 100' }}>
+            App settings
+          </p>
+          <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[52px] items-center leading-[24px] relative shrink-0 text-[15px] text-left w-[321px]" data-node-id="10007:28938" data-name="Notifications">
+            <p className="relative shrink-0 text-[color:var(--ink,#171717)] w-[295px]" data-node-id="10007:28939" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Notifications
+            </p>
+            <p className="relative shrink-0 text-[color:var(--secondary,#625f59)] w-[10px]" data-node-id="10007:28940" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ›
+            </p>
+          </a>
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28941" data-name="Divider" />
+          <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[52px] items-center relative shrink-0 w-[321px]" data-node-id="10007:28942" data-name="Language">
+            <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] text-left w-[192px]" data-node-id="10007:28943" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Language
+            </p>
+            <p className="leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-right w-[103px]" data-node-id="10007:28944" style={{ fontVariationSettings: '"wdth" 100' }}>
+              English
+            </p>
+            <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--secondary,#625f59)] text-left w-[10px]" data-node-id="10007:28945" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ›
+            </p>
+          </a>
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28946" data-name="Divider" />
+          <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[52px] items-center relative shrink-0 w-[321px]" data-node-id="10007:28947" data-name="Appearance">
+            <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] text-left w-[192px]" data-node-id="10007:28948" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Appearance
+            </p>
+            <p className="leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-right w-[103px]" data-node-id="10007:28949" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Light
+            </p>
+            <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--secondary,#625f59)] text-left w-[10px]" data-node-id="10007:28950" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ›
+            </p>
+          </a>
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28951" data-name="Divider" />
+          <a className="content-stretch cursor-pointer flex gap-[18px] h-[65px] items-center relative shrink-0 w-[321px]" data-node-id="10007:28952" data-name="Photo watermark · candidate default only">
+            <div className="[word-break:break-word] content-stretch flex flex-col font-['SF_Pro:Regular'] font-normal gap-[2px] items-start overflow-clip relative shrink-0 text-left w-[259px]" data-node-id="10007:28953" data-name="Photo watermark label">
+              <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] w-[259px]" data-node-id="10007:28954" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Photo watermark
+              </p>
+              <p className="leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[259px]" data-node-id="10007:28955" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Nexleap One
+              </p>
+            </div>
+            <div className="relative shrink-0 size-[44px]" data-node-id="10007:28956" data-name="Watermark on · default pending">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWatermarkOnDefaultPending} />
+            </div>
+          </a>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--d1-space-0,0px)] items-start overflow-clip pt-[14px] px-[16px] relative shrink-0 w-[353px]" data-node-id="10007:28959" data-name="Privacy and support">
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28960" data-name="Divider" />
+          <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[52px] items-center leading-[24px] relative shrink-0 text-[15px] text-left w-[321px]" data-node-id="10007:28961" data-name="Privacy & Data">
+            <p className="relative shrink-0 text-[color:var(--ink,#171717)] w-[295px]" data-node-id="10007:28962" style={{ fontVariationSettings: '"wdth" 100' }}>{`Privacy & Data`}</p>
+            <p className="relative shrink-0 text-[color:var(--secondary,#625f59)] w-[10px]" data-node-id="10007:28963" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ›
+            </p>
+          </a>
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28964" data-name="Divider" />
+          <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[52px] items-center leading-[24px] relative shrink-0 text-[15px] text-left w-[321px]" data-node-id="10007:28965" data-name="Help & Feedback">
+            <p className="relative shrink-0 text-[color:var(--ink,#171717)] w-[295px]" data-node-id="10007:28966" style={{ fontVariationSettings: '"wdth" 100' }}>{`Help & Feedback`}</p>
+            <p className="relative shrink-0 text-[color:var(--secondary,#625f59)] w-[10px]" data-node-id="10007:28967" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ›
+            </p>
+          </a>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--d1-space-0,0px)] items-start overflow-clip pt-[20px] px-[16px] relative shrink-0 w-[353px]" data-node-id="10007:28968" data-name="About">
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28969" data-name="Divider" />
+          <p className="[word-break:break-word] font-['SF_Pro:Regular'] font-normal leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] w-[321px]" data-node-id="10007:28970" style={{ fontVariationSettings: '"wdth" 100' }}>
+            About
+          </p>
+          <div className="[word-break:break-word] content-stretch flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[44px] items-center relative shrink-0 w-[321px]" data-node-id="10007:28971" data-name="App version">
+            <p className="leading-[24px] relative shrink-0 text-[15px] text-[color:var(--ink,#171717)] w-[192px]" data-node-id="10007:28972" style={{ fontVariationSettings: '"wdth" 100' }}>
+              App version
+            </p>
+            <p className="leading-[18px] relative shrink-0 text-[12px] text-[color:var(--secondary,#625f59)] text-right w-[103px]" data-node-id="10007:28973" style={{ fontVariationSettings: '"wdth" 100' }}>
+              1.1 · Demo
+            </p>
+          </div>
+          <a className="[word-break:break-word] content-stretch cursor-pointer flex font-['SF_Pro:Regular'] font-normal gap-[var(--d1-space-8,8px)] h-[52px] items-center leading-[24px] relative shrink-0 text-[15px] text-left w-[321px]" data-node-id="10007:28975" data-name="Licenses">
+            <p className="relative shrink-0 text-[color:var(--ink,#171717)] w-[295px]" data-node-id="10007:28976" style={{ fontVariationSettings: '"wdth" 100' }}>
+              Licenses
+            </p>
+            <p className="relative shrink-0 text-[color:var(--secondary,#625f59)] w-[10px]" data-node-id="10007:28977" style={{ fontVariationSettings: '"wdth" 100' }}>
+              ›
+            </p>
+          </a>
+        </div>
+        <a className="content-stretch cursor-pointer flex flex-col gap-[var(--d1-space-0,0px)] h-[60px] items-start overflow-clip pt-[16px] px-[16px] relative shrink-0 w-[353px]" data-node-id="10007:28978" data-name="1029 / Log out · 44pt target">
+          <div className="bg-[var(--border,#e3dfd7)] h-[0.5px] relative shrink-0 w-[321px]" data-node-id="10007:28979" data-name="Divider" />
+          <p className="[word-break:break-word] font-['SF_Pro:Medium'] font-[510] leading-[20px] relative shrink-0 text-[14px] text-[color:var(--secondary,#625f59)] text-left w-[321px]" data-node-id="10007:28980" style={{ fontVariationSettings: '"wdth" 100' }}>
+            Log out of demo
+          </p>
+        </a>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: Nexleap / page / 30–38 Semibold: Font(family: "SF Pro", style: Semibold, size: 30, weight: 590, lineHeight: 38, letterSpacing: 0), Nexleap / body / 15–24 Regular: Font(family: "SF Pro", style: Regular, size: 15, weight: 400, lineHeight: 24, letterSpacing: 0), Nexleap / caption / 12–18 Regular: Font(family: "SF Pro", style: Regular, size: 12, weight: 400, lineHeight: 18, letterSpacing: 0), Nexleap / action / 14–20 Medium: Font(family: "SF Pro", style: Medium, size: 14, weight: 510, lineHeight: 20, letterSpacing: 0).
+The generated code contains image and SVG URL constants, e.g. const image = 'https://www.figma.com/api/mcp/asset/550e8400-e29b-41d4-a716-446655440000.png'. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

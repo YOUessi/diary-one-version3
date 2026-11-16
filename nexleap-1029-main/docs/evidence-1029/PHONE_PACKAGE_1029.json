@@ -1,0 +1,20 @@
+{
+  "sealedAtUTC": "2026-10-29T12:47:56.091661+00:00",
+  "bundleIdentifier": "com.nexleap.diaryone.internal",
+  "marketingVersion": "1.1",
+  "build": "1029.1",
+  "displayName": "Nexleap",
+  "codesignStrictVerification": "passed",
+  "configuration": "Release",
+  "compilationConditions": [
+    "DIARY_ONE_INTERNAL",
+    "NEXLEAP_FRONTEND_REVIEW"
+  ],
+  "executableSHA256": "5d0c87fe30ce6d3c8ef607c8467962ca3d9d9970c72c1ff295bd0f33e522b958",
+  "infoPlistSHA256": "006f09811037930fee29a8c25bdb471bc5abba653cdde02d78f84f77b6fac8a7",
+  "sourceFingerprintSHA256": "e6bdef36a9b7b7e17b92fd8f63daee7888d44501e29d373daf46702b9a0b293c",
+  "inputFileCount": 245,
+  "localPackage": "artifacts/releases/nexleap-1029-1029.1/Nexleap.app",
+  "installationStatus": "pending user connection",
+  "notes": "Bundle includes approved forward-POV short demo derivatives; no private Folder 1 bundle. Signing material and build package remain local and git-ignored."
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "final candidate publication re-scan, not a push receipt",
+  "scannedAtUTC": "2026-10-29T12:28:08.902911+00:00",
+  "baseCommit": "9d0e000ead4b5193ce4de516c5d757197ea939cf",
+  "candidateRule": "git ls-files --cached --others --exclude-standard; existing non-symlink files only",
+  "candidateFileCount": 759,
+  "candidateBytes": 137716268,
+  "textFilesScanned": 700,
+  "secretScanFindings": [
+    {
+      "path": "DiaryOneTests/InternalCloudConnectionStoreTests.swift",
+      "line": 19,
+      "rule": "credential_in_url",
+      "classification": "synthetic example.invalid negative test"
+    },
+    {
+      "path": "DiaryOneTests/JobServiceClientTests.swift",
+      "line": 26,
+      "rule": "credential_in_url",
+      "classification": "synthetic example.invalid negative test"
+    },
+    {
+      "path": "DiaryOneTests/ResearchSubmissionTests.swift",
+      "line": 28,
+      "rule": "credential_in_url",
+      "classification": "synthetic example.invalid negative test"
+    }
+  ],
+  "credentialValuesPrinted": false,
+  "runtimeOrPrivatePathFindings": [],
+  "filesAtLeast10MiB": [
+    {
+      "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/citywalk/video-01.mp4",
+      "bytes": 16089173
+    },
+    {
+      "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/live-01.mp4",
+      "bytes": 10811268
+    },
+    {
+      "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/video-01.mp4",
+      "bytes": 19931900
+    },
+    {
+      "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/live-01.mp4",
+      "bytes": 11305315
+    },
+    {
+      "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/hiking/video-01.mp4",
+      "bytes": 15102050
+    },
+    {
+      "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/recap.mp4",
+      "bytes": 19900151
+    }
+  ],
+  "filesAtLeast100MiB": [],
+  "oldPrivateBundleExists": false,
+  "oldPrivateBundleCandidatePaths": [],
+  "demo1029Pack": {
+    "fileCount": 32,
+    "totalBytes": 126888547,
+    "largestFile": {
+      "path": "DiaryOneProductUI/Resources/NexleapDemoMedia1029.bundle/assets/cycling/video-01.mp4",
+      "bytes": 19931900
+    }
+  },
+  "inventorySHA256": "ceb3dd7591546f6121ebfb0ef34a8bbb88a9c4d2b7d091950822a650b985618e",
+  "limits": [
+    "Pattern scan is bounded, not a proof of universal absence of secrets.",
+    "Binary media reviewed via provenance/pack inventory, not an image privacy classifier.",
+    "No keychain, credential-store, remote, index or Git history mutation.",
+    "This is a current candidate scan; later edits need final commit review."
+  ]
+}

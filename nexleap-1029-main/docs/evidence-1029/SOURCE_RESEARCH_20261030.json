@@ -1,0 +1,98 @@
+{
+  "dateLocal": "2026-10-30",
+  "timezone": "Asia/Shanghai",
+  "scope": "source acquisition research; no application or Figma change",
+  "latestUserRequirement": {
+    "activity": "professional offshore boat fishing",
+    "pov": "forward wearable angler viewpoint",
+    "content": [
+      "own rod and reel handling",
+      "fight",
+      "catch near boat"
+    ],
+    "excluded": [
+      "shore hand-catching",
+      "lobster diving",
+      "spearfishing",
+      "freshwater",
+      "third-person substitute",
+      "drone substitute"
+    ]
+  },
+  "downloader": {
+    "tool": "yt-dlp official macOS",
+    "oldVersion": "2025.10.14",
+    "testedVersion": "2026.10.26",
+    "officialSha256Verified": true,
+    "sha256": "0f922c15ccc0b83eefa1c8bc9104e434318c4bf16e408e1ee93b7745a6efe0aa",
+    "javascriptRuntime": "Node v24.14.1",
+    "browserCredentialsUsed": false
+  },
+  "youtubeAttempt": {
+    "url": "https://www.youtube.com/watch?v=cj-SYS99N3A",
+    "operation": "list formats",
+    "result": "Sign in to confirm you are not a bot",
+    "downloaded": false
+  },
+  "otherAttempt": {
+    "url": "https://vimeo.com/762022772",
+    "result": "tool requested logged-in web client; no file obtained"
+  },
+  "archiveFiles": [
+    {
+      "label": "lobster",
+      "archivePage": "https://archive.org/details/youtube-EI8dF1OkLGI",
+      "sourceFile": "EI8dF1OkLGI.webm",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 15014699,
+      "sha256": "6478460f8c6e0b4a6e708e1186c604f84feb0a6111bb508349defe276c03d38a",
+      "downloadVerified": true,
+      "demoAccepted": false,
+      "reason": "wrong activity; download path verification only",
+      "localFile": "artifacts/source-research-20261030/EI8dF1OkLGI.webm"
+    },
+    {
+      "label": "boat-fishing",
+      "archivePage": "https://archive.org/details/rumble_-_blacktiph_2023",
+      "sourceFile": "20230120 - v23t6pk - Fishing for Dolphin, Barracuda & Kingfish in Belize/20230120 - v23t6pk - Fishing for Dolphin, Barracuda & Kingfish in Belize.mkv",
+      "width": 3840,
+      "height": 2160,
+      "bytes": 320229223,
+      "sha256": "7b2e4b8eb8f2db582bd290df9d412792a5e9c26483964aba375a1802a9057acb",
+      "downloadVerified": true,
+      "demoAccepted": false,
+      "reason": "4K boat-fishing downloaded; sampled footage predominantly third-person; no accepted wearable POV segment",
+      "localFile": "artifacts/source-research-20261030/blacktiph-belize-4k.mkv"
+    }
+  ],
+  "rangeDownloadTest": {
+    "source": "https://archive.org/details/rumble_-_blacktiph_2022",
+    "sourceFile": "20221230 - v20kdqs - Deep Sea Fishing for MASSIVE Dolphin/20221230 - v20kdqs - Deep Sea Fishing for MASSIVE Dolphin.mkv",
+    "sourceInSeconds": 90,
+    "sourceOutSeconds": 100,
+    "purpose": "Download pipeline test only; not an accepted POV demo asset",
+    "demoAccepted": false,
+    "exit": 0,
+    "stderr": "",
+    "localFile": "artifacts/source-research-20261030/boat-range-download-test-090-100.mp4",
+    "sha256": "d914e1f12921788ecb36c4828769aedc3e73f17040fce8fc421bd05f97986ac1",
+    "bytes": 4601102,
+    "fullDecodePassed": true,
+    "outputDimensions": [
+      1280,
+      720
+    ],
+    "durationSeconds": 10.01,
+    "qualityUse": "technical preview only, not a portrait demo export"
+  },
+  "acceptedNewDemoAssets": 0,
+  "appBundleChanged": false,
+  "phoneInstalled": false,
+  "figmaChanged": false,
+  "remaining": [
+    "Find acceptable forward first-person boat-fishing scenes",
+    "Finish source screening for gardening, skateboarding, football",
+    "Assemble four-day pack only after media acceptance"
+  ]
+}

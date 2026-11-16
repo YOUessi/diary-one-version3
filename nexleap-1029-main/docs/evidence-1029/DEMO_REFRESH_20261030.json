@@ -1,0 +1,66 @@
+{
+  "status": "CHECKPOINT_VERIFIED_NEW_MEDIA_PENDING",
+  "savedAt": "2026-10-30T10:37:24.734413+08:00",
+  "baseCommit": "b25640b",
+  "phoneInstall": "DEFERRED_BY_USER_UNTIL_TOMORROW",
+  "targets": {
+    "figma": "wAN41az3LOhcp2Jb1peZqv",
+    "github": "Nexleap-Tech/nexleap-1029",
+    "webBase": "UI-DEV-053 full interaction demo + approved 055/057 refinements"
+  },
+  "acceptedExisting": [
+    "hiking",
+    "cycling",
+    "citywalk"
+  ],
+  "pending": [
+    "professional offshore boat fishing",
+    "gardening",
+    "skateboarding",
+    "football"
+  ],
+  "requirements": [
+    "Wearer first person; forward scene not feet or handlebars alone",
+    "Sea fishing from boat with own rod, fight and catch",
+    "Demo counts only: 2 live clips, 2 photos, 10-second manual video; separate 2-second hero",
+    "No private photo uploads",
+    "No unrelated UI changes"
+  ],
+  "researchFindings": [
+    "Public archive clip-range download works",
+    "Reviewed offshore boat footage is third-person and rejected",
+    "Public garden alternative is 540x960 and rejected",
+    "Approved garden source cannot be downloaded through ordinary platform access",
+    "No accepted new themes or four-day schedule yet"
+  ],
+  "next": [
+    "Acquire and review compliant offshore fishing, garden, skate and football footage",
+    "Integrate four-day schedule only after media acceptance and reference migration",
+    "Install iPhone only when the user requests it"
+  ],
+  "web": {
+    "url": "http://127.0.0.1:8280/WebDemo/index.html",
+    "checksPassed": 78,
+    "errors": 0,
+    "source": "WEB062_ACCEPTANCE.json"
+  },
+  "native": {
+    "passedTests": 16,
+    "failedTests": 0,
+    "scope": "Nexleap1029MediaTests and Nexleap1029DiarySelectionTests on iPhone 16 Pro simulator"
+  },
+  "figma": {
+    "materialPage": "10034:2",
+    "createdHomeFrames": [
+      "10061:364",
+      "10061:730",
+      "10061:1096",
+      "10061:1462"
+    ],
+    "noChangeToOtherDesignPages": true
+  },
+  "manifestSHA256": "49787382e14b9649fbf98cff3940d29bee4d00143754990ee58deb68331bf4ef",
+  "githubStatus": "PUBLISHED_VERIFIED_CHECKPOINT",
+  "publishedCodeCommit": "5e57ad70352f6797d58b22f14bbd42cf828bb9b2",
+  "rollbackTag": "nexleap-1029-web-checkpoint-20261030"
+}

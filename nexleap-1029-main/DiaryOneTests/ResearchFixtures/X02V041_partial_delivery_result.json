@@ -1,0 +1,1624 @@
+{
+  "ahas": [],
+  "bundle_manifest_sha256": "768fcdb3a954a68fb44eea6148921cb4b7432219c0900a1bf4d0dc07241c38ff",
+  "chapter_media_policy_version": "DIARY_ONE_X02_CHAPTER_MEDIA_V01",
+  "chapters": [
+    {
+      "candidate_id": "d9f52e37-cfd0-5dfe-8f98-08c20bbef071",
+      "claims": [
+        {
+          "evidence_frame_ids": [
+            "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00"
+          ],
+          "fact_id": "e8bf2909-4978-56be-b96e-78efc8f38809",
+          "support_grade": "STRONG",
+          "text": "交接占位事实00。"
+        }
+      ],
+      "evidence_frame_ids": [
+        "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00"
+      ],
+      "evidence_support": "STRONG",
+      "hero_asset_id": "7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+      "id": "29155427-962d-5ca5-bc73-e76416a64cbd",
+      "moment_ids": [
+        "08518a6d-2c47-5d42-921b-0910308d4a5b"
+      ],
+      "publication_status": "STAGED_PREVIEW_VALIDATED",
+      "selected_media": [
+        {
+          "asset_id": "7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+          "evidence_frame_ids": [
+            "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00"
+          ],
+          "media_kind": "PHOTO",
+          "motifs": [
+            "historic_lane"
+          ],
+          "observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+          "preview_format": "PHOTO_EVIDENCE",
+          "quality_score": 0.7,
+          "role": "HERO",
+          "source_asset_id": "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d"
+        },
+        {
+          "asset_id": "6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+          "evidence_frame_ids": [
+            "frame_6c8b8307-aef7-59f6-ae29-1e371b73b5a5_00"
+          ],
+          "media_kind": "PHOTO",
+          "motifs": [
+            "historic_lane"
+          ],
+          "observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff",
+          "preview_format": "PHOTO_EVIDENCE",
+          "quality_score": 0.75,
+          "role": "SUPPORT",
+          "source_asset_id": "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5"
+        },
+        {
+          "asset_id": "49432a33-9e58-597d-bb65-1cdff0196d0a",
+          "evidence_frame_ids": [
+            "frame_49432a33-9e58-597d-bb65-1cdff0196d0a_00"
+          ],
+          "media_kind": "PHOTO",
+          "motifs": [
+            "historic_lane"
+          ],
+          "observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0",
+          "preview_format": "PHOTO_EVIDENCE",
+          "quality_score": 0.7999999999999999,
+          "role": "SUPPORT",
+          "source_asset_id": "asset_49432a33-9e58-597d-bb65-1cdff0196d0a"
+        }
+      ],
+      "story": "交接占位文案。",
+      "storyline_identity": {
+        "beat_map": [
+          {
+            "beat_role": "PROGRESSION",
+            "contribution": "Prescribed member reference.",
+            "fact_ids": [
+              "e8bf2909-4978-56be-b96e-78efc8f38809"
+            ],
+            "observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa"
+          },
+          {
+            "beat_role": "PROGRESSION",
+            "contribution": "Prescribed member reference.",
+            "fact_ids": [
+              "090eb05e-5a73-5d20-adff-2951bde6eed5"
+            ],
+            "observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff"
+          },
+          {
+            "beat_role": "PROGRESSION",
+            "contribution": "Prescribed member reference.",
+            "fact_ids": [
+              "4a3f59e7-4ce8-5b4a-b110-394070fc764e"
+            ],
+            "observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0"
+          },
+          {
+            "beat_role": "PROGRESSION",
+            "contribution": "Prescribed member reference.",
+            "fact_ids": [
+              "dff4c564-379f-5c21-ba5f-a5447d0218cf"
+            ],
+            "observation_id": "99375292-3e08-5422-a514-4a852976be86"
+          }
+        ],
+        "boundary_evidence": [],
+        "continuity_evidence": [],
+        "contract_version": "DIARY_ONE_X02_STORYLINE_V03",
+        "episode_codes": [
+          "HISTORIC_TOWN_WALK"
+        ],
+        "focus_code": "",
+        "interruption_observation_ids": [],
+        "one_story_gate": {
+          "checks": {
+            "compact_eligible": false,
+            "interruption_count": 0,
+            "interruption_ratio": 0.0,
+            "member_count": 4,
+            "temporal_segment_count": 1,
+            "total_span_in_source_order": 3
+          },
+          "decision": "PASS",
+          "interruption_count": 0,
+          "interruption_ratio": 0.0,
+          "member_count": 4,
+          "reason_codes": [
+            "MODEL_GROUPING_NOT_OVERRIDDEN_BY_TAGS_OR_IMPORT_ORDER",
+            "MEMBER_COUNT_AND_BEAT_COVERAGE_PASSED"
+          ],
+          "split_challenge": {
+            "decision": "NOT_PROGRAMMATICALLY_EVALUATED",
+            "partition_alternatives": [],
+            "reason_codes": [
+              "GROUPING_AND_SPLITTING_ASSIGNED_TO_STRUCTURE_MODEL"
+            ],
+            "trigger_reason_codes": [],
+            "triggered": false,
+            "whole_candidate_summary": {
+              "interruption_count": 0,
+              "interruption_ratio": 0.0,
+              "member_count": 4,
+              "temporal_segment_count": 1,
+              "total_span_in_source_order": 3
+            }
+          },
+          "temporal_segment_count": 1,
+          "total_span_in_source_order": 3,
+          "validation_scope": "STRUCTURE_AND_REFERENCES_ONLY_NOT_SEMANTIC_VERIFICATION"
+        },
+        "storyline_basis": "ACTIVITY_THREAD",
+        "storyline_form": "SINGLE",
+        "temporal_segments": [
+          {
+            "observation_ids": [
+              "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+              "a699eb8a-edbd-56c2-8887-8710181b3bff",
+              "69de46d2-eebc-5585-8ae4-c160828cbca0",
+              "99375292-3e08-5422-a514-4a852976be86"
+            ],
+            "source_asset_ids": [
+              "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+              "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+              "asset_49432a33-9e58-597d-bb65-1cdff0196d0a",
+              "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535"
+            ],
+            "time_label": "第1–4项"
+          }
+        ],
+        "thesis": "Integration fixture; not semantic-quality evidence."
+      },
+      "surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02",
+      "surface_source": "MODEL_WRITER",
+      "tags": [
+        "ACTIVITY.CITY_WALK",
+        "SETTING.TRADITIONAL_HISTORIC_DISTRICT",
+        "CENTRAL_SUBJECT.HISTORIC_ARCHITECTURE"
+      ],
+      "time_label": "第1–4项",
+      "title": "交接样例"
+    }
+  ],
+  "coverage_status": "COMPLETE",
+  "cross_run_semantic_cache_used": false,
+  "decision_trace": {
+    "aha_candidates": [
+      {
+        "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+        "candidate_key": "event_asset_ba970dad-651e-556b-8067-a1ab8f2f3935",
+        "event_kind": "DISCOVERY",
+        "event_salience": "HIGH",
+        "observation_id": "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c",
+        "proposal_aliases": [],
+        "proposal_source": "DETERMINISTIC_EVENT_PEAK",
+        "rank_inputs": {
+          "event_salience": 1.0,
+          "event_specificity": 1.0,
+          "fact_support": 1.0,
+          "novelty": 1.0,
+          "presentation_quality_tiebreak": 0.75
+        },
+        "reason_codes": [
+          "INDEPENDENT_LOCAL_EVENT_PEAK_SUPPORTED",
+          "VALUE_RANKED_INDEPENDENT_AHA_SELECTED"
+        ],
+        "selection_status": "SELECTED",
+        "source_asset_id": "asset_ba970dad-651e-556b-8067-a1ab8f2f3935",
+        "source_index": 0,
+        "validation_status": "PASSED"
+      }
+    ],
+    "aha_set_selection": {
+      "algorithm": "V04_1_AHA_LEXICOGRAPHIC_RELATION_AWARE_SET_SELECTION",
+      "candidate_rank_inputs": {
+        "4584ff17-5102-5d4a-91d5-1c71582d3f27": {
+          "event_salience": 1.0,
+          "event_specificity": 1.0,
+          "fact_support": 1.0,
+          "novelty": 1.0,
+          "presentation_quality_tiebreak": 0.75
+        }
+      },
+      "chapter_conflicts": [],
+      "discovery_candidate_count": 1,
+      "eligible_candidate_count": 1,
+      "event_candidate_count": 0,
+      "membership_order_separate_from_output_order": true,
+      "pair_ledger": [],
+      "publication_order_basis": "IMPORT_SEQUENCE_INDEX_THEN_CANDIDATE_ID_NOT_CHRONOLOGY",
+      "published_sequence_candidate_ids": [
+        "4584ff17-5102-5d4a-91d5-1c71582d3f27"
+      ],
+      "rank_fields": [
+        "event_salience",
+        "fact_support",
+        "event_specificity",
+        "novelty",
+        "presentation_quality_tiebreak"
+      ],
+      "ranked_candidate_ids": [
+        "4584ff17-5102-5d4a-91d5-1c71582d3f27"
+      ],
+      "rejections": {},
+      "search_contract": "EVENT_AND_DISCOVERY_AHA_PATHS_V02",
+      "search_outcome": "GROUNDED_AHA_SELECTED",
+      "selected_candidate_ids": [
+        "4584ff17-5102-5d4a-91d5-1c71582d3f27"
+      ],
+      "suppressed_by_candidate_id": {},
+      "target_note": "One to two Ahas is the ordinary quality target and two to three is the rich-day target. Zero requires the explicit audited no-grounded-candidate outcome; no fabrication quota is enforced."
+    },
+    "blocked_memories": [
+      {
+        "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+        "failure_owner": "S11_WRITER",
+        "memory_type": "AHA",
+        "reason_code": "NO_VALID_WRITER_OUTPUT_AFTER_BOUNDED_RETRY"
+      }
+    ],
+    "boundary_edges": [
+      {
+        "boundary_evidence": [],
+        "continuity_evidence": [
+          "SAME_EPISODE_CODE",
+          "SAME_SETTING_CODE",
+          "SHARED_GROUNDED_MOTIF"
+        ],
+        "decision": "JOIN",
+        "edge_id": "edge_000_001",
+        "left_observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+        "reason_code": "CONTINUITY_OUTWEIGHS_BOUNDARY",
+        "right_observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff"
+      },
+      {
+        "boundary_evidence": [],
+        "continuity_evidence": [
+          "SAME_EPISODE_CODE",
+          "SAME_SETTING_CODE",
+          "SHARED_GROUNDED_MOTIF"
+        ],
+        "decision": "JOIN",
+        "edge_id": "edge_001_002",
+        "left_observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff",
+        "reason_code": "CONTINUITY_OUTWEIGHS_BOUNDARY",
+        "right_observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0"
+      },
+      {
+        "boundary_evidence": [],
+        "continuity_evidence": [
+          "SAME_EPISODE_CODE",
+          "SAME_SETTING_CODE",
+          "SHARED_GROUNDED_MOTIF"
+        ],
+        "decision": "JOIN",
+        "edge_id": "edge_002_003",
+        "left_observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0",
+        "reason_code": "CONTINUITY_OUTWEIGHS_BOUNDARY",
+        "right_observation_id": "99375292-3e08-5422-a514-4a852976be86"
+      },
+      {
+        "boundary_evidence": [
+          "EPISODE_CODE_CHANGED",
+          "SETTING_CODE_CHANGED"
+        ],
+        "continuity_evidence": [],
+        "decision": "SPLIT",
+        "edge_id": "edge_003_004",
+        "left_observation_id": "99375292-3e08-5422-a514-4a852976be86",
+        "reason_code": "BOUNDARY_OUTWEIGHS_CONTINUITY",
+        "right_observation_id": "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c"
+      }
+    ],
+    "chapter_candidates": [
+      {
+        "candidate_id": "d9f52e37-cfd0-5dfe-8f98-08c20bbef071",
+        "candidate_key": "scripted_group_00",
+        "episode_codes": [
+          "HISTORIC_TOWN_WALK"
+        ],
+        "focus_code": "",
+        "model_grouping_reason": "Prescribed grouping for pipeline integration only.",
+        "observation_ids": [
+          "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+          "a699eb8a-edbd-56c2-8887-8710181b3bff",
+          "69de46d2-eebc-5585-8ae4-c160828cbca0",
+          "99375292-3e08-5422-a514-4a852976be86"
+        ],
+        "one_story_gate": {
+          "checks": {
+            "compact_eligible": false,
+            "interruption_count": 0,
+            "interruption_ratio": 0.0,
+            "member_count": 4,
+            "temporal_segment_count": 1,
+            "total_span_in_source_order": 3
+          },
+          "decision": "PASS",
+          "interruption_count": 0,
+          "interruption_ratio": 0.0,
+          "member_count": 4,
+          "reason_codes": [
+            "MODEL_GROUPING_NOT_OVERRIDDEN_BY_TAGS_OR_IMPORT_ORDER",
+            "MEMBER_COUNT_AND_BEAT_COVERAGE_PASSED"
+          ],
+          "split_challenge": {
+            "decision": "NOT_PROGRAMMATICALLY_EVALUATED",
+            "partition_alternatives": [],
+            "reason_codes": [
+              "GROUPING_AND_SPLITTING_ASSIGNED_TO_STRUCTURE_MODEL"
+            ],
+            "trigger_reason_codes": [],
+            "triggered": false,
+            "whole_candidate_summary": {
+              "interruption_count": 0,
+              "interruption_ratio": 0.0,
+              "member_count": 4,
+              "temporal_segment_count": 1,
+              "total_span_in_source_order": 3
+            }
+          },
+          "temporal_segment_count": 1,
+          "total_span_in_source_order": 3,
+          "validation_scope": "STRUCTURE_AND_REFERENCES_ONLY_NOT_SEMANTIC_VERIFICATION"
+        },
+        "proposal_source": "MODEL_STORYLINE_PROPOSAL",
+        "reason_codes": [
+          "MODEL_MEMBERSHIP_STRUCTURE_PASSED_NOT_QUALITY_VERIFIED",
+          "BEAT_MAP_COMPLETE",
+          "CANDIDATE_SIZE_4_NOT_FINAL_MEDIA_COUNT",
+          "SELECTED_BY_EXISTING_VALUE_FORMULA_NOT_QUALITY_VERIFIED"
+        ],
+        "selection_rank_inputs": {
+          "beat_role_diversity": 0.25,
+          "fact_support_mean": 1.0,
+          "member_depth": 0.8,
+          "storyline_value": 0.78,
+          "trusted_quality_mean": 0.7375
+        },
+        "selection_status": "SELECTED",
+        "source_asset_ids": [
+          "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+          "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+          "asset_49432a33-9e58-597d-bb65-1cdff0196d0a",
+          "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535"
+        ],
+        "source_index": 0,
+        "storyline_basis": "ACTIVITY_THREAD",
+        "storyline_identity": {
+          "beat_map": [
+            {
+              "beat_role": "PROGRESSION",
+              "contribution": "Prescribed member reference.",
+              "fact_ids": [
+                "e8bf2909-4978-56be-b96e-78efc8f38809"
+              ],
+              "observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa"
+            },
+            {
+              "beat_role": "PROGRESSION",
+              "contribution": "Prescribed member reference.",
+              "fact_ids": [
+                "090eb05e-5a73-5d20-adff-2951bde6eed5"
+              ],
+              "observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff"
+            },
+            {
+              "beat_role": "PROGRESSION",
+              "contribution": "Prescribed member reference.",
+              "fact_ids": [
+                "4a3f59e7-4ce8-5b4a-b110-394070fc764e"
+              ],
+              "observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0"
+            },
+            {
+              "beat_role": "PROGRESSION",
+              "contribution": "Prescribed member reference.",
+              "fact_ids": [
+                "dff4c564-379f-5c21-ba5f-a5447d0218cf"
+              ],
+              "observation_id": "99375292-3e08-5422-a514-4a852976be86"
+            }
+          ],
+          "boundary_evidence": [],
+          "continuity_evidence": [],
+          "contract_version": "DIARY_ONE_X02_STORYLINE_V03",
+          "episode_codes": [
+            "HISTORIC_TOWN_WALK"
+          ],
+          "focus_code": "",
+          "interruption_observation_ids": [],
+          "one_story_gate": {
+            "checks": {
+              "compact_eligible": false,
+              "interruption_count": 0,
+              "interruption_ratio": 0.0,
+              "member_count": 4,
+              "temporal_segment_count": 1,
+              "total_span_in_source_order": 3
+            },
+            "decision": "PASS",
+            "interruption_count": 0,
+            "interruption_ratio": 0.0,
+            "member_count": 4,
+            "reason_codes": [
+              "MODEL_GROUPING_NOT_OVERRIDDEN_BY_TAGS_OR_IMPORT_ORDER",
+              "MEMBER_COUNT_AND_BEAT_COVERAGE_PASSED"
+            ],
+            "split_challenge": {
+              "decision": "NOT_PROGRAMMATICALLY_EVALUATED",
+              "partition_alternatives": [],
+              "reason_codes": [
+                "GROUPING_AND_SPLITTING_ASSIGNED_TO_STRUCTURE_MODEL"
+              ],
+              "trigger_reason_codes": [],
+              "triggered": false,
+              "whole_candidate_summary": {
+                "interruption_count": 0,
+                "interruption_ratio": 0.0,
+                "member_count": 4,
+                "temporal_segment_count": 1,
+                "total_span_in_source_order": 3
+              }
+            },
+            "temporal_segment_count": 1,
+            "total_span_in_source_order": 3,
+            "validation_scope": "STRUCTURE_AND_REFERENCES_ONLY_NOT_SEMANTIC_VERIFICATION"
+          },
+          "storyline_basis": "ACTIVITY_THREAD",
+          "storyline_form": "SINGLE",
+          "temporal_segments": [
+            {
+              "observation_ids": [
+                "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+                "a699eb8a-edbd-56c2-8887-8710181b3bff",
+                "69de46d2-eebc-5585-8ae4-c160828cbca0",
+                "99375292-3e08-5422-a514-4a852976be86"
+              ],
+              "source_asset_ids": [
+                "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+                "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+                "asset_49432a33-9e58-597d-bb65-1cdff0196d0a",
+                "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535"
+              ],
+              "time_label": "第1–4项"
+            }
+          ],
+          "thesis": "Integration fixture; not semantic-quality evidence."
+        },
+        "thesis": "Integration fixture; not semantic-quality evidence.",
+        "thesis_field_audit": {
+          "candidate_eligibility_effect": "NONE",
+          "character_count": 51,
+          "supplied_text": "Integration fixture; not semantic-quality evidence.",
+          "within_length_guidance": true
+        },
+        "validation_status": "PASSED"
+      }
+    ],
+    "chapter_set_selection": {
+      "algorithm": "STORYLINE_V03_MODEL_GROUPS_BOUNDED_SET_SEARCH",
+      "candidate_input_truncated": false,
+      "candidate_rank_inputs": {
+        "d9f52e37-cfd0-5dfe-8f98-08c20bbef071": {
+          "beat_role_diversity": 0.25,
+          "fact_support_mean": 1.0,
+          "member_depth": 0.8,
+          "storyline_value": 0.78,
+          "trusted_quality_mean": 0.7375
+        }
+      },
+      "eligible_candidate_count": 1,
+      "evaluated_set_count": 2,
+      "objective": {
+        "beat_role_diversity": 1,
+        "covered_asset_count_telemetry": 4,
+        "marginal_storyline_value": 0.26,
+        "quality_mean_sum": 0.7375
+      },
+      "objective_order": [
+        "MODEL_PROPOSED_STRUCTURE_VALID_CANDIDATES_ONLY",
+        "MINIMUM_VALUE_AND_POSITION_THRESHOLDS",
+        "TOTAL_MARGINAL_STORYLINE_VALUE",
+        "TRUSTED_QUALITY_MEAN",
+        "BEAT_ROLE_DIVERSITY",
+        "ASSET_COVERAGE_TELEMETRY_ONLY",
+        "DETERMINISTIC_ORDER_TIEBREAK"
+      ],
+      "pair_ledger": [],
+      "position_value_thresholds": [
+        0.52,
+        0.56,
+        0.6,
+        0.72
+      ],
+      "search_status": "EXACT_WITHIN_PREVIEW_POLICY",
+      "selected_candidate_ids": [
+        "d9f52e37-cfd0-5dfe-8f98-08c20bbef071"
+      ],
+      "target_note": "Three to four Chapters is a quality target, never an output quota."
+    },
+    "contains_hidden_reasoning": false,
+    "content_handoff": {
+      "additional_model_steps": 0,
+      "fact_validation_scope_unchanged": true,
+      "guidance_scope": "EDITORIAL_HINTS_NOT_FACT_EVIDENCE",
+      "media_comparison_inputs": [
+        {
+          "candidate_id": "d9f52e37-cfd0-5dfe-8f98-08c20bbef071",
+          "fact_ids": [
+            "e8bf2909-4978-56be-b96e-78efc8f38809",
+            "090eb05e-5a73-5d20-adff-2951bde6eed5",
+            "4a3f59e7-4ce8-5b4a-b110-394070fc764e",
+            "dff4c564-379f-5c21-ba5f-a5447d0218cf"
+          ],
+          "input_sha256": "17122d8184a9eb3c85a0bfa28597143b7a6faf170a8d3f12df9d441a3eb4e61e",
+          "observation_ids": [
+            "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+            "a699eb8a-edbd-56c2-8887-8710181b3bff",
+            "69de46d2-eebc-5585-8ae4-c160828cbca0",
+            "99375292-3e08-5422-a514-4a852976be86"
+          ],
+          "prompt_sha256": "1ec69c911562754f6aaf0e3c0f1e935bbe2378520b70050bb81d8c1862460d38"
+        }
+      ],
+      "policy_version": "DIARY_ONE_X02_CONTENT_BRIEF_V01",
+      "prepared_first_writer_input_sha256": "29e716143ed24c5663dfcef7bf241a24f5aa6bed14c2dbb2a9ba5245e307d8a1",
+      "prepared_first_writer_prompt_sha256": "127278a4a2387edb6e103e0df7d83f022ce7acec45c1a191b4fa41b31400fd6d",
+      "prepared_first_writer_scope": [
+        {
+          "candidate_id": "d9f52e37-cfd0-5dfe-8f98-08c20bbef071",
+          "fact_ids": [
+            "e8bf2909-4978-56be-b96e-78efc8f38809",
+            "090eb05e-5a73-5d20-adff-2951bde6eed5",
+            "4a3f59e7-4ce8-5b4a-b110-394070fc764e"
+          ],
+          "material_fact_refs": [
+            {
+              "fact_ids": [
+                "e8bf2909-4978-56be-b96e-78efc8f38809"
+              ],
+              "observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa"
+            },
+            {
+              "fact_ids": [
+                "090eb05e-5a73-5d20-adff-2951bde6eed5"
+              ],
+              "observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff"
+            },
+            {
+              "fact_ids": [
+                "4a3f59e7-4ce8-5b4a-b110-394070fc764e"
+              ],
+              "observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0"
+            }
+          ],
+          "memory_type": "CHAPTER"
+        },
+        {
+          "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+          "fact_ids": [
+            "bfd79480-8ebe-5b0b-bd42-88093be39c8c"
+          ],
+          "material_fact_refs": [
+            {
+              "fact_ids": [
+                "bfd79480-8ebe-5b0b-bd42-88093be39c8c"
+              ],
+              "observation_id": "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c"
+            }
+          ],
+          "memory_type": "AHA"
+        }
+      ]
+    },
+    "counts": {
+      "accepted_observation_count": 5,
+      "aha_candidate_count": 1,
+      "asset_count": 5,
+      "chapter_candidate_count": 1,
+      "failed_observation_count": 0,
+      "field_degraded_observation_count": 0,
+      "insufficient_evidence_observation_count": 0,
+      "moment_count": 2,
+      "published_preview_aha_count": 0,
+      "published_preview_chapter_count": 1,
+      "selected_aha_count_before_writer": 1,
+      "selected_chapter_count_before_writer": 1
+    },
+    "evidence_selection": {
+      "input_order_bias_prevention": true,
+      "selected": [
+        {
+          "asset_id": "7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00",
+          "media_kind": "PHOTO",
+          "reason_code": "PHOTO_SINGLE_MIDDLE_FRAME",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "selection_order": 0,
+          "source_asset_id": "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+          "source_timestamp_ms": null,
+          "window_count": 1,
+          "window_index": 0
+        },
+        {
+          "asset_id": "6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_6c8b8307-aef7-59f6-ae29-1e371b73b5a5_00",
+          "media_kind": "PHOTO",
+          "reason_code": "PHOTO_SINGLE_MIDDLE_FRAME",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "selection_order": 1,
+          "source_asset_id": "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+          "source_timestamp_ms": null,
+          "window_count": 1,
+          "window_index": 0
+        },
+        {
+          "asset_id": "49432a33-9e58-597d-bb65-1cdff0196d0a",
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_49432a33-9e58-597d-bb65-1cdff0196d0a_00",
+          "media_kind": "PHOTO",
+          "reason_code": "PHOTO_SINGLE_MIDDLE_FRAME",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "selection_order": 2,
+          "source_asset_id": "asset_49432a33-9e58-597d-bb65-1cdff0196d0a",
+          "source_timestamp_ms": null,
+          "window_count": 1,
+          "window_index": 0
+        },
+        {
+          "asset_id": "d2363f09-2943-5e3c-b9b1-b4c9edb20535",
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_d2363f09-2943-5e3c-b9b1-b4c9edb20535_00",
+          "media_kind": "PHOTO",
+          "reason_code": "PHOTO_SINGLE_MIDDLE_FRAME",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "selection_order": 3,
+          "source_asset_id": "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535",
+          "source_timestamp_ms": null,
+          "window_count": 1,
+          "window_index": 0
+        },
+        {
+          "asset_id": "ba970dad-651e-556b-8067-a1ab8f2f3935",
+          "canonical_offset_ms": 4500,
+          "frame_id": "frame_ba970dad-651e-556b-8067-a1ab8f2f3935_00",
+          "media_kind": "PHOTO",
+          "reason_code": "PHOTO_SINGLE_MIDDLE_FRAME",
+          "sample_role": "PHOTO_REPRESENTATIVE",
+          "selection_order": 4,
+          "source_asset_id": "asset_ba970dad-651e-556b-8067-a1ab8f2f3935",
+          "source_timestamp_ms": null,
+          "window_count": 1,
+          "window_index": 0
+        }
+      ],
+      "strategy": "PHOTO_ONE_FRAME_VIDEO_DURATION_AWARE_WINDOWS_IN_BOUNDED_DYNAMIC_BATCHES"
+    },
+    "observation_candidates": [
+      {
+        "compatibility_rule_id": "X02V02_EPISODE_HISTORIC_TOWN_WALK",
+        "degraded_fields": [],
+        "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+        "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+        "observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+        "reason_codes": [
+          "PER_ASSET_CONTRACT_PASSED"
+        ],
+        "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+        "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+        "source_asset_id": "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+        "terminal_status": "OBSERVED",
+        "validation_status": "PASSED"
+      },
+      {
+        "compatibility_rule_id": "X02V02_EPISODE_HISTORIC_TOWN_WALK",
+        "degraded_fields": [],
+        "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+        "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+        "observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff",
+        "reason_codes": [
+          "PER_ASSET_CONTRACT_PASSED"
+        ],
+        "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+        "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+        "source_asset_id": "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+        "terminal_status": "OBSERVED",
+        "validation_status": "PASSED"
+      },
+      {
+        "compatibility_rule_id": "X02V02_EPISODE_HISTORIC_TOWN_WALK",
+        "degraded_fields": [],
+        "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+        "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+        "observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0",
+        "reason_codes": [
+          "PER_ASSET_CONTRACT_PASSED"
+        ],
+        "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+        "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+        "source_asset_id": "asset_49432a33-9e58-597d-bb65-1cdff0196d0a",
+        "terminal_status": "OBSERVED",
+        "validation_status": "PASSED"
+      },
+      {
+        "compatibility_rule_id": "X02V02_EPISODE_HISTORIC_TOWN_WALK",
+        "degraded_fields": [],
+        "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+        "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+        "observation_id": "99375292-3e08-5422-a514-4a852976be86",
+        "reason_codes": [
+          "PER_ASSET_CONTRACT_PASSED"
+        ],
+        "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+        "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+        "source_asset_id": "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535",
+        "terminal_status": "OBSERVED",
+        "validation_status": "PASSED"
+      },
+      {
+        "compatibility_rule_id": "X02V02_EPISODE_HOME_LIFE",
+        "degraded_fields": [],
+        "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+        "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+        "observation_id": "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c",
+        "reason_codes": [
+          "PER_ASSET_CONTRACT_PASSED"
+        ],
+        "semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+        "semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+        "source_asset_id": "asset_ba970dad-651e-556b-8067-a1ab8f2f3935",
+        "terminal_status": "OBSERVED",
+        "validation_status": "PASSED"
+      }
+    ],
+    "observation_roles": [
+      {
+        "observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+        "reason_code": "GROUNDED_CONTENT_OR_EVENT_EVIDENCE",
+        "role": "KEEP",
+        "source_asset_id": "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d"
+      },
+      {
+        "observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff",
+        "reason_code": "GROUNDED_CONTENT_OR_EVENT_EVIDENCE",
+        "role": "KEEP",
+        "source_asset_id": "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5"
+      },
+      {
+        "observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0",
+        "reason_code": "GROUNDED_CONTENT_OR_EVENT_EVIDENCE",
+        "role": "KEEP",
+        "source_asset_id": "asset_49432a33-9e58-597d-bb65-1cdff0196d0a"
+      },
+      {
+        "observation_id": "99375292-3e08-5422-a514-4a852976be86",
+        "reason_code": "GROUNDED_CONTENT_OR_EVENT_EVIDENCE",
+        "role": "KEEP",
+        "source_asset_id": "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535"
+      },
+      {
+        "observation_id": "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c",
+        "reason_code": "GROUNDED_CONTENT_OR_EVENT_EVIDENCE",
+        "role": "KEEP",
+        "source_asset_id": "asset_ba970dad-651e-556b-8067-a1ab8f2f3935"
+      }
+    ],
+    "perception_batching": {
+      "attempts": [
+        {
+          "asset_count": 3,
+          "asset_ids": [
+            "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+            "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+            "asset_49432a33-9e58-597d-bb65-1cdff0196d0a"
+          ],
+          "attempt_id": "perception_attempt_001",
+          "attempt_kind": "ROOT",
+          "evidence_bytes": 38746,
+          "frame_count": 3,
+          "parent_attempt_id": null,
+          "provider_call_attempted": true,
+          "reason_code": "PERCEPTION_BATCH_VALIDATED",
+          "recovery_action": "NONE",
+          "status": "VALIDATED",
+          "terminal_unresolved_asset_ids": []
+        },
+        {
+          "asset_count": 2,
+          "asset_ids": [
+            "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535",
+            "asset_ba970dad-651e-556b-8067-a1ab8f2f3935"
+          ],
+          "attempt_id": "perception_attempt_002",
+          "attempt_kind": "ROOT",
+          "evidence_bytes": 25830,
+          "frame_count": 2,
+          "parent_attempt_id": null,
+          "provider_call_attempted": true,
+          "reason_code": "PERCEPTION_BATCH_VALIDATED",
+          "recovery_action": "NONE",
+          "status": "VALIDATED",
+          "terminal_unresolved_asset_ids": []
+        }
+      ],
+      "circuit_breaker_tripped": false,
+      "coverage_status": "COMPLETE",
+      "max_assets": 3,
+      "max_evidence_bytes": 4194304,
+      "max_frames": 18,
+      "model_call_attempt_count": 6,
+      "planned_batch_count": 2,
+      "policy": "V04_1_BOUNDED_ASSETS_FRAMES_BYTES_WITH_FAILURE_ISOLATION",
+      "run_max_model_call_attempts": 96,
+      "single_asset_retry_limit": 1,
+      "unresolved_asset_ids": []
+    },
+    "s10_aha_media": [
+      {
+        "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+        "final_media_count": 1,
+        "media": [
+          {
+            "asset_id": "ba970dad-651e-556b-8067-a1ab8f2f3935",
+            "evidence_frame_ids": [
+              "frame_ba970dad-651e-556b-8067-a1ab8f2f3935_00"
+            ],
+            "media_kind": "PHOTO",
+            "motifs": [
+              "home_life"
+            ],
+            "observation_id": "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c",
+            "preview_format": "PHOTO_EVIDENCE",
+            "quality_score": 0.75,
+            "role": "CORE",
+            "source_asset_id": "asset_ba970dad-651e-556b-8067-a1ab8f2f3935"
+          }
+        ],
+        "reason_codes": [
+          "SINGLE_EVENT_PEAK_MEDIA"
+        ]
+      }
+    ],
+    "s10_chapter_media": [
+      {
+        "candidate_content_unit_count": 4,
+        "candidate_id": "d9f52e37-cfd0-5dfe-8f98-08c20bbef071",
+        "display_selection": {
+          "candidate_membership_changed": false,
+          "comparison_attempted": true,
+          "comparison_frame_ids": [
+            "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00",
+            "frame_6c8b8307-aef7-59f6-ae29-1e371b73b5a5_00",
+            "frame_49432a33-9e58-597d-bb65-1cdff0196d0a_00",
+            "frame_d2363f09-2943-5e3c-b9b1-b4c9edb20535_00"
+          ],
+          "count_adjusted_to_display_contract": false,
+          "fallback_reason": "",
+          "model_reason": "Interface fixture; not a visual-quality judgement.",
+          "omitted_observation_ids": [
+            "99375292-3e08-5422-a514-4a852976be86"
+          ],
+          "policy_version": "DIARY_ONE_X02_CHAPTER_MEDIA_V01",
+          "ranked_observation_ids": [
+            "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+            "a699eb8a-edbd-56c2-8887-8710181b3bff",
+            "69de46d2-eebc-5585-8ae4-c160828cbca0",
+            "99375292-3e08-5422-a514-4a852976be86"
+          ],
+          "selected_observation_ids": [
+            "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+            "a699eb8a-edbd-56c2-8887-8710181b3bff",
+            "69de46d2-eebc-5585-8ae4-c160828cbca0"
+          ],
+          "selection_source": "MODEL_VISUAL_SELECTION"
+        },
+        "final_media_count": 3,
+        "hero_asset_id": "7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+        "media": [
+          {
+            "asset_id": "7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+            "evidence_frame_ids": [
+              "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00"
+            ],
+            "media_kind": "PHOTO",
+            "motifs": [
+              "historic_lane"
+            ],
+            "observation_id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+            "preview_format": "PHOTO_EVIDENCE",
+            "quality_score": 0.7,
+            "role": "HERO",
+            "source_asset_id": "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d"
+          },
+          {
+            "asset_id": "6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+            "evidence_frame_ids": [
+              "frame_6c8b8307-aef7-59f6-ae29-1e371b73b5a5_00"
+            ],
+            "media_kind": "PHOTO",
+            "motifs": [
+              "historic_lane"
+            ],
+            "observation_id": "a699eb8a-edbd-56c2-8887-8710181b3bff",
+            "preview_format": "PHOTO_EVIDENCE",
+            "quality_score": 0.75,
+            "role": "SUPPORT",
+            "source_asset_id": "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5"
+          },
+          {
+            "asset_id": "49432a33-9e58-597d-bb65-1cdff0196d0a",
+            "evidence_frame_ids": [
+              "frame_49432a33-9e58-597d-bb65-1cdff0196d0a_00"
+            ],
+            "media_kind": "PHOTO",
+            "motifs": [
+              "historic_lane"
+            ],
+            "observation_id": "69de46d2-eebc-5585-8ae4-c160828cbca0",
+            "preview_format": "PHOTO_EVIDENCE",
+            "quality_score": 0.7999999999999999,
+            "role": "SUPPORT",
+            "source_asset_id": "asset_49432a33-9e58-597d-bb65-1cdff0196d0a"
+          }
+        ],
+        "reason_codes": [
+          "THREE_TO_FIVE_DISPLAY_ONLY_MEMBERSHIP_PRESERVED",
+          "MODEL_VISUAL_SELECTION"
+        ]
+      }
+    ],
+    "scope_note": "Shows supplied evidence, model-visible structured outputs, deterministic gates, lineage, and reason codes. It does not expose or invent model chain-of-thought.",
+    "stage_statuses": [
+      {
+        "reason_codes": [
+          "APP_LIBRARY_BUNDLE_GATE_PASSED",
+          "SOURCE_ORDER_PRESERVED",
+          "ORIGINAL_MEDIA_NOT_UPLOADED"
+        ],
+        "stage": "S00_S02_INTAKE",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "ONE_TERMINAL_STATUS_PER_ASSET",
+          "PER_ASSET_FAILURE_ISOLATION",
+          "ONLY_EXPLICIT_ASSET_LOCAL_FAILURE_OR_HTTP_413_MAY_SPLIT",
+          "TIMEOUT_OR_HTTP_5XX_MAY_RETRY_ORIGINAL_BATCH_ONCE_WITHOUT_SPLIT",
+          "BOUNDED_SINGLE_ASSET_RETRY",
+          "V04_1_RUN_MODEL_CALL_CIRCUIT_BREAKER",
+          "VALID_GROUNDED_FACTS_SURVIVE_NONCRITICAL_FIELD_ERRORS",
+          "DIARY_ONE_X02_FACT_RETENTION_V01"
+        ],
+        "stage": "S04_OBSERVATION_LITE",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "ADJACENT_DUAL_EVIDENCE_LEDGER",
+          "JOIN_SPLIT_DEFER_DECISIONS"
+        ],
+        "stage": "S03_S05_CONTINUITY_BOUNDARY",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "EXACTLY_ONE_ROLE_PER_OBSERVATION"
+        ],
+        "stage": "S06_ROLE_ASSIGNMENT",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "MODEL_OWNED_CONTENT_GROUPING",
+          "STRUCTURE_AND_REFERENCE_CHECKS_NOT_SEMANTIC_VERIFICATION",
+          "TAGS_AND_IMPORT_ORDER_DO_NOT_OVERRIDE_MEMBERSHIP",
+          "NO_DETERMINISTIC_TAG_GROUP_FALLBACK",
+          "EVENT_AND_DISCOVERY_AHA_PATHS_SEARCHED"
+        ],
+        "stage": "S07_CANDIDATE_GENERATION",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "MODEL_GROUPS_WITH_EXISTING_VALUE_THRESHOLDS_NOT_QUALITY_VERIFIED",
+          "INVALID_CANDIDATES_EXCLUDED_BEFORE_OVERLAP",
+          "NO_OUTPUT_QUOTA",
+          "GROUNDED_AHA_SELECTED"
+        ],
+        "stage": "S08_S09_EDITORIAL_SET",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "FINAL_CHAPTER_MEDIA_THREE_TO_FIVE_NO_FILL_QUOTA",
+          "ONE_STATIC_PREVIEW_HERO",
+          "HQ_MATERIALIZATION_NOT_EXECUTED"
+        ],
+        "stage": "S10_MEDIA_EDITORIAL",
+        "status": "COMPLETED"
+      },
+      {
+        "reason_codes": [
+          "MODEL_NATURAL_COPY_WITH_FORMAT_AND_REFERENCE_CHECKS",
+          "DETERMINISTIC_ALLOWED_TITLE_GATE",
+          "BOUNDED_WRITER_RETRY",
+          "SAME_SELECTED_MEMORY_DETERMINISTIC_GROUNDED_FALLBACK",
+          "NO_WRITER_TIME_CANDIDATE_REPLACEMENT"
+        ],
+        "stage": "S11_GROUNDED_NARRATIVE",
+        "status": "COMPLETED_WITH_ITEM_BLOCKS"
+      },
+      {
+        "reason_codes": [
+          "NO_SILENT_CROSS_STAGE_REPAIR",
+          "UNSUPPORTED_COPY_OR_TAG_BLOCKED"
+        ],
+        "stage": "S12_FINAL_VALIDATION",
+        "status": "COMPLETED_WITH_ITEM_BLOCKS"
+      },
+      {
+        "reason_codes": [
+          "OUTSIDE_STAGED_WEB_PREVIEW"
+        ],
+        "stage": "S13_HQ_EXPORT",
+        "status": "NOT_EXECUTED"
+      }
+    ],
+    "trace_type": "AUDITABLE_STAGE_DECISION_EVIDENCE",
+    "writer_items": [
+      {
+        "attempt": 1,
+        "candidate_id": "d9f52e37-cfd0-5dfe-8f98-08c20bbef071",
+        "chapter_story_preview_target_visible_max": 48,
+        "draft_text": "交接占位文案。",
+        "draft_title": "交接样例",
+        "memory_type": "CHAPTER",
+        "reason_codes": [
+          "WRITER_FORMAT_AND_REFERENCES_PASSED"
+        ],
+        "required_sentence_count_max": 2,
+        "required_sentence_count_min": 1,
+        "required_title_visible_max": 12,
+        "required_title_visible_min": 2,
+        "sentence_count": 1,
+        "surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02",
+        "surface_source": "MODEL_WRITER",
+        "text_visible_characters": 7,
+        "title_visible_characters": 4,
+        "validation_scope": "FORMAT_AND_REFERENCES_ONLY_NOT_SEMANTIC_VERIFICATION",
+        "validation_status": "PASSED"
+      },
+      {
+        "attempt": 1,
+        "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+        "draft_text": "此处是用于检查长度失败路径的交接占位文本而不是真实文案。",
+        "draft_title": "交接样例",
+        "memory_type": "AHA",
+        "reason_codes": [
+          "AHA_MOMENT_LINE_INVALID"
+        ],
+        "required_sentence_count_max": 1,
+        "required_sentence_count_min": 1,
+        "required_text_visible_max": 20,
+        "sentence_count": 1,
+        "surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02",
+        "surface_source": "MODEL_WRITER",
+        "text_visible_characters": 28,
+        "title_visible_characters": 4,
+        "validation_status": "REJECTED"
+      },
+      {
+        "attempt": 2,
+        "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+        "draft_text": "此处是用于检查长度失败路径的交接占位文本而不是真实文案。",
+        "draft_title": "交接样例",
+        "memory_type": "AHA",
+        "reason_codes": [
+          "AHA_MOMENT_LINE_INVALID"
+        ],
+        "required_sentence_count_max": 1,
+        "required_sentence_count_min": 1,
+        "required_text_visible_max": 20,
+        "sentence_count": 1,
+        "surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02",
+        "surface_source": "MODEL_WRITER",
+        "text_visible_characters": 28,
+        "title_visible_characters": 4,
+        "validation_status": "REJECTED"
+      },
+      {
+        "attempt": 3,
+        "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+        "memory_type": "AHA",
+        "reason_codes": [
+          "DETERMINISTIC_FALLBACK_NOT_PROVABLY_SAFE"
+        ],
+        "surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02",
+        "surface_source": "DETERMINISTIC_GROUNDED_FALLBACK",
+        "validation_status": "REJECTED"
+      },
+      {
+        "attempt": 3,
+        "candidate_id": "4584ff17-5102-5d4a-91d5-1c71582d3f27",
+        "memory_type": "AHA",
+        "reason_codes": [
+          "WRITER_ITEM_MISSING"
+        ],
+        "surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02",
+        "surface_source": "DETERMINISTIC_GROUNDED_FALLBACK",
+        "validation_status": "REJECTED"
+      }
+    ]
+  },
+  "delivery_state": "READY_WITH_ITEM_BLOCKS",
+  "evaluation_run_mode": "FRESH_FULL_RUN",
+  "experiment": "X02_STAGED_REAL_MEDIA_PREVIEW",
+  "experimental": true,
+  "field_degradation_contract_sha256": "310156a23edb7f5e8d898862824f30b68376c2c5fdb0d24ad6b857666ef63117",
+  "field_degradation_contract_version": "DIARY_ONE_X02_FIELD_DEGRADATION_V01",
+  "leaderboard_eligible": false,
+  "moments": [
+    {
+      "activity_codes": [
+        "WALKING"
+      ],
+      "asset_ids": [
+        "7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+        "6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+        "49432a33-9e58-597d-bb65-1cdff0196d0a",
+        "d2363f09-2943-5e3c-b9b1-b4c9edb20535"
+      ],
+      "episode_codes": [
+        "HISTORIC_TOWN_WALK"
+      ],
+      "id": "08518a6d-2c47-5d42-921b-0910308d4a5b",
+      "observation_ids": [
+        "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+        "a699eb8a-edbd-56c2-8887-8710181b3bff",
+        "69de46d2-eebc-5585-8ae4-c160828cbca0",
+        "99375292-3e08-5422-a514-4a852976be86"
+      ],
+      "roles": [
+        "KEEP",
+        "KEEP",
+        "KEEP",
+        "KEEP"
+      ],
+      "sequence_index": 0,
+      "setting_codes": [
+        "HISTORIC_STREET"
+      ],
+      "source_asset_ids": [
+        "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+        "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+        "asset_49432a33-9e58-597d-bb65-1cdff0196d0a",
+        "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535"
+      ],
+      "time_label": "第1–4项"
+    },
+    {
+      "activity_codes": [
+        "OTHER"
+      ],
+      "asset_ids": [
+        "ba970dad-651e-556b-8067-a1ab8f2f3935"
+      ],
+      "episode_codes": [
+        "HOME_LIFE"
+      ],
+      "id": "85b1a131-85d8-5945-9fe5-fe0a854cb3ee",
+      "observation_ids": [
+        "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c"
+      ],
+      "roles": [
+        "KEEP"
+      ],
+      "sequence_index": 1,
+      "setting_codes": [
+        "HOME"
+      ],
+      "source_asset_ids": [
+        "asset_ba970dad-651e-556b-8067-a1ab8f2f3935"
+      ],
+      "time_label": "第5项"
+    }
+  ],
+  "observation_semantic_contract_sha256": "75f898d7b6fccbe1d3f831f97f772c27eeb74dd474b031c5fa660f782079635e",
+  "observation_semantic_contract_version": "DIARY_ONE_X02_OBSERVATION_COMPATIBILITY_V02",
+  "observations": [
+    {
+      "activity_code": "WALKING",
+      "asset_id": "7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+      "degraded_fields": [],
+      "episode_code": "HISTORIC_TOWN_WALK",
+      "event_kind": "NONE",
+      "event_salience": "NONE",
+      "evidence_frame_ids": [
+        "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00"
+      ],
+      "facts": [
+        {
+          "evidence_frame_ids": [
+            "frame_7212185e-1be2-5e33-87e1-8bc7c8eedb5d_00"
+          ],
+          "fact_id": "e8bf2909-4978-56be-b96e-78efc8f38809",
+          "support_grade": "STRONG",
+          "text": "交接占位事实00。"
+        }
+      ],
+      "id": "23f3edde-a563-5e9c-a7a3-96fc115a5afa",
+      "limitations": [],
+      "media_kind": "PHOTO",
+      "motifs": [
+        "historic_lane"
+      ],
+      "quality_score": 0.7,
+      "setting_code": "HISTORIC_STREET",
+      "source_asset_id": "asset_7212185e-1be2-5e33-87e1-8bc7c8eedb5d",
+      "status": "OBSERVED",
+      "subject_codes": [
+        "HISTORIC_ARCHITECTURE"
+      ]
+    },
+    {
+      "activity_code": "WALKING",
+      "asset_id": "6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+      "degraded_fields": [],
+      "episode_code": "HISTORIC_TOWN_WALK",
+      "event_kind": "NONE",
+      "event_salience": "NONE",
+      "evidence_frame_ids": [
+        "frame_6c8b8307-aef7-59f6-ae29-1e371b73b5a5_00"
+      ],
+      "facts": [
+        {
+          "evidence_frame_ids": [
+            "frame_6c8b8307-aef7-59f6-ae29-1e371b73b5a5_00"
+          ],
+          "fact_id": "090eb05e-5a73-5d20-adff-2951bde6eed5",
+          "support_grade": "STRONG",
+          "text": "交接占位事实01。"
+        }
+      ],
+      "id": "a699eb8a-edbd-56c2-8887-8710181b3bff",
+      "limitations": [],
+      "media_kind": "PHOTO",
+      "motifs": [
+        "historic_lane"
+      ],
+      "quality_score": 0.75,
+      "setting_code": "HISTORIC_STREET",
+      "source_asset_id": "asset_6c8b8307-aef7-59f6-ae29-1e371b73b5a5",
+      "status": "OBSERVED",
+      "subject_codes": [
+        "HISTORIC_ARCHITECTURE"
+      ]
+    },
+    {
+      "activity_code": "WALKING",
+      "asset_id": "49432a33-9e58-597d-bb65-1cdff0196d0a",
+      "degraded_fields": [],
+      "episode_code": "HISTORIC_TOWN_WALK",
+      "event_kind": "NONE",
+      "event_salience": "NONE",
+      "evidence_frame_ids": [
+        "frame_49432a33-9e58-597d-bb65-1cdff0196d0a_00"
+      ],
+      "facts": [
+        {
+          "evidence_frame_ids": [
+            "frame_49432a33-9e58-597d-bb65-1cdff0196d0a_00"
+          ],
+          "fact_id": "4a3f59e7-4ce8-5b4a-b110-394070fc764e",
+          "support_grade": "STRONG",
+          "text": "交接占位事实02。"
+        }
+      ],
+      "id": "69de46d2-eebc-5585-8ae4-c160828cbca0",
+      "limitations": [],
+      "media_kind": "PHOTO",
+      "motifs": [
+        "historic_lane"
+      ],
+      "quality_score": 0.7999999999999999,
+      "setting_code": "HISTORIC_STREET",
+      "source_asset_id": "asset_49432a33-9e58-597d-bb65-1cdff0196d0a",
+      "status": "OBSERVED",
+      "subject_codes": [
+        "HISTORIC_ARCHITECTURE"
+      ]
+    },
+    {
+      "activity_code": "WALKING",
+      "asset_id": "d2363f09-2943-5e3c-b9b1-b4c9edb20535",
+      "degraded_fields": [],
+      "episode_code": "HISTORIC_TOWN_WALK",
+      "event_kind": "NONE",
+      "event_salience": "NONE",
+      "evidence_frame_ids": [
+        "frame_d2363f09-2943-5e3c-b9b1-b4c9edb20535_00"
+      ],
+      "facts": [
+        {
+          "evidence_frame_ids": [
+            "frame_d2363f09-2943-5e3c-b9b1-b4c9edb20535_00"
+          ],
+          "fact_id": "dff4c564-379f-5c21-ba5f-a5447d0218cf",
+          "support_grade": "STRONG",
+          "text": "交接占位事实03。"
+        }
+      ],
+      "id": "99375292-3e08-5422-a514-4a852976be86",
+      "limitations": [],
+      "media_kind": "PHOTO",
+      "motifs": [
+        "historic_lane"
+      ],
+      "quality_score": 0.7,
+      "setting_code": "HISTORIC_STREET",
+      "source_asset_id": "asset_d2363f09-2943-5e3c-b9b1-b4c9edb20535",
+      "status": "OBSERVED",
+      "subject_codes": [
+        "HISTORIC_ARCHITECTURE"
+      ]
+    },
+    {
+      "activity_code": "OTHER",
+      "asset_id": "ba970dad-651e-556b-8067-a1ab8f2f3935",
+      "degraded_fields": [],
+      "episode_code": "HOME_LIFE",
+      "event_kind": "DISCOVERY",
+      "event_salience": "HIGH",
+      "evidence_frame_ids": [
+        "frame_ba970dad-651e-556b-8067-a1ab8f2f3935_00"
+      ],
+      "facts": [
+        {
+          "evidence_frame_ids": [
+            "frame_ba970dad-651e-556b-8067-a1ab8f2f3935_00"
+          ],
+          "fact_id": "bfd79480-8ebe-5b0b-bd42-88093be39c8c",
+          "support_grade": "STRONG",
+          "text": "仅用于交接结构检查的占位文本不代表任何真实素材或观察事实。"
+        }
+      ],
+      "id": "4e8bbe2a-3b4f-53b9-a162-93d5aedae69c",
+      "limitations": [],
+      "media_kind": "PHOTO",
+      "motifs": [
+        "home_life"
+      ],
+      "quality_score": 0.75,
+      "setting_code": "HOME",
+      "source_asset_id": "asset_ba970dad-651e-556b-8067-a1ab8f2f3935",
+      "status": "OBSERVED",
+      "subject_codes": [
+        "OTHER"
+      ]
+    }
+  ],
+  "output_mode": "CHAPTER_DAY",
+  "production_ready": false,
+  "schema_version": "DIARY_ONE_X02_STAGED_PREVIEW_V04_1",
+  "selected_memory_outcomes": [
+    {
+      "media_state": "S10_MEDIA_READY",
+      "memory_id": "29155427-962d-5ca5-bc73-e76416a64cbd",
+      "memory_type": "CHAPTER",
+      "selection_state": "S09_SELECTED",
+      "surface_state": "MODEL_SURFACE_VERIFIED",
+      "visibility_state": "VISIBLE_PREVIEW"
+    },
+    {
+      "media_state": "S10_MEDIA_READY",
+      "memory_id": "837b6c3f-60ca-53ad-82c6-1b8217260e13",
+      "memory_type": "AHA",
+      "selection_state": "S09_SELECTED",
+      "surface_state": "COPY_BLOCKED",
+      "visibility_state": "DIAGNOSTIC_ONLY"
+    }
+  ],
+  "semantic_day_state": "CHAPTER_DAY",
+  "session_id": "020b6d41-7df2-5ee2-944d-cf1ffeefcde6",
+  "storyline_contract_sha256": "21b3d7e404bc0209cd99d062ecc493e769d13517603bae913c19eb7474d99cca",
+  "storyline_contract_version": "DIARY_ONE_X02_STORYLINE_V03",
+  "time_reliability": {
+    "capture_time_reliable": false,
+    "interval_reliable": false,
+    "timezone_reliable": false
+  },
+  "timeline_basis": "SYNTHETIC_SEQUENCE_ONLY",
+  "timeline_date": null,
+  "trace": {
+    "asset_count": 5,
+    "cross_run_semantic_cache_used": false,
+    "estimated_cost_usd": 0.0,
+    "evaluation_run_mode": "FRESH_FULL_RUN",
+    "evidence_frame_count": 5,
+    "evidence_profile_version": "PHONE_TEST_DURATION_WINDOWS_V01",
+    "execution_mode": "STAGED_REAL_MEDIA_PREVIEW_NOT_PRODUCTION",
+    "input_bundle_version": "DIARY_ONE_APP_LIBRARY_BUNDLE_V03",
+    "input_tokens": 0,
+    "latency_seconds": 0.0,
+    "model": "codex-app-handoff-placeholder-only-r1",
+    "model_call_attempted_count": 6,
+    "model_call_circuit_breaker_tripped": false,
+    "model_call_completed_count": 0,
+    "model_call_failed_count": 0,
+    "model_calls": 0,
+    "model_evidence_bytes": 116237,
+    "model_frame_count": 9,
+    "originals_uploaded": 0,
+    "output_tokens": 0,
+    "pipeline_version": "X02_STAGED_REAL_MEDIA_PREVIEW_V04_1",
+    "provider": "fixture",
+    "request_id": "request-6",
+    "request_ids": [
+      "request-1",
+      "request-2",
+      "request-3",
+      "request-4",
+      "request-5",
+      "request-6"
+    ],
+    "run_id": "a48af01e-5c9e-4a74-a64f-a9c1736ef786",
+    "run_max_model_call_attempts": 96,
+    "s13_status": "NOT_EXECUTED_IN_WEB_PREVIEW",
+    "stage_metric_scope": "Measured staged-preview work. Tokens and cost are attributed to the exact model call that incurred them; deterministic stages report zero model usage.",
+    "stage_metrics": [
+      {
+        "duration_ms": 0.371,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S00_S02_BUNDLE_LOAD"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r1",
+        "model_calls": 0,
+        "model_frame_count": 3,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-1",
+        "stage": "S04_PERCEPTION_BATCH_001"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r1",
+        "model_calls": 0,
+        "model_frame_count": 2,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-2",
+        "stage": "S04_PERCEPTION_BATCH_002"
+      },
+      {
+        "duration_ms": 0.071,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S04_DETERMINISTIC_VALIDATION"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r1",
+        "model_calls": 0,
+        "model_frame_count": 0,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-3",
+        "stage": "S05_S07_STRUCTURE_PROPOSAL"
+      },
+      {
+        "duration_ms": 0.097,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S03_S07_DETERMINISTIC_STRUCTURE"
+      },
+      {
+        "duration_ms": 0.036,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S08_S09_SET_SELECTION"
+      },
+      {
+        "duration_ms": 0.122,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S10_MEDIA_EDITORIAL"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r1",
+        "model_calls": 0,
+        "model_frame_count": 4,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-4",
+        "stage": "S10_CHAPTER_VISUAL_SELECTION_01"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r1",
+        "model_calls": 0,
+        "model_frame_count": 0,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-5",
+        "stage": "S11_WRITER_ATTEMPT_1"
+      },
+      {
+        "call_status": "COMPLETED",
+        "duration_ms": 0.0,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model": "codex-app-handoff-placeholder-only-r1",
+        "model_calls": 0,
+        "model_frame_count": 0,
+        "output_tokens": 0,
+        "pricing_basis": "SYNTHETIC_ZERO_COST_NO_PROVIDER_CALL",
+        "provider": "fixture",
+        "request_id": "request-6",
+        "stage": "S11_WRITER_ATTEMPT_2"
+      },
+      {
+        "duration_ms": 0.083,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S11_DETERMINISTIC_VALIDATION"
+      },
+      {
+        "duration_ms": 0.017,
+        "estimated_cost_usd": 0.0,
+        "input_tokens": 0,
+        "model_calls": 0,
+        "output_tokens": 0,
+        "stage": "S12_FINAL_VALIDATION"
+      }
+    ],
+    "total_duration_ms": 1.242,
+    "uploaded_bytes": 64576
+  },
+  "unresolved_asset_ids": [],
+  "validation_scope": "STAGED_PREVIEW_ONLY",
+  "writer_surface_policy_version": "DIARY_ONE_X02_WRITER_SURFACE_V02"
+}

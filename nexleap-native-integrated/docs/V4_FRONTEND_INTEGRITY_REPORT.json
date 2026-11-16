@@ -1,0 +1,19 @@
+{
+  "source_file_count": 982,
+  "source_changed": [],
+  "approved_ui_files_checked": 237,
+  "approved_ui_changed": [],
+  "integration_existing_files_changed": [
+    "Configurations/NexleapLaunchInfo.plist",
+    "DiaryOne/Domain/RawAsset.swift",
+    "DiaryOne/Infrastructure/PhotoLibrary/PhotoLibraryImportService.swift",
+    "DiaryOneInternal/DiaryOneInternalApp.swift",
+    "DiaryOneInternal/InternalMaterialImportView.swift",
+    "README.md"
+  ],
+  "unexpected_changes": [],
+  "import_page_structure_unchanged": true,
+  "xcode_project_unchanged": true,
+  "native_build_verified": false,
+  "live_cloud_chain_verified": false
+}

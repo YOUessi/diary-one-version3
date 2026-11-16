@@ -1,0 +1,4 @@
+// Explicit build input for the integrated internal app and its tests.
+#include "NexleapLaunch.xcconfig"
+#include? "../Pods/Target Support Files/Pods-DiaryOneInternal/Pods-DiaryOneInternal.debug.xcconfig"
+#include? "NativeIdentity.generated.xcconfig"

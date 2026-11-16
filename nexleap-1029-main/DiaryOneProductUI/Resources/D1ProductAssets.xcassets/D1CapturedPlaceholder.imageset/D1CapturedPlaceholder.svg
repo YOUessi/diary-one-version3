@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="82" height="72" viewBox="0 0 82 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Captured 1">
+<g clip-path="url(#clip0_0_40)">
+<path d="M0 12C0 5.37258 5.37258 0 12 0H70C76.6274 0 82 5.37258 82 12V60C82 66.6274 76.6274 72 70 72H12C5.37258 72 0 66.6274 0 60V12Z" fill="#ECE9E3"/>
+<circle id="Ellipse" cx="61" cy="18" r="9" fill="#F3E6D8"/>
+<ellipse id="Ellipse_2" opacity="0.62" cx="41" cy="70" rx="49" ry="27" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_40">
+<path d="M0 12C0 5.37258 5.37258 0 12 0H70C76.6274 0 82 5.37258 82 12V60C82 66.6274 76.6274 72 70 72H12C5.37258 72 0 66.6274 0 60V12Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

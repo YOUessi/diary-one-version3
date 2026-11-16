@@ -1,0 +1,47 @@
+/* 053: restrained Device composition. Only Device and its firmware preview change. */
+.phone .device-page-053{display:flex;flex-direction:column;gap:0;min-height:0;padding:0 20px 112px}
+.phone .device-page-053 .device-heading{height:40px;min-height:40px;margin:0;align-items:center}
+.phone .device-page-053 .device-heading h1{font-size:30px;line-height:38px;font-weight:600;letter-spacing:-.5px}
+.phone .product-hero-053{display:flex;flex-direction:column;align-items:center;gap:0;padding:12px 0 20px;margin:0;flex:none}
+.phone .product-hero-053 .product-render{display:block;position:static;width:100%;height:190px;object-fit:contain;margin:0 0 6px;pointer-events:none}
+.phone .product-hero-053 .device-status-row{margin:0;min-height:44px}
+.phone .product-hero-053 .device-status-row button{font-size:12px;line-height:18px;min-height:44px}
+.phone .product-hero-053 .device-status-row .icon,.phone .product-hero-053 .device-status-row .icon svg{width:16px;height:16px}
+.phone .product-hero-053 .product-name{width:100%;margin:0}
+.phone .product-hero-053 .product-name h2{margin:0;font-size:22px;line-height:28px;font-weight:600;letter-spacing:-.25px}
+.phone .device-page-053 .connection-card-053{display:grid;gap:10px;margin:0;padding:16px;background:var(--raised);border-radius:14px}
+.phone .connection-card-053 h3{margin:0;font-size:17px;line-height:22px;font-weight:600;letter-spacing:-.1px}
+.phone .connection-card-053 p{margin:0;font-size:14px;line-height:21px;font-weight:400;letter-spacing:0;color:var(--secondary)}
+.phone .connection-card-053 .sync-summary p{margin-top:5px}
+.phone .connection-card-053 .primary,.phone .connection-card-053 .secondary-button{min-height:44px;font-size:14px;line-height:20px;font-weight:500;padding:12px 16px;border-radius:10px}
+.phone .connection-card-053 .sync-error{color:var(--danger)}
+.phone .connection-card-053 .sync-done{padding:4px 0;font-size:13px;line-height:18px}
+.phone .connection-card-053 .sync-progress>div{font-size:12px;line-height:18px}
+.phone .device-page-053 .storage-inline-053{margin:16px 0 12px;gap:24px}
+.phone .device-page-053 .device-controls-053{border-top:1px solid var(--border);margin:0;padding:0}
+.phone .device-controls-053 .switch-row,.phone .device-controls-053 .list-row{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:48px;margin:0;padding:0;background:transparent;border:0;border-radius:0;font-size:14px;line-height:20px;font-weight:400;text-align:left}
+.phone .device-controls-053 .list-row{border-top:1px solid var(--border)}
+.phone .device-controls-053 .accessory{font-size:12px;line-height:18px}
+.phone .device-controls-053 .accessory .icon,.phone .device-controls-053 .accessory svg{width:14px;height:14px}
+.phone .device-controls-053 .switch-right>span:first-child{display:none}
+.phone .device-controls-053 .switch{width:36px;height:22px;padding:2px}
+.phone .device-controls-053 .switch:after{width:18px;height:18px}
+.phone .device-page-053 .import-test-button{align-self:center;margin:8px 0 0;padding:12px 8px;min-height:44px;background:none;border:0;color:var(--secondary);font-size:12px;line-height:18px;font-weight:400;text-decoration:none}
+.phone .device-page-053 .firmware-footer-053{margin:6px 0 0;text-align:center;color:var(--secondary);font-size:11px;line-height:16px;font-weight:400;letter-spacing:0}
+.phone .firmware-footer-053 span{font-variant-numeric:tabular-nums;margin-left:3px}
+.phone .device-warning-053{margin:0 0 10px;color:var(--warning-ink);font-size:12px;line-height:18px}
+.phone .firmware-sheet-053 .modal-panel{padding:28px 20px 26px;max-height:65%;border-radius:22px 22px 0 0}
+.phone .firmware-sheet-053 .modal-heading{margin-bottom:14px}
+.phone .firmware-sheet-053 .modal-heading h2{font-size:18px;line-height:24px;font-weight:600}
+.phone .firmware-preview-053{display:grid;gap:18px}
+.phone .firmware-installed-053{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--border);font-size:13px;line-height:18px;color:var(--secondary)}
+.phone .firmware-installed-053 strong{font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+.phone .firmware-sheet-053 .modal-copy{font-size:14px;line-height:21px}
+.phone .firmware-stage-053{min-height:42px}
+.phone .firmware-stage-053 p{font-size:13px;line-height:20px;color:var(--secondary)}
+.phone .firmware-stage-053 strong{float:right;font-weight:500;font-variant-numeric:tabular-nums;color:var(--ink)}
+.phone .firmware-stage-053 progress{display:block;width:100%;height:3px;margin-top:8px;accent-color:var(--ink);background:var(--border);border:0;border-radius:3px}
+.phone .firmware-stage-053 progress::-webkit-progress-bar{background:var(--border);border-radius:3px}
+.phone .firmware-stage-053 progress::-webkit-progress-value{background:var(--ink);border-radius:3px}
+.phone .firmware-sheet-053 .primary{font-size:14px;line-height:20px;font-weight:500;min-height:44px;padding:12px 16px;border-radius:10px}
+.phone[lang="zh-CN"] .device-page-053 .device-heading h1,.phone[lang="zh-CN"] .connection-card-053 h3{letter-spacing:0}

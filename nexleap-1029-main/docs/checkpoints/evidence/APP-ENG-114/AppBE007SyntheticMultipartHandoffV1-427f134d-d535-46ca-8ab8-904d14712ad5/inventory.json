@@ -1,0 +1,22 @@
+{
+  "artifact_kind": "AppBE007SyntheticMultipartHandoffInventoryV1",
+  "complete": true,
+  "files": [
+    {
+      "bytes": 79,
+      "path": "content_type.txt",
+      "sha256": "eea1cb67f2c24a0838d5cac6d5eef0f64d1e1b365ac1387a4a971a157d2a8d7f"
+    },
+    {
+      "bytes": 10873,
+      "path": "meta.json",
+      "sha256": "4f21d0f3e27260d9ce1066e0282122fc6405116cfcb329144673e353c066f049"
+    },
+    {
+      "bytes": 31482,
+      "path": "request.multipart",
+      "sha256": "339f51f0414912ed95507151a9af70032a1a27357d7393850c928abdc01c804f"
+    }
+  ],
+  "self_excluding": true
+}

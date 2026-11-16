@@ -1,0 +1,14 @@
+name: Xcode Project Guard
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  verify-project-authority:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Verify accepted Xcode project structure
+        run: ./scripts/check_xcode_project_guard.sh

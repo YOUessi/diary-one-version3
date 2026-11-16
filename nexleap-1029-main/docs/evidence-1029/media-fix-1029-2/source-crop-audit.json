@@ -1,0 +1,122 @@
+{
+  "scope": "Leading two seconds of each packaged MP4; not an exhaustive per-frame audit",
+  "files": [
+    {
+      "file": "recap.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 720x1280 [SAR 1:1 DAR 9:16], 5304 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+      ],
+      "crop": [
+        "crop=720:1280:0:0"
+      ]
+    },
+    {
+      "file": "assets/citywalk/live-01.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5926 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/citywalk/live-02.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/bt470bg/bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 11251 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/citywalk/video-01.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/bt470bg/bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 12867 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/citywalk/hero.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5715 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/cycling/live-01.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 28824 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/cycling/live-02.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 16852 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/cycling/video-01.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 15941 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/cycling/hero.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 27294 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/hiking/live-01.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 30141 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/hiking/live-02.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 9000 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/hiking/video-01.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 12069 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    },
+    {
+      "file": "assets/hiking/hero.mp4",
+      "video": [
+        "Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 8345 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+      ],
+      "crop": [
+        "crop=1080:1920:0:0"
+      ]
+    }
+  ]
+}

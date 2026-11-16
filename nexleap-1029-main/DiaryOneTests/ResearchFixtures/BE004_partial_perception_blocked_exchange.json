@@ -1,0 +1,279 @@
+{
+  "algorithm_functions_executed": true,
+  "algorithm_state": {
+    "coverage_status": "PARTIAL_UNRESOLVED",
+    "delivery_state": "PIPELINE_BLOCKED",
+    "semantic_day_state": "UNRESOLVED_DAY"
+  },
+  "artifact_kind": "BE004_R2_IN_PROCESS_FIXTURE_EXCHANGE_V1",
+  "attempt": {
+    "body": {
+      "admission_state": "ACCEPTED",
+      "cancel_effect": "NONE",
+      "cancel_requested": false,
+      "client_attempt_id": "c82b1680-9598-40b7-82a8-fe6c3c41a9ef",
+      "contract_id": "diary_one_jobs_draft_v0.1",
+      "error_code": null,
+      "job_id": "72388726-8247-47a4-aeb5-bfdd6a1fb7c5",
+      "principal_id": "be004-fixture-principal-001",
+      "revision": 2,
+      "service_scope_id": "be004-r2-fixture-scope-001"
+    },
+    "headers": {
+      "Cache-Control": "no-store"
+    },
+    "status": 200
+  },
+  "completed_job": {
+    "body": {
+      "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+      "cancel_effect": "NONE",
+      "cancel_requested": false,
+      "client_attempt_id": "c82b1680-9598-40b7-82a8-fe6c3c41a9ef",
+      "contract_id": "diary_one_jobs_draft_v0.1",
+      "error_code": null,
+      "external_effect_state": "POSSIBLY_INCURRED",
+      "input_manifest_sha256": "8978cee73fcde146ca26451cc2cfb7467d06a7692ef7b74b559b93f752658f24",
+      "job_id": "72388726-8247-47a4-aeb5-bfdd6a1fb7c5",
+      "principal_id": "be004-fixture-principal-001",
+      "processing_profile_id": "be004_r2_v163_fixture_v1",
+      "result": {
+        "byte_count": 57654,
+        "schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+        "sha256": "7986f1f9075ee359488ccf880ce2182182334b7aed415d049118f019f009c8f7"
+      },
+      "revision": 3,
+      "service_scope_id": "be004-r2-fixture-scope-001",
+      "state": "COMPLETED"
+    },
+    "headers": {
+      "Cache-Control": "no-store"
+    },
+    "status": 200
+  },
+  "completed_job_not_dispatched_again": true,
+  "configuration": {
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "contract_id": "diary_one_jobs_draft_v0.1",
+    "deployment_id": "be004-r2-offline-001",
+    "max_active_attempts": 4,
+    "max_context_bytes": 8192,
+    "max_input_bytes": 262144,
+    "max_result_bytes": 1048576,
+    "max_stored_bytes": 16777216,
+    "processing_profile_id": "be004_r2_v163_fixture_v1",
+    "result_schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+    "service_scope_id": "be004-r2-fixture-scope-001"
+  },
+  "dispatch_witness": [
+    {
+      "fixture_only": true,
+      "job_id": "72388726-8247-47a4-aeb5-bfdd6a1fb7c5"
+    }
+  ],
+  "network_listener": false,
+  "not_http_capture": true,
+  "not_phone_test": true,
+  "post_202": {
+    "body": {
+      "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+      "cancel_effect": "NONE",
+      "cancel_requested": false,
+      "client_attempt_id": "c82b1680-9598-40b7-82a8-fe6c3c41a9ef",
+      "contract_id": "diary_one_jobs_draft_v0.1",
+      "error_code": null,
+      "external_effect_state": "NOT_STARTED",
+      "input_manifest_sha256": "8978cee73fcde146ca26451cc2cfb7467d06a7692ef7b74b559b93f752658f24",
+      "job_id": "72388726-8247-47a4-aeb5-bfdd6a1fb7c5",
+      "principal_id": "be004-fixture-principal-001",
+      "processing_profile_id": "be004_r2_v163_fixture_v1",
+      "replayed": false,
+      "result": null,
+      "revision": 1,
+      "service_scope_id": "be004-r2-fixture-scope-001",
+      "state": "QUEUED"
+    },
+    "headers": {
+      "Cache-Control": "no-store"
+    },
+    "status": 202
+  },
+  "queued_job": {
+    "body": {
+      "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+      "cancel_effect": "NONE",
+      "cancel_requested": false,
+      "client_attempt_id": "c82b1680-9598-40b7-82a8-fe6c3c41a9ef",
+      "contract_id": "diary_one_jobs_draft_v0.1",
+      "error_code": null,
+      "external_effect_state": "NOT_STARTED",
+      "input_manifest_sha256": "8978cee73fcde146ca26451cc2cfb7467d06a7692ef7b74b559b93f752658f24",
+      "job_id": "72388726-8247-47a4-aeb5-bfdd6a1fb7c5",
+      "principal_id": "be004-fixture-principal-001",
+      "processing_profile_id": "be004_r2_v163_fixture_v1",
+      "result": null,
+      "revision": 1,
+      "service_scope_id": "be004-r2-fixture-scope-001",
+      "state": "QUEUED"
+    },
+    "headers": {
+      "Cache-Control": "no-store"
+    },
+    "status": 200
+  },
+  "raw_result_reencoded": false,
+  "real_model_calls": 0,
+  "replay_200": {
+    "body": {
+      "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+      "cancel_effect": "NONE",
+      "cancel_requested": false,
+      "client_attempt_id": "c82b1680-9598-40b7-82a8-fe6c3c41a9ef",
+      "contract_id": "diary_one_jobs_draft_v0.1",
+      "error_code": null,
+      "external_effect_state": "POSSIBLY_INCURRED",
+      "input_manifest_sha256": "8978cee73fcde146ca26451cc2cfb7467d06a7692ef7b74b559b93f752658f24",
+      "job_id": "72388726-8247-47a4-aeb5-bfdd6a1fb7c5",
+      "principal_id": "be004-fixture-principal-001",
+      "processing_profile_id": "be004_r2_v163_fixture_v1",
+      "replayed": true,
+      "result": {
+        "byte_count": 57654,
+        "schema_sha256": "10f8c36cc0548873cc7a1c88cd8216da167fbb6f05ac9bd83768f61729679b13",
+        "sha256": "7986f1f9075ee359488ccf880ce2182182334b7aed415d049118f019f009c8f7"
+      },
+      "revision": 3,
+      "service_scope_id": "be004-r2-fixture-scope-001",
+      "state": "COMPLETED"
+    },
+    "headers": {
+      "Cache-Control": "no-store"
+    },
+    "status": 200
+  },
+  "request_context": {
+    "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+    "client_attempt_id": "c82b1680-9598-40b7-82a8-fe6c3c41a9ef",
+    "contract_id": "diary_one_jobs_draft_v0.1",
+    "manifest_sha256": "8978cee73fcde146ca26451cc2cfb7467d06a7692ef7b74b559b93f752658f24",
+    "parts": [
+      {
+        "byte_count": 6927,
+        "relative_path": "bundle.json",
+        "sha256": "8978cee73fcde146ca26451cc2cfb7467d06a7692ef7b74b559b93f752658f24"
+      },
+      {
+        "byte_count": 13444,
+        "relative_path": "evidence/1a21a775-f95e-5700-aed6-9a9c3e988124.jpg",
+        "sha256": "213cd1541664e356eb4227dbb88b4b9142f348cbd79bd0a1fb5a34b602201bfe"
+      },
+      {
+        "byte_count": 13479,
+        "relative_path": "evidence/1dc11670-5a3c-52e6-b617-87ac685458bf.jpg",
+        "sha256": "032302f654fda288d151b7b0a63584f08ffe0f72b8b4eb159d42a021d5fa600e"
+      },
+      {
+        "byte_count": 13311,
+        "relative_path": "evidence/8207eedd-7ab5-5e69-9735-1aca94dac011.jpg",
+        "sha256": "ccec1e176fb62d31692b140ab941a53bd9ac99e2a8a95eb44beccc28bdff0e7f"
+      },
+      {
+        "byte_count": 13612,
+        "relative_path": "evidence/8d7ca83d-6bd6-5672-a8af-164722eb15b3.jpg",
+        "sha256": "366f7a2bde0e641737f8b5cbbe443bae3fc213978cedb62143a451161b4e50c2"
+      },
+      {
+        "byte_count": 13479,
+        "relative_path": "evidence/dfdead31-e329-5462-90ae-7b7b6f2728b3.jpg",
+        "sha256": "dda32fbd7bc15560bf2c77ec40950140818d20fdcc0bbd857e077c6dd0c5c030"
+      }
+    ],
+    "principal_id": "be004-fixture-principal-001",
+    "processing_profile_id": "be004_r2_v163_fixture_v1",
+    "service_scope_id": "be004-r2-fixture-scope-001"
+  },
+  "request_context_file": "context.json",
+  "request_context_sha256": "119f6528d8bae44f6a353ba4542210d8d1fcf209c2047a7c9e2f1d428a95eb0c",
+  "result_byte_count": 57654,
+  "result_file": "result.json",
+  "result_get": {
+    "body": {
+      "byte_count": 57654,
+      "file": "result.json",
+      "sha256": "7986f1f9075ee359488ccf880ce2182182334b7aed415d049118f019f009c8f7"
+    },
+    "headers": {
+      "Cache-Control": "no-store",
+      "Content-Type": "application/json"
+    },
+    "status": 200
+  },
+  "result_get_after_store_reopen": {
+    "body": {
+      "byte_count": 57654,
+      "file": "result.json",
+      "sha256": "7986f1f9075ee359488ccf880ce2182182334b7aed415d049118f019f009c8f7"
+    },
+    "headers": {
+      "Cache-Control": "no-store",
+      "Content-Type": "application/json"
+    },
+    "status": 200
+  },
+  "result_get_again": {
+    "body": {
+      "byte_count": 57654,
+      "file": "result.json",
+      "sha256": "7986f1f9075ee359488ccf880ce2182182334b7aed415d049118f019f009c8f7"
+    },
+    "headers": {
+      "Cache-Control": "no-store",
+      "Content-Type": "application/json"
+    },
+    "status": 200
+  },
+  "result_not_ready": {
+    "body": {
+      "client_action": "QUERY_JOB",
+      "client_attempt_id": null,
+      "code": "RESULT_NOT_READY",
+      "contract_id": "diary_one_jobs_draft_v0.1",
+      "job_id": null
+    },
+    "headers": {
+      "Cache-Control": "no-store"
+    },
+    "status": 409
+  },
+  "result_run_id": "1e2a8062-1d91-439b-880e-864a82ecb7ca",
+  "result_sha256": "7986f1f9075ee359488ccf880ce2182182334b7aed415d049118f019f009c8f7",
+  "same_input_job_execution_attestation": false,
+  "scenario": "partial_perception_blocked",
+  "schema_check_scope": "PINNED_EXISTING_SUBSET_NOT_FULL_JSON_SCHEMA_CERTIFICATION",
+  "service_info": {
+    "body": {
+      "accepted_profile_ids": [
+        "be004_r2_v163_fixture_v1"
+      ],
+      "accepting_jobs": true,
+      "algorithm_source_sha256": "f27855e67c4aca3b010c012a66ea0bf1ec2b4c6018d1b8800c6d26245b9bc138",
+      "contract_id": "diary_one_jobs_draft_v0.1",
+      "deployment_id": "be004-r2-offline-001",
+      "limits": {
+        "max_active_attempts": 4,
+        "max_context_bytes": 8192,
+        "max_input_bytes": 262144,
+        "max_result_bytes": 1048576
+      },
+      "principal_id": "be004-fixture-principal-001",
+      "service_scope_id": "be004-r2-fixture-scope-001"
+    },
+    "headers": {
+      "Cache-Control": "no-store"
+    },
+    "status": 200
+  },
+  "store_reopened_in_process": true,
+  "synthetic_dispatches": 1,
+  "user_media_used": false
+}

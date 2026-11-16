@@ -1,0 +1,97 @@
+/* 052 reading scale: typography is compact; tap targets stay comfortable. */
+.phone{--text-body052:15px;--line-body052:24px;--text-meta052:13px;--line-meta052:18px}
+.phone .event-summary{font-size:var(--text-body052);line-height:var(--line-body052);font-weight:400;letter-spacing:0;margin-top:10px}
+.phone[lang="zh-CN"] .event-summary{font-size:15px;line-height:24px;letter-spacing:0}
+.phone .cover-identity strong{font-size:20px;line-height:25px;font-weight:600;letter-spacing:-.2px}
+.phone[lang="zh-CN"] .cover-identity strong{letter-spacing:0;line-height:27px}
+.phone .recap-cover strong{font-size:19px;line-height:24px}
+.phone .event-meta time{font-size:16px;line-height:22px;font-weight:600;letter-spacing:0}
+.phone .event-meta p{font-size:12px;line-height:18px}
+.phone .empty-day{min-height:150px;background:none!important;border:0;border-radius:0;padding:36px 0 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center}
+.phone .empty-day p{font-size:14px;line-height:21px;color:var(--secondary);margin:0}
+.phone .empty-day .secondary-button{display:inline-flex;align-items:center;justify-content:center;width:auto;min-width:0;min-height:44px;padding:10px 12px;background:none;border:0;box-shadow:none;border-radius:8px;font-size:14px;line-height:20px;font-weight:500;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--border)}
+.phone .empty-day .secondary-button:hover{background:var(--soft)}
+.phone .detail .summary,.phone .detail .story-body{font-size:15px;line-height:24px;letter-spacing:0;font-weight:400}
+.phone[lang="zh-CN"] .detail .summary,.phone[lang="zh-CN"] .detail .story-body{font-size:15px;line-height:25px;letter-spacing:0}
+.phone .detail .subtext{font-size:13px;line-height:19px}
+.phone .detail .section-head h3{font-size:19px;line-height:26px;font-weight:600;letter-spacing:0}
+.phone .intro h2{font-size:28px;line-height:35px;font-weight:600}
+.phone .detail-body .tag{font-size:12px;line-height:17px}
+.phone .subpage p.summary,.phone .intro-page>p,.phone .modal-copy,.phone .help-answer{font-size:15px;line-height:23px;font-weight:400;letter-spacing:0}
+.phone[lang="zh-CN"] .subpage p.summary,.phone[lang="zh-CN"] .intro-page>p,.phone[lang="zh-CN"] .modal-copy,.phone[lang="zh-CN"] .help-answer{line-height:24px}
+.phone .modal-heading h2{font-size:19px;line-height:26px;font-weight:600;letter-spacing:0}
+.phone .subpage:not(.lifestyle-page) .list-row,.phone .subpage:not(.lifestyle-page) .switch-row{font-size:15px;line-height:22px}
+.phone .section-head>.text-button,.phone .moment figcaption{font-size:13px;line-height:18px}
+.phone .modal-field input,.phone .modal-field textarea{font-size:16px;line-height:24px} /* 16px avoids iOS input zoom. */
+/* Inline Chapter media: visual badges are small, independent hit targets are >=44px. */
+.phone .inline-media052{position:relative;isolation:isolate;background:#171717;aspect-ratio:3/4;overflow:hidden;border-radius:12px;cursor:default}
+.phone .inline-media052>img,.phone .inline-media052>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone .inline-tap052{position:absolute;inset:0;width:100%;height:100%;display:grid;place-items:center;padding:0;z-index:1;color:white;background:transparent;border:0;cursor:pointer}
+.phone .inline-play-mark{width:48px;height:48px;border-radius:50%;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);display:grid;place-items:center;border:1px solid rgba(255,255,255,.3);transition:opacity .15s ease}
+.phone .inline-play-mark .icon,.phone .inline-play-mark svg{width:23px;height:23px}
+.phone .inline-media052.is-playing .inline-play-mark{opacity:0}
+.phone .inline-tap052:focus-visible{outline:2px solid white;outline-offset:-5px}
+.phone .inline-tap052:focus-visible .inline-play-mark{opacity:.65}
+.phone .inline-export052{position:absolute;top:6px;right:6px;width:44px;height:44px;min-height:44px;min-width:44px;padding:12px;display:grid;place-items:center;border:0;border-radius:50%;color:#fff;background:transparent;z-index:5}
+.phone .inline-export052:before{content:"";position:absolute;inset:6px;border-radius:50%;background:rgba(0,0,0,.36);backdrop-filter:blur(10px);z-index:-1}
+.phone .inline-export052>.icon,.phone .inline-export052>.icon svg{width:18px;height:18px}
+.phone .inline-export052:hover:before{background:rgba(0,0,0,.58)}
+.phone .inline-duration052{position:absolute;bottom:12px;left:12px;border-radius:5px;padding:3px 6px;background:rgba(0,0,0,.4);color:#fff;font-size:11px;line-height:16px;font-variant-numeric:tabular-nums;pointer-events:none;z-index:2}
+.phone .inline-media052.has-started .inline-duration052{display:none}
+.phone .inline-media052 .media-actions{position:absolute;bottom:8px;left:8px;right:8px;display:flex;align-items:center;gap:0;z-index:3;border-radius:9px;background:rgba(0,0,0,.5);padding:0 4px;color:#fff;backdrop-filter:blur(10px)}
+.phone .inline-media052 .media-actions .icon-button{width:44px;min-width:44px;height:44px;padding:12px;color:#fff}
+.phone .inline-media052 .media-actions .icon,.phone .inline-media052 .media-actions .icon svg{width:19px;height:19px}
+.phone .inline-media052 .media-actions input{min-width:0;flex:1;height:44px;padding:0;accent-color:#fff;margin:0 5px}
+.phone .inline-media052 .media-time{font-size:10px;line-height:16px;background:transparent;padding:0 5px 0 3px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.phone .inline-live052{position:absolute;left:6px;top:6px;display:flex;align-items:center;gap:5px;color:#fff;padding:10px;min-height:44px;border:0;background:transparent;z-index:3;font-size:10px;line-height:15px;font-weight:600;letter-spacing:.65px;border-radius:8px}
+.phone .inline-live052:before{content:"";position:absolute;inset:7px 4px;background:rgba(0,0,0,.4);border-radius:6px;backdrop-filter:blur(8px);z-index:-1}
+.phone .inline-live052 .live-dot{width:5px;height:5px;border:1px solid #fff;border-radius:50%;background:transparent}
+.phone .inline-live052[aria-pressed="true"] .live-dot{background:#fff}
+.phone .inline-live052 .live-status-icon,.phone .inline-live052 .icon,.phone .inline-live052 svg{width:10px;height:10px;display:block}
+.phone .inline-moment052 figcaption{font-size:12px;line-height:18px;color:var(--secondary);margin-top:8px}
+.phone .inline-moment052 .nexleap-watermark{right:12px;bottom:12px;top:auto;width:72px;z-index:2;opacity:.8}
+.phone .inline-media052.has-started .nexleap-watermark{bottom:64px}
+.phone .inline-media052 .media-error{z-index:4}
+/* A short action sheet, not another full-image viewer. */
+.phone .inline-export-sheet052 .modal-panel{padding-top:27px;padding-bottom:26px;max-height:52%}
+.phone .inline-export-sheet052 .modal-heading{margin-bottom:12px}
+.phone .inline-export-sheet052 .modal-heading h2{font-size:18px;line-height:25px}
+.phone .inline-export-sheet052 .modal-content{gap:18px}
+.phone .inline-export-meta052{display:flex;gap:12px;align-items:center}
+.phone .inline-export-meta052>img{width:42px;height:54px;object-fit:cover;border-radius:6px}
+.phone .inline-export-meta052>div{display:grid;gap:4px}
+.phone .inline-export-meta052 strong{font-size:14px;line-height:20px;font-weight:500}
+.phone .inline-export-meta052 span{font-size:12px;line-height:18px;color:var(--secondary)}
+.phone .inline-export-options052{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.phone .inline-output-action052{display:flex;gap:9px;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:var(--soft);font-size:14px;line-height:20px;font-weight:500;padding:12px}
+.phone .inline-output-action052 .icon,.phone .inline-output-action052 svg{width:18px;height:18px;flex-shrink:0}
+@media(max-width:375px){.phone .cover-identity strong{font-size:19px;line-height:24px}.phone .inline-media052 .media-time{font-size:9px}.phone .inline-media052 .media-actions input{margin:0 2px}.phone .inline-output-action052{padding:10px 6px;gap:6px}}
+
+/* Scroll chrome uses one explicit foreground token, including SVG currentColor.
+   White over the hero; theme ink over the opaque reading chrome. */
+.phone:not(.detail-scrolled) .detail-nav,
+.phone:not(.detail-scrolled) .detail-nav .floating-button,
+.phone:not(.detail-scrolled) .detail-nav .floating-button .icon,
+.phone:not(.detail-scrolled) .detail-nav .floating-button svg{color:#fff}
+.phone.detail-scrolled .detail-nav,
+.phone.detail-scrolled .detail-nav .floating-button,
+.phone.detail-scrolled .detail-nav .floating-button .icon,
+.phone.detail-scrolled .detail-nav .floating-button svg{color:var(--ink)}
+.phone.detail-scrolled .detail-nav:before{background:var(--chrome)}
+.phone.detail-scrolled .detail-nav .floating-button:before{background:transparent}
+/* Narrow-screen demo tooling is an overlay outside the product surface.
+   Only #screen scrolls; expanding or focusing test controls cannot move the phone. */
+@media(max-width:760px){
+  html{height:100%;overflow:hidden;overscroll-behavior:none}
+  body{position:fixed;inset:0;width:100%;height:100dvh;min-height:0;overflow:hidden;gap:0;overscroll-behavior:none}
+  .device-shell{height:100dvh;min-height:0;overflow:visible}
+  .phone{height:100dvh;min-height:0;max-height:100dvh}
+  .phone .screen{height:100%;overflow-y:auto;overscroll-behavior:contain}
+  .mobile-lab{position:fixed;z-index:100;right:10px;bottom:0;max-width:calc(100vw - 20px);padding:0;display:block;background:var(--surface);color:var(--secondary);border:1px solid var(--border);border-radius:10px;box-shadow:0 2px 8px #0001}
+  .mobile-lab>summary{padding:0 10px;min-height:28px;line-height:28px;font-size:10px;cursor:pointer;user-select:none}
+  .mobile-lab[open]{left:10px;right:10px;width:auto;max-width:none;border-radius:14px;box-shadow:0 6px 30px #0003}
+  .mobile-lab[open]>summary{min-height:44px;line-height:44px;padding:0 16px;font-size:12px;border-bottom:1px solid var(--border)}
+  .mobile-lab #mobile-controls{max-height:min(62dvh,500px);overflow-y:auto;overscroll-behavior:contain;padding:14px 16px;gap:12px}
+  .mobile-lab:not([open]) #mobile-controls{display:none}
+  .mobile-lab .scenario-controls,.mobile-lab .import-lab,.mobile-lab .lab-links{margin:0}
+}
