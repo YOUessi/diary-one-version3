@@ -3,8 +3,11 @@ from __future__ import annotations
 import json
 import uuid
 from dataclasses import dataclass
+from importlib.resources import files
 from pathlib import Path
 from typing import Dict, List, Union
+
+from jsonschema import Draft202012Validator
 
 from .mobileclip_evidence import PROFILE as MOBILECLIP_PROFILE, BALANCED_PROFILE, REPLAY_PROFILE, validate_mobileclip_frames
 
@@ -56,6 +59,9 @@ _APP_LIBRARY_BUNDLE_V03_ASSET_FIELDS = frozenset({
 _APP_LIBRARY_BUNDLE_V05_CAPTURE_FIELDS = frozenset({
     "capture_time_ms", "capture_time_source", "capture_time_confidence",
 })
+_CAPTURE_METADATA = Draft202012Validator(json.loads(
+    files("diary_one_ci.contracts").joinpath("capture_metadata_v04.json").read_text(encoding="utf-8")
+))
 _APP_LIBRARY_BUNDLE_V03_TOP_FIELDS = frozenset({
     "bundle_version", "research_only", "session", "device", "normalization", "assets",
 })
@@ -311,9 +317,14 @@ def load_app_library_bundle(manifest_path: Path) -> ImportedEvidenceBundle:
                 raise ValueError(
                     f"assets[{index}].timeline_offset_ms is forbidden in App Library Bundle V03"
                 )
-            unexpected_fields = sorted(
-                set(asset) - (_APP_LIBRARY_BUNDLE_V03_ASSET_FIELDS | (_APP_LIBRARY_BUNDLE_V05_CAPTURE_FIELDS if is_v05 else frozenset()))
-            )
+            allowed = _APP_LIBRARY_BUNDLE_V03_ASSET_FIELDS
+            if is_v04:
+                allowed = allowed | {"capture_metadata"}
+                if "capture_metadata" in asset and not _CAPTURE_METADATA.is_valid(asset["capture_metadata"]):
+                    raise ValueError(f"assets[{index}].capture_metadata violates the native capture contract")
+            if is_v05:
+                allowed = allowed | _APP_LIBRARY_BUNDLE_V05_CAPTURE_FIELDS
+            unexpected_fields = sorted(set(asset) - allowed)
             if unexpected_fields:
                 raise ValueError(
                     f"assets[{index}] has unsupported fields for App Library Bundle V03: "

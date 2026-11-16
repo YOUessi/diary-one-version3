@@ -52,6 +52,30 @@ class FullFrameBundleTests(unittest.TestCase):
                 with self.subTest(where=where), self.assertRaises(ValueError):
                     load_any_bundle(path)
 
+    def test_native_capture_metadata_in_v04_and_v05(self):
+        # Metadata recorded in the native Sydney simulator export.
+        metadata = {"capture_origin": "UNKNOWN", "captured_at_utc": "2026-11-14T22:15:00Z",
+                    "import_source": "LOCAL_FILE", "location": None, "time_source": "EMBEDDED"}
+        with tempfile.TemporaryDirectory() as temporary:
+            path = make_x02_bundle_v04(Path(temporary))
+            manifest = json.loads(path.read_text())
+            for version in ("V04", "V05"):
+                with self.subTest(version=version):
+                    manifest["bundle_version"] = f"DIARY_ONE_APP_LIBRARY_BUNDLE_{version}"
+                    for asset in manifest["assets"]:
+                        asset["capture_metadata"] = metadata.copy()
+                        if version == "V05":
+                            asset.update(capture_time_ms=1794694500000, capture_time_source="EXIF_OFFSET",
+                                         capture_time_confidence="VERIFIED")
+                    encoded = json.dumps(manifest).encode()
+                    path.write_bytes(encoded)
+                    self.assertEqual(load_any_bundle(path).manifest["assets"][0]["capture_metadata"], metadata)
+                    self.assertEqual(path.read_bytes(), encoded)
+                    manifest["assets"][0]["capture_metadata"]["location"] = {"latitude": 101}
+                    path.write_text(json.dumps(manifest))
+                    with self.assertRaisesRegex(ValueError, "capture_metadata"):
+                        load_any_bundle(path)
+
     def test_v03_is_not_silently_redefined_as_full_frame(self):
         with tempfile.TemporaryDirectory() as temporary:
             path = make_app_library_bundle_v03(Path(temporary))

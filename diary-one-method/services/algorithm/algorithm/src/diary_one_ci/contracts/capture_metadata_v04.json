@@ -1,0 +1,84 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "captured_at_utc": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "time_source": {
+      "enum": [
+        "PHOTOS",
+        "EMBEDDED",
+        "DEVICE",
+        "UNKNOWN"
+      ]
+    },
+    "capture_origin": {
+      "enum": [
+        "MANUAL",
+        "AUTOMATIC",
+        "UNKNOWN"
+      ]
+    },
+    "import_source": {
+      "enum": [
+        "PHOTO_LIBRARY",
+        "LOCAL_FILE",
+        "WEARABLE"
+      ]
+    },
+    "location": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "latitude",
+            "longitude",
+            "accuracy_m",
+            "source",
+            "coordinate_system"
+          ],
+          "properties": {
+            "latitude": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "longitude": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "accuracy_m": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "source": {
+              "enum": [
+                "PHOTOS",
+                "EMBEDDED",
+                "DEVICE_GPS"
+              ]
+            },
+            "coordinate_system": {
+              "enum": [
+                "WGS84",
+                "UNKNOWN"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
