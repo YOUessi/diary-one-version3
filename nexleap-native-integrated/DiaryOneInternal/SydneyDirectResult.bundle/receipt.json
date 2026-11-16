@@ -1,0 +1,20 @@
+{
+  "http": 200,
+  "elapsed_seconds": 145.946,
+  "model": "qwen3.8-flash",
+  "request_id": "7fb0b1f2-5347-9227-b259-1bd80fe51aca",
+  "usage": {
+    "prompt_tokens": 166640,
+    "total_tokens": 178507,
+    "completion_tokens": 11867,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 165550,
+      "text_tokens": 1090
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 10822,
+      "text_tokens": 1044
+    }
+  }
+}

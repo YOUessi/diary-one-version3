@@ -26,10 +26,10 @@ struct V4BackendServices: Sendable {
             let max_windows: Int
             let max_feature_bytes: Int
             let max_request_bytes: Int
-            var supportsNative: Bool {
+            func supports(_ editor: V4ChapterEditor) -> Bool {
                 version == "NATIVE_SINGLE_JOB_V2" && max_assets >= V4UploadCapacity.maxAssets &&
-                max_frames >= V4UploadCapacity.maxFrames && max_windows >= V4UploadCapacity.maxWindows &&
-                max_feature_bytes >= V4UploadCapacity.maxFeatureBytes && max_request_bytes >= 128 * 1_024 * 1_024
+                max_frames >= editor.maxFrames && max_windows >= V4UploadCapacity.maxWindows &&
+                max_feature_bytes >= V4UploadCapacity.maxFeatureBytes && max_request_bytes >= editor.maxRequestBytes
             }
         }
         struct Worker: Decodable, Sendable { let available: Bool; let inflight: Int?; let concurrency: Int? }
@@ -42,15 +42,16 @@ struct V4BackendServices: Sendable {
             let schemaVersion: String?
             let uploadCapacity: UploadCapacity?
         }
-        var supportsNativeV08: Bool {
-            x02?.reachable == true && x02?.modelReady == true &&
-            x02?.editorPolicy == "EXPERIENCE_HIGHLIGHTS_NATURAL_COPY_V08" &&
-            x02?.editorRevision == "REGION_ACTIVITY_THEME_GROUPS_V08_R6_06" &&
-            x02?.previewPath == "/x02/v0.4.1/preview" &&
-            x02?.schemaVersion == "DIARY_ONE_X02_PRODUCT_PREVIEW_V01"
+        var editor: V4ChapterEditor? {
+            guard let x02, x02.reachable, x02.modelReady == true, x02.previewPath == "/x02/v0.4.1/preview",
+                  let editor = V4ChapterEditor(schema: x02.schemaVersion, policy: x02.editorPolicy),
+                  x02.editorRevision == editor.revision else { return nil }
+            return editor
         }
+        var supportsNativeV08: Bool { editor == .product }
         var supportsNativeUploadCapacity: Bool {
-            upload_capacity?.supportsNative == true && x02?.uploadCapacity?.supportsNative == true
+            let required = editor ?? .product
+            return upload_capacity?.supports(required) == true && x02?.uploadCapacity?.supports(required) == true
         }
     }
     struct Readiness: Decodable, Sendable {

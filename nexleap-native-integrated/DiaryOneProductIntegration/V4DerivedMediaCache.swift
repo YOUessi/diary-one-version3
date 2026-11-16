@@ -13,12 +13,16 @@ struct V4ClipRange: Codable, Equatable, Sendable {
         guard duration > 0 else { throw V4IntegrationError.invalidLocalMedia }
         return .init(startMS: min(max(0, focusMS - duration / 2), total - duration), durationMS: duration)
     }
-    static func live(startMS: Int, endMS: Int, sourceSeconds: Double) throws -> Self {
+    static func live(startMS: Int, endMS: Int, sourceSeconds: Double, focusMS: Int? = nil) throws -> Self {
         guard sourceSeconds.isFinite, sourceSeconds > 0, startMS >= 0, endMS > startMS,
               Double(endMS) <= sourceSeconds * 1000 + 1, endMS - startMS >= 2000 else {
             throw V4IntegrationError.invalidLocalMedia
         }
-        return .init(startMS: startMS, durationMS: min(5000, endMS - startMS))
+        let duration = min(5000, endMS - startMS)
+        guard let focusMS else { return .init(startMS: startMS, durationMS: duration) }
+        guard (startMS...endMS).contains(focusMS) else { throw V4IntegrationError.invalidLocalMedia }
+        let centered = min(max(startMS, focusMS - duration / 2), endMS - duration)
+        return .init(startMS: centered, durationMS: duration)
     }
 }
 

@@ -6,7 +6,7 @@ enum V4UploadCapacity {
     static let maxAssets = 240, maxFrames = 512, maxWindows = 320
     static let maxFeatureBytes = 8 * 1_024 * 1_024
     static let maxEvidenceBytes = 112 * 1_024 * 1_024
-    static func validate(_ assets: [RawAsset]) throws {
+    static func validate(_ assets: [RawAsset], editor: V4ChapterEditor = .product) throws {
         guard !assets.isEmpty, assets.count <= maxAssets else { throw V4IntegrationError.resourceLimit }
         var frames = 0, windows = 0
         for asset in assets {
@@ -25,7 +25,7 @@ enum V4UploadCapacity {
                 frames += 3
                 windows += 1
             }
-            guard frames <= maxFrames, windows <= maxWindows else { throw V4IntegrationError.resourceLimit }
+            guard frames <= editor.maxFrames, windows <= maxWindows else { throw V4IntegrationError.resourceLimit }
         }
     }
 }

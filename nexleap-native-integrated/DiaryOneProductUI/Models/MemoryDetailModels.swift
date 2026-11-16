@@ -36,6 +36,8 @@ struct MemoryMediaVM: Identifiable, Hashable, Sendable {
     var posterURL: URL? = nil
     var durationSeconds: Double? = nil
     var hasAudio: Bool? = nil
+    var focusTimeMS: Int? = nil
+    var aspectRatio: Double? = nil
 
     var sourceCaption: String {
         [captureLabel, kind == .originalVideo ? "Original video" : nil]
@@ -44,7 +46,7 @@ struct MemoryMediaVM: Identifiable, Hashable, Sendable {
 
     var diaryMedia: DiaryMediaVM? {
         guard let url, kind != .unknown else { return nil }
-        return DiaryMediaVM(url: url, kind: kind == .photo ? .photo : .video)
+        return DiaryMediaVM(url: url, kind: kind == .photo ? .photo : .video, focusTimeMS: focusTimeMS)
     }
 }
 

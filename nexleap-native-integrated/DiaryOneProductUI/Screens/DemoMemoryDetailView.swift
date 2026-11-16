@@ -114,8 +114,9 @@ struct DemoMemoryDetailView: View {
     @ViewBuilder private func material(_ media: MemoryMediaVM, viewport: CGRect) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             if media.presentationKind == .live, let url = media.url {
-                DemoLoopingClip(url: url, viewport: viewport, pageActive: active, posterURL: media.posterURL)
-                    .aspectRatio(3 / 4, contentMode: .fit)
+                DemoLoopingClip(url: url, viewport: viewport, pageActive: active, posterURL: media.posterURL,
+                                focusTimeMS: media.focusTimeMS, mediaID: media.id)
+                    .aspectRatio(media.aspectRatio ?? 3 / 4, contentMode: .fit)
                     .overlay(alignment: .topTrailing) { action(media).padding(6) }
                     .overlay(alignment: .bottomLeading) { DemoMediaWatermark(width: 78).opacity(0.86).padding(12) }
                     .clipShape(RoundedRectangle(cornerRadius: 12))

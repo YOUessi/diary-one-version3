@@ -63,6 +63,7 @@ enum DiaryMediaKindVM: String, Equatable, Hashable, Sendable {
 struct DiaryMediaVM: Equatable, Hashable, Sendable {
     let url: URL
     let kind: DiaryMediaKindVM
+    var focusTimeMS: Int? = nil
 }
 
 struct ChapterSummaryVM: Identifiable, Equatable, Hashable, Sendable {

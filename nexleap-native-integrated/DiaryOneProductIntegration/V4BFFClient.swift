@@ -144,8 +144,8 @@ struct V4BFFClient: Sendable {
         return try V4ResponseDecoder.decode(type, from: data, maximumBytes: 16 * 1_024 * 1_024)
     }
 
-    func submit(_ parts: [V4MultipartPart]) async throws -> V4Submission {
-        let (data, _) = try await upload(parts, path: "v1/day-revisions", accept: "application/json", timeout: 90)
+    func submit(_ parts: [V4MultipartPart], maximumBytes: Int = V4ChapterEditor.product.maxRequestBytes) async throws -> V4Submission {
+        let (data, _) = try await upload(parts, path: "v1/day-revisions", accept: "application/json", timeout: 90, maximumBytes: maximumBytes)
         return try V4ResponseDecoder.decode(V4Submission.self, from: data, maximumBytes: 16 * 1_024 * 1_024)
     }
 
@@ -168,9 +168,9 @@ struct V4BFFClient: Sendable {
     }
 
     private func upload(_ parts: [V4MultipartPart], path: String, accept: String,
-                        timeout: TimeInterval) async throws -> (Data, HTTPURLResponse) {
+                        timeout: TimeInterval, maximumBytes: Int = 128 * 1_024 * 1_024) async throws -> (Data, HTTPURLResponse) {
         let boundary = "DiaryOne-" + UUID().uuidString
-        let body = try V4MultipartBody(parts: parts, boundary: boundary)
+        let body = try V4MultipartBody(parts: parts, boundary: boundary, maximumBytes: maximumBytes)
         let file = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".multipart")
         guard FileManager.default.createFile(atPath: file.path, contents: nil,
             attributes: [.protectionKey: FileProtectionType.completeUntilFirstUserAuthentication]) else {

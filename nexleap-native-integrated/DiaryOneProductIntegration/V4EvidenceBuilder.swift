@@ -15,6 +15,35 @@ struct V4PreparedUpload: Codable, Sendable {
     // nil is a legacy envelope: conservatively assume it may have reached BFF.
     // Only explicitly false drafts may be discarded after a newer import.
     var submissionAttempted: Bool? = nil
+    var submissionEditor: V4ChapterEditor? = nil
+    func directInput() throws -> (durations: [String: Int], frames: [String: V4SavedRevision.SubmittedFrame]) {
+        struct Manifest: Decodable {
+            struct Frame: Decodable { let frame_id: String; let sha256: String }
+            struct Asset: Decodable {
+                let asset_id: String
+                let media_kind: String
+                let original_duration_ms: Int?
+                let frames: [Frame]
+            }
+            let assets: [Asset]
+        }
+        guard let part = parts.first(where: { $0.name == "manifest" }),
+              PinnedResearchSchema.digest(part.data) == manifestSHA256 else { throw V4IntegrationError.invalidResponse }
+        let manifest = try JSONDecoder().decode(Manifest.self, from: part.data)
+        var durations: [String: Int] = [:]
+        var frames: [String: V4SavedRevision.SubmittedFrame] = [:]
+        for asset in manifest.assets {
+            if asset.media_kind == "VIDEO", let duration = asset.original_duration_ms, duration > 0 {
+                durations[asset.asset_id] = duration
+            }
+            for (index, frame) in asset.frames.enumerated() {
+                guard frames[frame.frame_id] == nil else { throw V4IntegrationError.invalidResponse }
+                frames[frame.frame_id] = .init(sourceID: asset.asset_id, index: index, sha256: frame.sha256)
+            }
+        }
+        return (durations, frames)
+    }
+
     var multipart: [V4MultipartPart] { parts.map { .init(name: $0.name, filename: $0.filename, mime: $0.mime, data: $0.data) } }
 }
 
@@ -25,8 +54,9 @@ actor V4EvidenceBuilder {
         self.model = model; self.featureCache = featureCache
     }
     func prepare(assets: [RawAsset], store: FileRawAssetStore, scope: String,
-                 revisionID: String = UUID().uuidString.lowercased(), sessionID: String = UUID().uuidString.lowercased()) async throws -> V4PreparedUpload {
-        try V4UploadCapacity.validate(assets)
+                 revisionID: String = UUID().uuidString.lowercased(), sessionID: String = UUID().uuidString.lowercased(),
+                 editor: V4ChapterEditor = .product) async throws -> V4PreparedUpload {
+        try V4UploadCapacity.validate(assets, editor: editor)
         guard !assets.isEmpty, assets.count <= V4UploadCapacity.maxAssets, Set(assets.map(\.localDay)).count == 1,
               Set(assets.map(\.id)).count == assets.count else { throw V4IntegrationError.resourceLimit }
         guard UUID(uuidString: revisionID) != nil, UUID(uuidString: sessionID) != nil else { throw V4IntegrationError.invalidResponse }
@@ -54,7 +84,7 @@ actor V4EvidenceBuilder {
             do { rendered = try await ResearchEvidenceRenderer.render(source, kind: asset.kind, revision: .r2) }
             catch ResearchAdmissionError.invalid(_) { throw V4IntegrationError.invalidLocalMedia }
             windowCount += rendered.frames.first?.sample.windowCount ?? 0
-            guard featureRows.count + rendered.frames.count <= V4UploadCapacity.maxFrames,
+            guard featureRows.count + rendered.frames.count <= editor.maxFrames,
                   windowCount <= V4UploadCapacity.maxWindows else { throw V4IntegrationError.resourceLimit }
             let id = asset.id.uuidString.lowercased(), aid = "asset_" + id
             mediaURLs[id] = source
@@ -65,7 +95,7 @@ actor V4EvidenceBuilder {
                 let hash = PinnedResearchSchema.digest(frame.jpeg)
                 if let timestamp = frame.timestampMS { frameTimesMS[fid] = timestamp }
                 bytes += frame.jpeg.count
-                guard bytes <= V4UploadCapacity.maxEvidenceBytes else { throw V4IntegrationError.resourceLimit }
+                guard bytes <= editor.maxEvidenceBytes else { throw V4IntegrationError.resourceLimit }
                 let vector: [Float]
                 if let featureCache {
                     let model = model

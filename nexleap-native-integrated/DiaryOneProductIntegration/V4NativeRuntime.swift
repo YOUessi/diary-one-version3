@@ -524,6 +524,7 @@ enum V4RetryTarget { case queue, job(String), pollJob(String), recap }
     let displayPreferences: LocalDisplayPreferencesStore
     let accountDeletion: V4AccountDeletionService
     var services: V4BackendServices { .init(client: client) }
+    private var backendEditor = V4ChapterEditor.product
     private var backendReadyUntil = Date.distantPast
     func verifyBackendReady() async throws {
         guard Date() >= backendReadyUntil else { return }
@@ -533,7 +534,8 @@ enum V4RetryTarget { case queue, job(String), pollJob(String), recap }
             throw V4IntegrationError.backendUnavailable(missing.isEmpty ? ["readiness"] : missing)
         }
         let health = try await services.health()
-        guard health.supportsNativeV08, health.supportsNativeUploadCapacity else { throw V4IntegrationError.incompatibleBackend }
+        guard let editor = health.editor, health.supportsNativeUploadCapacity else { throw V4IntegrationError.incompatibleBackend }
+        backendEditor = editor
         backendReadyUntil = Date().addingTimeInterval(15)
     }
     let builder: V4EvidenceBuilder
@@ -593,7 +595,8 @@ enum V4RetryTarget { case queue, job(String), pollJob(String), recap }
         let recapService = V4DailyRecapService(root: base.appendingPathComponent("DailyRecaps"), client: scopedClient)
         recaps = recapService
         let chapterRepository = V4ChapterRepository(root: base.appendingPathComponent("CloudRevisions"), scope: scope,
-            notes: localDependencies.userStoryStore, recaps: recapService, preparationRoot: base.appendingPathComponent("ImportIntents"))
+            notes: localDependencies.userStoryStore, recaps: recapService, preparationRoot: base.appendingPathComponent("ImportIntents"),
+            bundledAlbum: V4BundledAlbum.load(for: scope))
         repository = chapterRepository
         shares = V4ShareArtifactService(scope: scope, root: base.appendingPathComponent("ShareArtifacts"),
             rawRoot: base.appendingPathComponent("RawAssets"), store: rawStore,
@@ -795,7 +798,7 @@ enum V4RetryTarget { case queue, job(String), pollJob(String), recap }
         }
         do {
             let prepared = try await builder.prepare(assets: intent.assets, store: raw, scope: scope,
-                revisionID: intent.revisionID, sessionID: intent.sessionID)
+                revisionID: intent.revisionID, sessionID: intent.sessionID, editor: backendEditor)
             try Task.checkCancellation()
             guard try intentIsCurrent(intent, day: day) else { return nil }
             try await persist(prepared)
@@ -906,23 +909,33 @@ enum V4RetryTarget { case queue, job(String), pollJob(String), recap }
                assets.flatMap({ $0["frames"] as? [[String: Any]] ?? [] })
                 .contains(where: { ($0["relative_path"] as? String)?.hasPrefix("evidence/") == true }) {
                 prepared = try await builder.prepare(assets: prepared.assets, store: raw, scope: scope,
-                    revisionID: prepared.revisionID, sessionID: prepared.sessionID)
+                    revisionID: prepared.revisionID, sessionID: prepared.sessionID, editor: backendEditor)
                 try await persist(prepared)
             }
             // Persist exact request before POST. Lost responses reuse the same
             // revision and bytes, relying on BFF's owner + fingerprint check.
+            if backendEditor == .direct {
+                let images = prepared.parts.filter { $0.mime == "image/jpeg" }
+                guard images.count <= backendEditor.maxFrames,
+                      images.reduce(0, { $0 + $1.data.count }) <= backendEditor.maxEvidenceBytes else {
+                    throw V4IntegrationError.resourceLimit
+                }
+            }
             if prepared.submissionAttempted == false {
                 // Recheck after any repair that awaited feature extraction.
                 if try discardUnsentIfSuperseded(prepared, file: file) { return }
+                prepared.submissionEditor = backendEditor
                 prepared.submissionAttempted = true
                 try await persist(prepared)
             }
             try Task.checkCancellation()
-            let job = try await client.submit(prepared.multipart)
+            let binding = prepared.submissionEditor == .direct ? try prepared.directInput() : nil
+            let job = try await client.submit(prepared.multipart, maximumBytes: backendEditor.maxRequestBytes)
             guard job.revisionID == prepared.revisionID, UUID(uuidString: job.jobID) != nil else { throw V4IntegrationError.invalidResponse }
             try await repository.save(.init(scope: scope, day: prepared.day, revisionID: prepared.revisionID,
                 jobID: job.jobID, sessionID: prepared.sessionID, manifestSHA256: prepared.manifestSHA256, createdAt: prepared.createdAt, assets: prepared.assets,
-                mediaURLs: prepared.mediaURLs, frameTimesMS: prepared.frameTimesMS, result: nil, status: "pending"))
+                mediaURLs: prepared.mediaURLs, frameTimesMS: prepared.frameTimesMS, result: nil, status: "pending",
+                submissionEditor: prepared.submissionEditor, videoDurationsMS: binding?.durations, directFrames: binding?.frames))
             try removeIntentIfCurrent(day: prepared.day, revisionID: prepared.revisionID)
             try FileManager.default.removeItem(at: file)
         }

@@ -15,11 +15,13 @@ struct V4RecapPlan: Sendable {
         for chapter in result.chapters {
             // Two chapters may select different frames of the same video.
             // Keep each chapter's hero, even when its source asset repeats.
-            seen.insert(chapter.hero_asset_id.lowercased())
+            seen.insert(result.editor == .direct ? chapter.hero_frame_id : chapter.hero_asset_id.lowercased())
             candidates.append(.init(assetID: chapter.hero_asset_id.lowercased(), frameID: chapter.hero_frame_id))
         }
         for chapter in result.chapters {
-            for media in chapter.selected_media where seen.insert(media.asset_id.lowercased()).inserted {
+            for media in chapter.selected_media {
+                let identity = result.editor == .direct ? media.representative_frame_id : media.asset_id.lowercased()
+                guard seen.insert(identity).inserted else { continue }
                 candidates.append(.init(assetID: media.asset_id.lowercased(), frameID: media.representative_frame_id))
             }
         }
@@ -207,9 +209,13 @@ actor V4DailyRecapService {
                 guard PinnedResearchSchema.digest(original) == asset.contentSHA256 else { throw V4IntegrationError.invalidResponse }
                 rendered[slide.assetID] = try await ResearchEvidenceRenderer.render(source, kind: asset.kind, revision: .r2)
             }
-            guard let frameIndex = Int(slide.frameID.split(separator: "_").last ?? ""),
+            let submitted = saved.directFrames?[slide.frameID]
+            guard let frameIndex = submitted?.index ?? Int(slide.frameID.split(separator: "_").last ?? ""),
                   let frames = rendered[slide.assetID]?.frames, frames.indices.contains(frameIndex) else { throw V4IntegrationError.invalidResponse }
             let jpeg = frames[frameIndex].jpeg
+            if let submitted, PinnedResearchSchema.digest(jpeg) != submitted.sha256 {
+                throw V4IntegrationError.invalidResponse
+            }
             imageBytes += jpeg.count
             guard jpeg.count <= 12 * 1_024 * 1_024, imageBytes <= 32 * 1_024 * 1_024 else {
                 throw V4IntegrationError.resourceLimit

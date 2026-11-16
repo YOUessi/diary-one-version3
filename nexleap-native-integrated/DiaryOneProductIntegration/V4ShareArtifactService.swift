@@ -9,6 +9,8 @@ actor V4ShareArtifactService {
         let asset: RawAsset
         let frameID: String
         let timestampMS: Int?
+        var sourceFrameIndex: Int? = nil
+        var evidenceSHA256: String? = nil
     }
     private struct Plan: Codable, Equatable, Sendable {
         let version: Int
@@ -82,7 +84,7 @@ actor V4ShareArtifactService {
         let binding = try credential()
         let ids = assetIDs.map { $0.lowercased() }
         guard UUID(uuidString: revisionID) != nil, !chapterID.isEmpty,
-              ids.allSatisfy({ UUID(uuidString: $0) != nil }), Set(ids).count == ids.count else {
+              Set(ids).count == ids.count else {
             throw V4IntegrationError.invalidResponse
         }
         let revisions = try await repository.revisions()
@@ -90,20 +92,25 @@ actor V4ShareArtifactService {
         guard let saved = revisions.first(where: { $0.revisionID == revisionID }), saved.scope == scope,
               saved.status == "succeeded", let result = saved.result,
               result.session_id == saved.sessionID, result.bundle_manifest_sha256 == saved.manifestSHA256,
-              result.editor_policy == "EXPERIENCE_HIGHLIGHTS_NATURAL_COPY_V08",
-              result.schema_version == "DIARY_ONE_X02_PRODUCT_PREVIEW_V01",
+              let editor = result.editor,
               ["READY_PRIMARY_COPY", "READY_WITH_ITEM_BLOCKS"].contains(result.delivery_state),
               let chapter = result.chapters.first(where: { $0.id == chapterID }) else { throw V4IntegrationError.invalidResponse }
-        try V4ResultMediaBinding.validate(chapter, saved: saved)
+        try V4ResultMediaBinding.validate(chapter, saved: saved, editor: editor)
         let ledger = try await store.snapshot()
         try check(binding)
         var inputs: [Input] = []
         for id in ids {
-            guard let media = chapter.selected_media.first(where: { $0.asset_id.lowercased() == id }),
-                  let asset = saved.assets.first(where: { $0.id.uuidString.lowercased() == id }),
+            let matches = chapter.selected_media.filter {
+                (editor == .direct && $0.representative_frame_id == id) || $0.asset_id.lowercased() == id
+            }
+            guard matches.count == 1, let media = matches.first,
+                  !inputs.contains(where: { $0.frameID == media.representative_frame_id }),
+                  let asset = saved.assets.first(where: { $0.id.uuidString.lowercased() == media.asset_id.lowercased() }),
                   ledger.assets.filter({ $0.id == asset.id }) == [asset] else { throw V4IntegrationError.invalidLocalMedia }
             inputs.append(.init(asset: asset, frameID: media.representative_frame_id,
-                timestampMS: saved.frameTimesMS[media.representative_frame_id]))
+                timestampMS: saved.frameTimesMS[media.representative_frame_id],
+                sourceFrameIndex: saved.directFrames?[media.representative_frame_id]?.index,
+                evidenceSHA256: saved.directFrames?[media.representative_frame_id]?.sha256))
         }
         let plan = Plan(version: 1, scope: scope, jobID: saved.jobID, revisionID: saved.revisionID,
             sessionID: saved.sessionID, manifestHash: saved.manifestSHA256, chapterID: chapterID,
@@ -155,11 +162,14 @@ actor V4ShareArtifactService {
                   PinnedResearchSchema.digest(original) == asset.contentSHA256 else { throw V4IntegrationError.invalidLocalMedia }
             let rendered = try await ResearchEvidenceRenderer.render(resolved, kind: asset.kind, revision: .r2)
             try check(binding)
-            guard let index = Int(input.frameID.split(separator: "_").last ?? ""), rendered.frames.indices.contains(index),
-                  input.frameID == "frame_\(asset.id.uuidString.lowercased())_" + String(format: "%02d", index) else {
+            guard let index = input.sourceFrameIndex ?? Int(input.frameID.split(separator: "_").last ?? ""), rendered.frames.indices.contains(index),
+                  input.sourceFrameIndex != nil || input.frameID == "frame_\(asset.id.uuidString.lowercased())_" + String(format: "%02d", index) else {
                 throw V4IntegrationError.invalidResponse
             }
             let frame = rendered.frames[index]
+            if let hash = input.evidenceSHA256, PinnedResearchSchema.digest(frame.jpeg) != hash {
+                throw V4IntegrationError.invalidResponse
+            }
             guard (asset.kind == .photo ? index == 0 : input.timestampMS != nil && input.timestampMS == frame.timestampMS) else {
                 throw V4IntegrationError.invalidResponse
             }

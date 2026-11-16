@@ -8,6 +8,8 @@ struct DemoLoopingClip: View {
     var pageActive = true
     var showsLiveBadge = true
     var posterURL: URL? = nil
+    var focusTimeMS: Int? = nil
+    var mediaID: String? = nil
     @State private var queue: AVQueuePlayer?
     @State private var looper: AVPlayerLooper?
     @State private var visible = false
@@ -18,14 +20,14 @@ struct DemoLoopingClip: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.chapterLoopCoordinator) private var coordinator
     @Environment(\.locale) private var locale
-    private var id: String { url.absoluteString }
+    private var id: String { (showsLiveBadge ? "gallery-" : "cover-") + (mediaID ?? url.absoluteString) }
     private var zh: Bool { locale.language.languageCode?.identifier == "zh" }
     private var elected: Bool { coordinator == nil || (coordinator?.selectedID == id && coordinator?.suspended == false) }
     private var shouldPlay: Bool { visible && elected && pageActive && scenePhase == .active && !reduceMotion }
     private var poster: DiaryMediaVM {
         if let posterURL { return .init(url: posterURL, kind: .photo) }
         let candidate = url.deletingPathExtension().appendingPathExtension("jpg")
-        return FileManager.default.isReadableFile(atPath: candidate.path) ? .init(url: candidate, kind: .photo) : .init(url: url, kind: .video)
+        return FileManager.default.isReadableFile(atPath: candidate.path) ? .init(url: candidate, kind: .photo) : .init(url: url, kind: .video, focusTimeMS: focusTimeMS)
     }
     var body: some View {
         ZStack(alignment: .topLeading) {

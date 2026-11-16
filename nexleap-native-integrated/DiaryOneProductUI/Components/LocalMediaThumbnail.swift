@@ -24,8 +24,15 @@ enum LocalMediaThumbnailLoader {
                 let generator = AVAssetImageGenerator(asset: asset)
                 generator.appliesPreferredTrackTransform = true
                 generator.maximumSize = CGSize(width: 1_200, height: 1_200)
+                let time = CMTime(value: Int64(media.focusTimeMS ?? 0), timescale: 1000)
+                if media.focusTimeMS != nil {
+                    // The submitted PTS is millisecond-rounded; exclude neighbouring video frames.
+                    let tolerance = CMTime(value: 1, timescale: 1000)
+                    generator.requestedTimeToleranceBefore = tolerance
+                    generator.requestedTimeToleranceAfter = tolerance
+                }
                 return await withTaskCancellationHandler {
-                    guard let result = try? await generator.image(at: .zero), !Task.isCancelled else { return nil }
+                    guard let result = try? await generator.image(at: time), !Task.isCancelled else { return nil }
                     return UIImage(cgImage: result.image)
                 } onCancel: { generator.cancelAllCGImageGeneration() }
             }
