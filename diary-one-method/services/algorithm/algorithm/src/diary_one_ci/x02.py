@@ -626,10 +626,15 @@ class QwenStageGateway(StageModelGateway):
             + "The object must conform to this schema:\n"
             + json.dumps(schema, ensure_ascii=False)
         )
-        content: List[Dict[str, object]] = [{"type": "text", "text": full_prompt}]
+        c53 = stage in ("C53_DRAFT", "C53_GALLERY")
+        content: List[Dict[str, object]] = [] if c53 else [{"type": "text", "text": full_prompt}]
         selected = []
         for order, (asset, frame, path) in enumerate(evidence):
             label = _evidence_label(asset, frame)
+            if c53:
+                label = context.get("_c53_image_labels", {}).get(str(frame["frame_id"]))
+                if not isinstance(label, str) or not label.startswith(f"图片{order + 1}；"):
+                    raise X02ContractError("C53 ordered image label missing")
             # Only Direct VLM gets per-frame, source-grounded chronology. Legacy
             # S04/S07/etc prompts and their source contracts remain unchanged.
             if stage == "DIRECT_VLM_GLOBAL_EDITOR":
@@ -660,6 +665,14 @@ class QwenStageGateway(StageModelGateway):
             **self.adapter.request_options(),
             "stream": False,
         }
+        if c53:
+            # Preserve the c50/c53 experiment's request recipe: original images
+            # first, task/frozen draft last, no appended schema or JSON mode.
+            content.append({"type": "text", "text": prompt})
+            body = {"model": self.adapter.model, "messages": [{"role": "user", "content": content}],
+                    "max_completion_tokens": 32768 if stage == "C53_DRAFT" else 16384}
+            if stage == "C53_GALLERY":
+                body.update(enable_thinking=True, thinking_budget=8192)
         headers = {
             "Authorization": "Bearer " + self.adapter.api_key,
             "Content-Type": "application/json",
@@ -755,7 +768,12 @@ class QwenStageGateway(StageModelGateway):
             or "qwen-request-unknown"
         )
         try:
-            output = json.loads(_chat_completions_output_text(payload_object))
+            output_text = _chat_completions_output_text(payload_object)
+            if c53:
+                output_text = output_text.strip()
+                if output_text.startswith("```") and output_text.endswith("```"):
+                    output_text = output_text.partition("\n")[2].rsplit("```", 1)[0].strip()
+            output = json.loads(output_text)
         except (KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
             failure_run = _failed_stage_run(
                 stage=stage,

@@ -82,8 +82,15 @@ from .direct_vlm import (
 )
 
 def _direct_vlm_enabled():
-    # Preserved opt-in cohort. The final Swift product remains pinned to V08.
+    # Public Direct contract is already supported by installed native clients.
     return os.environ.get('DIARY_ONE_X02_EDITOR', 'product_v1') == 'direct_vlm'
+
+
+def _direct_runtime_policies():
+    strategy = os.environ.get('DIARY_ONE_DIRECT_VLM_STRATEGY', 'legacy')
+    return {"direct_vlm": DIRECT_VLM_PIPELINE_VERSION, "strategy": strategy,
+            "max_images_per_call": 250,
+            "max_model_calls": 2 if strategy == 'c53_max10' else 3}
 
 
 
@@ -853,7 +860,7 @@ class X01RequestHandler(BaseHTTPRequestHandler):
             "fieldDegradationContractSHA256": X02_FIELD_DEGRADATION_SHA256,
             "writerSurfacePolicyVersion": product_editor.POLICY_VERSION if _product_editor_enabled() else X02_WRITER_SURFACE_POLICY_VERSION,
             "chapterMediaPolicyVersion": product_editor.POLICY_VERSION if _product_editor_enabled() else CHAPTER_MEDIA_POLICY_VERSION,
-            "runtimePolicies": ({"direct_vlm": DIRECT_VLM_PIPELINE_VERSION, "max_images_per_call": 250, "max_model_calls": 3} if _direct_vlm_enabled() else {"product_editor": product_editor.POLICY_VERSION} if _product_editor_enabled() else x02_runtime_policies()),
+            "runtimePolicies": (_direct_runtime_policies() if _direct_vlm_enabled() else {"product_editor": product_editor.POLICY_VERSION} if _product_editor_enabled() else x02_runtime_policies()),
             "perceptionBatchMaxAssets": PERCEPTION_BATCH_MAX_ASSETS,
             "perceptionBatchMaxFrames": PERCEPTION_BATCH_MAX_FRAMES,
             "perceptionBatchMaxEvidenceBytes": PERCEPTION_BATCH_MAX_EVIDENCE_BYTES,
@@ -976,7 +983,12 @@ class X01RequestHandler(BaseHTTPRequestHandler):
                 pipeline_started = time.monotonic()
                 if request_path == X02_PREVIEW_PATH:
                     if _direct_vlm_enabled():
-                        result = run_direct_vlm(manifest_path, self.stage_gateway)
+                        if os.environ.get('DIARY_ONE_DIRECT_VLM_STRATEGY') == 'c53_max10':
+                            from uuid import uuid4
+                            result = run_direct_vlm(manifest_path, self.stage_gateway,
+                                audit_dir=self.x02_run_audit_dir / 'c53_calls' / uuid4().hex)
+                        else:
+                            result = run_direct_vlm(manifest_path, self.stage_gateway)
                     elif _product_editor_enabled():
                         result = run_x02_product(manifest_path, self.stage_gateway,
                             checkpoint_dir=self.x02_run_audit_dir / 'perception_checkpoints')

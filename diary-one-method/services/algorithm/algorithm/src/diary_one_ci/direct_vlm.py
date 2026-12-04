@@ -442,6 +442,12 @@ def run_direct_vlm(
     VLM returns compact chapter decisions only. All public Frame IDs, hero,
     clips, evidence lineage and app metadata come from deterministic conversion.
     """
+    strategy = os.environ.get("DIARY_ONE_DIRECT_VLM_STRATEGY", "legacy")
+    if strategy == "c53_max10":
+        from .c53_vlm import run_c53_vlm
+        return run_c53_vlm(manifest_path, gateway, audit_dir=audit_dir)
+    if strategy != "legacy":
+        _fail("DIRECT_VLM_STRATEGY_INVALID", "Unknown configured Direct VLM strategy")
     if not gateway.ready:
         raise X02ModelNotReady("Direct VLM requires a configured real model API key")
     bundle, evidence, owners, total_bytes = prepare_evidence(manifest_path)
