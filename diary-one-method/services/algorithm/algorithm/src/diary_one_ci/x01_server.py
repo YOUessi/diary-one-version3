@@ -1302,6 +1302,13 @@ def make_server(
     else:
         raise ValueError("unknown adapter: %s" % adapter_name)
 
+    if _direct_vlm_enabled():
+        strategy = os.environ.get('DIARY_ONE_DIRECT_VLM_STRATEGY', 'legacy')
+        if strategy not in ('legacy', 'c53_max10'):
+            raise ValueError('Unknown Direct VLM strategy')
+        if strategy == 'c53_max10' and (adapter_name != 'qwen' or adapter.model != 'qwen3.8-flash'):
+            raise ValueError('C53 requires the qwen3.8-flash adapter')
+
     class ConfiguredHandler(X01RequestHandler):
         pass
 

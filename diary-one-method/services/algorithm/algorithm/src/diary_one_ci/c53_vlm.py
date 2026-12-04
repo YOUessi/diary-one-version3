@@ -9,13 +9,17 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from time import monotonic
 
 from . import direct_vlm as direct
+from .direct_vlm_language import chinese_text_errors
 from .x02 import X02ExecutionError, X02ModelNotReady, X02StageCallError
 
 STRATEGY = "c53_max10"
 DRAFT_STAGE = "C53_DRAFT"
 GALLERY_STAGE = "C53_GALLERY"
+# Worker waits 900s for the entire response, not 900s per provider request.
+RUN_BUDGET_SECONDS = 840.0
 
 # Original c50_light_fixed prompt, unmodified.
 DRAFT_PROMPT = '''请把这卷按时间排序的生活实拍整理成一份可回看的个人相册。先理解整趟行程，再按完整经历分成少量章节：交通和短转场并入相邻主活动，同一区域连续逛店、看展合成一次游逛，不按每个场景拆章。不同场所的前后关系要写清。
@@ -71,7 +75,7 @@ def validate_draft(value, image_count):
             text = chapter.get(field)
             if not isinstance(text, str) or not text.strip() or len(text) > maximum:
                 errors.append(f"chapter_{i}_{field}_invalid")
-    return errors
+    return errors + chinese_text_errors(value)
 
 
 def validate_gallery(value, chapters):
@@ -89,7 +93,7 @@ def validate_gallery(value, chapters):
         start, end = chapter["range"]
         if (not isinstance(images, list) or not 1 <= len(images) <= direct.MAX_GALLERY
                 or any(type(n) is not int or not start <= n <= end for n in images)
-                or len(images) != len(set(images))):
+                or len(images) != len(set(images)) or images != sorted(images)):
             errors.append(f"chapter_{i}_gallery_invalid")
         elif type(edit.get("cover")) is not int or edit["cover"] not in images:
             errors.append(f"chapter_{i}_cover_not_in_gallery")
@@ -122,15 +126,20 @@ def run_c53_vlm(manifest_path, gateway, *, audit_dir=None):
     bundle, evidence, owners, total_bytes = direct.prepare_evidence(manifest_path)
     labels = image_labels(evidence)
     runs = []
+    deadline = monotonic() + RUN_BUDGET_SECONDS
 
     def fail(code, errors):
         raise X02ExecutionError(";".join(errors), stage=runs[-1].stage if runs else DRAFT_STAGE,
                                 code=code, stage_runs=runs)
 
     def call(stage, prompt):
+        remaining = deadline - monotonic()
+        if remaining <= 0:
+            fail("C53_TIME_BUDGET_EXHAUSTED", ["C53 processing deadline reached; no further call"])
         try:
             run = gateway.call(stage, prompt, {}, evidence=evidence,
-                               context={"_audit_stage_failures": True, "_c53_image_labels": labels})
+                               context={"_audit_stage_failures": True, "_c53_image_labels": labels,
+                                        "_c53_timeout_seconds": remaining})
         except X02StageCallError as exc:
             runs.append(exc.stage_run)
             _audit(audit_dir, len(runs), exc.stage_run, prompt, [exc.code])
@@ -153,6 +162,8 @@ def run_c53_vlm(manifest_path, gateway, *, audit_dir=None):
     _audit(audit_dir, 2, gallery_run, gallery_prompt, errors)
     if errors:
         fail("C53_GALLERY_INVALID", errors)
+    if monotonic() > deadline:
+        fail("C53_TIME_BUDGET_EXHAUSTED", ["C53 completed after processing deadline"])
     frame_ids = [str(frame["frame_id"]) for _, frame, _ in evidence]
     proposal = {"day_summary": "；".join(c["title"] for c in chapters),
                 "chapter_count_rationale": "沿用首次模型生成的章节，第二次仅重选封面和图库。",

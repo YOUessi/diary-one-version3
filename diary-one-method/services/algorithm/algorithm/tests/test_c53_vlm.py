@@ -27,9 +27,13 @@ def fixture(tmp_path, monkeypatch):
     return bundle, evidence, draft, gallery
 
 
-def gateway(outputs, requests):
+def gateway(outputs, requests, timeouts=None, advance=None):
     def transport(url, headers, body, timeout_seconds):
         requests.append(json.loads(body))
+        if timeouts is not None:
+            timeouts.append(timeout_seconds)
+        if advance is not None:
+            advance()
         output = outputs[len(requests) - 1]
         if isinstance(output, int):
             return output, {"x-request-id": "req-" + str(len(requests))}, b'{"error":"busy"}'
@@ -39,7 +43,7 @@ def gateway(outputs, requests):
                     "usage": {"prompt_tokens": 100, "completion_tokens": 40}}
         return 200, {}, json.dumps(response).encode()
     return QwenStageGateway(QwenChatCompletionsAdapter(
-        api_key="test-not-real", model="qwen3.8-flash", transport=transport))
+        api_key="test-not-real", model="qwen3.8-flash", transport=transport, timeout_seconds=900))
 
 
 def test_c53_payload_uses_original_images_then_prompt_without_legacy_defaults(tmp_path):
@@ -168,7 +172,7 @@ def test_health_keeps_installed_app_contract_and_reports_c53(tmp_path, monkeypat
     from diary_one_ci.x01_server import make_server
     monkeypatch.setenv("DIARY_ONE_X02_EDITOR", "direct_vlm")
     monkeypatch.setenv("DIARY_ONE_DIRECT_VLM_STRATEGY", "c53_max10")
-    server = make_server("127.0.0.1", 0, adapter_name="fixture", run_audit_dir=tmp_path, x02_run_audit_dir=tmp_path)
+    server = make_server("127.0.0.1", 0, adapter_name="qwen", qwen_api_key="test-not-real", run_audit_dir=tmp_path, x02_run_audit_dir=tmp_path)
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     try:
@@ -182,3 +186,56 @@ def test_health_keeps_installed_app_contract_and_reports_c53(tmp_path, monkeypat
         server.shutdown()
         server.server_close()
         thread.join(timeout=2)
+
+
+def test_unpublishable_english_draft_does_not_pay_for_gallery(tmp_path, monkeypatch):
+    from diary_one_ci.c53_vlm import run_c53_vlm
+    bundle, _, draft, gallery = fixture(tmp_path, monkeypatch)
+    draft["chapters"][0]["title"] = "City Walk"
+    requests = []
+    with pytest.raises(X02ExecutionError) as error:
+        run_c53_vlm(bundle.manifest_path, gateway([draft, gallery], requests))
+    assert error.value.code == "C53_DRAFT_INVALID"
+    assert len(requests) == 1 and len(error.value.stage_runs) == 1
+    assert draft["chapters"][0]["title"] == "City Walk"
+
+
+def test_reverse_gallery_is_rejected_without_sorting(tmp_path, monkeypatch):
+    from diary_one_ci.c53_vlm import run_c53_vlm
+    bundle, _, draft, gallery = fixture(tmp_path, monkeypatch)
+    gallery["chapters"][1]["images"] = [4, 3]
+    requests = []
+    with pytest.raises(X02ExecutionError) as error:
+        run_c53_vlm(bundle.manifest_path, gateway([draft, gallery], requests))
+    assert error.value.code == "C53_GALLERY_INVALID" and len(requests) == 2
+    assert gallery["chapters"][1]["images"] == [4, 3]
+
+
+@pytest.mark.parametrize("elapsed,remaining", [(500, 340), (841, None)])
+def test_two_calls_share_time_budget_below_worker_deadline(tmp_path, monkeypatch, elapsed, remaining):
+    from diary_one_ci import c53_vlm
+    bundle, _, draft, gallery = fixture(tmp_path, monkeypatch)
+    clock = [0]
+    monkeypatch.setattr(c53_vlm, "monotonic", lambda: clock[0], raising=False)
+    requests, timeouts = [], []
+    gw = gateway([draft, gallery], requests, timeouts,
+                 lambda: clock.__setitem__(0, clock[0] + (elapsed if len(requests) == 1 else 1)))
+    if remaining is None:
+        with pytest.raises(X02ExecutionError) as error:
+            c53_vlm.run_c53_vlm(bundle.manifest_path, gw)
+        assert error.value.code == "C53_TIME_BUDGET_EXHAUSTED"
+        assert len(error.value.stage_runs) == 1 and timeouts == [840]
+    else:
+        c53_vlm.run_c53_vlm(bundle.manifest_path, gw)
+        assert timeouts == [840, remaining]
+
+
+@pytest.mark.parametrize("strategy,model", [("c53_max10", "wrong-model"), ("unknown", "qwen3.8-flash")])
+def test_incompatible_c53_config_fails_before_advertising_health(monkeypatch, strategy, model):
+    from diary_one_ci.x01_server import make_server
+    monkeypatch.setenv("DIARY_ONE_X02_EDITOR", "direct_vlm")
+    monkeypatch.setenv("DIARY_ONE_DIRECT_VLM_STRATEGY", strategy)
+    monkeypatch.setenv("DIARY_ONE_DIRECT_VLM_MODEL", model)
+    with pytest.raises(ValueError):
+        server = make_server("127.0.0.1", 0, adapter_name="qwen", qwen_api_key="test-not-real")
+        server.server_close()

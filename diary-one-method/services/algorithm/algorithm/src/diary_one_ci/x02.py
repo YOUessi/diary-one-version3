@@ -673,6 +673,9 @@ class QwenStageGateway(StageModelGateway):
                     "max_completion_tokens": 32768 if stage == "C53_DRAFT" else 16384}
             if stage == "C53_GALLERY":
                 body.update(enable_thinking=True, thinking_budget=8192)
+        timeout_seconds = self.adapter.timeout_seconds
+        if c53:
+            timeout_seconds = min(timeout_seconds, context.get("_c53_timeout_seconds", 840.0))
         headers = {
             "Authorization": "Bearer " + self.adapter.api_key,
             "Content-Type": "application/json",
@@ -684,7 +687,7 @@ class QwenStageGateway(StageModelGateway):
             url=self.adapter.base_url + "/chat/completions",
             headers=headers,
             body=canonical_bytes(body),
-            timeout_seconds=self.adapter.timeout_seconds,
+            timeout_seconds=timeout_seconds,
             provider=self.adapter.provider,
             model=self.adapter.model,
             selected_evidence=selected,
